@@ -1,0 +1,1188 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Sophia Rae Designs</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Sedgwick+Ave&family=Sedgwick+Ave+Display&family=Bungee&family=Rubik:wght@400;500;700&family=DM+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: extruded-type hero with a floating 3D object, tilt-on-hover gallery frames, then about + contact on bold color bands */
+:root{
+  --bg:#D6E8FF; --fg:#000000; --muted:#111111; --panel:#EEF6FF; --line:#9EC0EE;
+  --pink:#0B2E8A; --yellow:#9FD0FF; --cobalt:#1E5BFF; --mint:#5DB4FF; --ink:#000000; --hl:#F8E68B;
+  color-scheme:light;
+  --fun:"Bagel Fat One","Arial Rounded MT Bold","Arial Black",sans-serif;
+  --wet:"Sedgwick Ave","Sedgwick Ave Display","Permanent Marker","Bagel Fat One","Arial Black",sans-serif;
+  --graf:"Sedgwick Ave Display","Permanent Marker","Comic Sans MS",cursive;
+  --display:"Bungee","Arial Black",Impact,sans-serif;
+  --body:"Rubik",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"DM Mono",ui-monospace,Menlo,monospace;
+}
+
+*{box-sizing:border-box}
+::selection{background:var(--hl);color:#000}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:17px;font-weight:500;line-height:1.6;overflow-x:hidden}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.02;text-wrap:balance;margin:0}
+.label{font-family:var(--mono);font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--cobalt);outline-offset:3px;border-radius:4px}
+
+/* Nav */
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px}
+.logo{font-family:var(--fun);font-size:1.25rem;letter-spacing:.01em;text-decoration:none}
+.logo span{color:var(--pink)}
+.hero{overflow-x:clip}
+.nav-right{display:flex;align-items:center;gap:22px}
+.nav-left{display:flex;align-items:center;gap:14px;min-width:0}
+.nav-icons{display:flex;align-items:center;gap:10px}
+.nav-icons a{display:block;flex:none;line-height:0;transition:transform .15s}
+.nav-right,.nav-icons{flex:none}
+.nav-icons a:hover{transform:translateY(-2px) scale(1.08)}
+.nav-icons img,.nav-icons svg{width:24px;height:24px;min-width:24px;display:block}
+@media (max-width:560px){.nav-left{gap:9px}.nav-right{gap:12px}.nav-right ul{gap:12px}.nav-icons{gap:7px}.nav-icons img,.nav-icons svg{width:20px;height:20px;min-width:20px}}
+nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0}
+nav ul a{text-decoration:none;font-weight:500;font-size:.95rem}
+nav ul a:hover{color:var(--pink)}
+
+/* Hero */
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;padding-block:72px 64px}
+.hero h1{font-family:var(--wet);font-size:clamp(3.4rem,8.6vw,6.9rem);letter-spacing:.01em;line-height:1;transform:rotate(-3deg);transform-origin:0 50%;color:#0B2E8A;
+  text-shadow:1px 1px 0 #000,2px 2px 0 #000,3px 3px 0 #000,4px 4px 0 #000,5px 5px 0 #000,6px 6px 0 #000,7px 7px 0 #000,8px 8px 0 #000,9px 9px 0 #000}
+.hero h1 .line2{color:#FFFFFF;display:block;
+  -webkit-text-stroke:1.5px #000;paint-order:stroke fill;text-shadow:1px 1px 0 #0B2E8A,2px 2px 0 #0B2E8A,3px 3px 0 #0B2E8A,4px 4px 0 #0B2E8A,5px 5px 0 #0B2E8A,6px 6px 0 #0B2E8A,7px 7px 0 #000,8px 8px 0 #000,9px 9px 0 #000}
+.hero-label{margin-bottom:clamp(28px,4vw,44px);position:relative;z-index:1}
+.hero-row{display:flex;align-items:center;gap:30px;margin:14px 0 30px;width:calc(100% + 240px);position:relative;z-index:2}
+.hero-row p{margin:0;flex:0 0 auto}
+.hero-video{display:block;flex:1 1 0;min-width:0;max-width:470px;aspect-ratio:2/1;border-radius:14px;overflow:hidden;box-shadow:0 14px 30px rgba(11,46,138,.28);background:#000}
+.hero-video video{width:100%;height:100%;object-fit:cover;object-position:50% 47%;display:block}
+.hero .stage{align-self:start;min-height:330px}
+.hero .tagwall{top:70px}
+.hero .can-wrap{top:105px}
+.hero p{max-width:34ch;font-size:1.2rem;color:var(--muted);margin:14px 0 30px}
+.slogan{font-family:var(--display);font-size:clamp(1.15rem,2.2vw,1.5rem);margin:26px 0 0;letter-spacing:.01em}
+.slogan mark{background:var(--hl);color:#000;padding:0 .3em;border:2px solid #000;border-radius:6px;box-shadow:3px 3px 0 #0B2E8A;display:inline-block;transform:rotate(-3deg)}
+.btns{display:flex;flex-wrap:wrap;gap:14px}
+.btn{display:inline-block;font-family:var(--display);font-size:.95rem;text-decoration:none;padding:14px 22px;border:3px solid var(--ink);border-radius:12px;background:var(--yellow);color:#000000;box-shadow:5px 5px 0 var(--ink);transition:transform .15s,box-shadow .15s;cursor:pointer}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--ink)}
+.btn:active{transform:translate(3px,3px);box-shadow:2px 2px 0 var(--ink)}
+.btn.alt{background:var(--panel);color:var(--fg)}
+.ph{display:inline-block;font-family:var(--mono);font-size:.72rem;letter-spacing:.06em;background:var(--yellow);color:#000000;padding:2px 8px;border-radius:999px;vertical-align:middle;margin-left:6px;text-transform:uppercase}
+
+/* 3D spray can */
+.stage{position:relative;min-height:450px}
+.tagwall{position:absolute;left:0;top:150px;display:grid;gap:0;transform:rotate(-15deg);transform-origin:0 50%}
+.tagline{display:block;width:max-content;font-family:var(--graf);font-size:clamp(3.9rem,9.4vw,7.4rem);line-height:1;color:var(--hl);
+  -webkit-text-stroke:2px #000;paint-order:stroke fill;text-shadow:5px 5px 0 var(--pink),0 0 22px rgba(93,180,255,.75);padding-right:12px}
+.tagline+.tagline{margin-left:.45em;color:var(--hl);text-shadow:5px 5px 0 var(--cobalt),0 0 22px rgba(93,180,255,.75)}
+.can-wrap{position:absolute;left:calc(100% - 130px);top:190px;scale:.62;transform-origin:50% 90%;animation:rock 3.2s ease-in-out infinite;
+  background:none;border:0;padding:0;cursor:pointer;transition:left .9s cubic-bezier(.3,.7,.3,1),top .9s cubic-bezier(.3,.7,.3,1)}
+.can-wrap.busy{animation:none;transform:rotate(-14deg);transition:none}
+.can-wrap .spray{visibility:hidden}
+.can-wrap.busy .spray{visibility:visible}
+.can{position:relative;width:130px;display:flex;flex-direction:column;align-items:center}
+.nozzle{width:30px;height:20px;background:linear-gradient(90deg,#9A93B8,#fff 40%,#C9C3E0 70%,#7D769C);border:3px solid var(--ink);border-radius:6px 6px 2px 2px;position:relative;z-index:2}
+.nozzle::before{content:"";position:absolute;left:-3px;top:4px;width:7px;height:7px;border-radius:50%;background:var(--ink)}
+.cap{width:108px;height:64px;margin-top:-3px;border:4px solid var(--ink);border-radius:54px 54px 10px 10px/48px 48px 10px 10px;background:linear-gradient(90deg,#051545,#0F3399 22%,#6F8BD6 34%,#14389C 50%,#0B2E8A 80%,#030C2C)}
+.body{width:130px;height:230px;margin-top:-4px;border:4px solid var(--ink);border-radius:26px 26px 18px 18px;position:relative;overflow:hidden;
+  background:linear-gradient(90deg,#040F36,#0B2E8A 18%,#5874C2 30%,#14389C 44%,#0B2E8A 72%,#030C2C)}
+.band img{max-width:92%;max-height:86%;display:block}
+.band{position:absolute;left:0;right:0;top:34%;height:78px;background:var(--yellow);border-block:4px solid var(--ink);display:grid;place-items:center;font-family:var(--fun);font-size:2rem;color:#000000}
+.drip{position:absolute;left:22%;top:calc(34% + 74px);width:14px;height:34px;background:var(--yellow);border:3px solid var(--ink);border-top:0;border-radius:0 0 10px 10px}
+.drip.b{left:60%;height:22px}
+.body::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(0,0,0,.28),transparent 18%,rgba(255,255,255,.45) 30%,transparent 42%,transparent 72%,rgba(0,0,0,.32))}
+.spray{position:absolute;top:10px;left:calc(50% - 16px);width:0;height:0}
+.spray i{position:absolute;left:0;top:0;--dur:.8s;width:var(--s);height:var(--s);margin:calc(var(--s)/-2);border-radius:50%;background:var(--c);border:2px solid var(--ink);opacity:.85;transform:translate(var(--x),var(--y));animation:puff var(--dur) ease-out infinite;animation-delay:var(--d)}
+@keyframes puff{0%{transform:translate(0,0) scale(.2);opacity:0}15%{opacity:1}100%{transform:translate(var(--x),var(--y)) scale(1.5);opacity:0}}
+@keyframes rock{0%,100%{transform:rotate(-10deg)}50%{transform:rotate(-4deg) translateY(-10px)}}
+
+/* Ticker */
+.ticker{background:var(--ink);color:var(--yellow);overflow:hidden;border-block:3px solid var(--ink)}
+.ticker div{display:flex;gap:40px;white-space:nowrap;padding-block:12px;font-family:var(--display);font-size:1.05rem;animation:roll 28s linear infinite;width:max-content}
+@keyframes roll{to{transform:translateX(-50%)}}
+
+/* Sections */
+section{padding-block:84px}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:36px}
+.head h2{font-size:clamp(2.2rem,5vw,3.6rem)}
+.head p{max-width:42ch;color:var(--muted);margin:0}
+
+/* Gallery */
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+.chip{font-family:var(--mono);font-size:.82rem;padding:8px 14px;border-radius:999px;border:2px solid var(--line);background:var(--panel);color:var(--fg);cursor:pointer}
+.chip[aria-pressed="true"]{border-color:var(--ink);background:var(--pink);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.card{perspective:800px;margin:0}
+.frame{aspect-ratio:2/3;max-width:100%;border:4px solid var(--frame,var(--ink));border-radius:16px;box-shadow:8px 8px 0 var(--frame,var(--ink));overflow:hidden;position:relative;transition:transform .2s ease-out,box-shadow .2s;transform-style:preserve-3d}
+.card:hover .frame{box-shadow:12px 12px 0 var(--frame,var(--ink))}
+.frame .art{position:absolute;inset:0}
+.frame .tag{position:absolute;left:12px;top:12px;font-family:var(--mono);font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;background:rgba(255,255,255,.9);color:#000000;padding:4px 8px;border-radius:6px}
+.card figcaption{display:flex;justify-content:space-between;gap:12px;margin-top:16px}
+.card h3{font-size:1.15rem}
+.card .note{font-family:var(--mono);font-size:.78rem;font-style:italic;color:var(--muted);margin-top:2px}
+.card .meta{font-family:var(--mono);font-size:.8rem;color:var(--muted)}
+/* placeholder artworks drawn in CSS */
+.a1{background:radial-gradient(circle at 38% 32%,#fff 0 6%,#7FA6FF 7% 24%,var(--pink) 25% 34%,transparent 35%),radial-gradient(circle at 66% 70%,#fff 0 4%,#7FA0FF 5% 16%,var(--cobalt) 17% 22%,transparent 23%),var(--yellow)}
+.a2{background:conic-gradient(from 45deg at 50% 55%,var(--mint),var(--cobalt),var(--pink),var(--yellow),var(--mint));}
+.a2::after{content:"";position:absolute;inset:28%;border-radius:50%;background:var(--bg);border:3px solid var(--ink);box-shadow:inset 10px 10px 0 rgba(0,0,0,.12)}
+.a3{background:repeating-linear-gradient(135deg,var(--cobalt) 0 26px,#4A72FF 26px 52px)}
+.a3::after{content:"";position:absolute;width:52%;aspect-ratio:1;left:24%;top:24%;background:var(--yellow);border:3px solid var(--ink);border-radius:22px;transform:rotate(12deg);box-shadow:14px 14px 0 var(--pink)}
+.a4{background:radial-gradient(circle at 30% 30%,#fff 0 8%,#E2F0FF 9% 40%,var(--yellow) 41% 52%,transparent 53%),var(--pink)}
+.a4::after{content:"";position:absolute;width:40%;height:40%;right:12%;bottom:12%;border-radius:50%;border:3px solid var(--ink);background:radial-gradient(circle at 32% 28%,#fff 0 10%,var(--mint) 11% 60%,#2C7FD0 100%)}
+.a5{background:linear-gradient(var(--mint) 0 50%,var(--cobalt) 50%)}
+.a5::after{content:"";position:absolute;left:20%;right:20%;top:30%;height:40%;background:var(--pink);border:3px solid var(--ink);border-radius:999px;box-shadow:0 14px 0 #0A2470,0 14px 0 3px var(--ink)}
+.a6{background:radial-gradient(circle,var(--ink) 18%,transparent 19%) 0 0/22px 22px,var(--yellow)}
+.a6::after{content:"";position:absolute;inset:22% 18%;background:var(--cobalt);border:3px solid var(--ink);border-radius:40% 60% 55% 45%/50% 40% 60% 50%;box-shadow:10px 10px 0 var(--pink)}
+.card.hide{display:none}
+.subhead{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 16px;border-bottom:3px solid #000;padding-bottom:10px}
+.subhead[hidden]{display:none}
+.cat-intro{grid-column:1/-1;display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px 26px;align-items:center;margin:0 0 6px}
+.cat-intro[hidden]{display:none}
+.cat-hero-name{font-family:var(--graf);font-size:clamp(3rem,7.5vw,5.6rem);line-height:.95;color:var(--hl);-webkit-text-stroke:2px #000;paint-order:stroke fill;text-shadow:6px 6px 0 #000;white-space:nowrap}
+.cat-intro p{margin:0;font-size:clamp(1.1rem,1.9vw,1.35rem);line-height:1.55;font-weight:600;color:#000;border-left:6px solid #0B2E8A;padding:4px 0 4px 22px;text-wrap:pretty}
+@media (max-width:760px){.cat-intro{grid-template-columns:1fr}}
+.em-word{font-weight:800;text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:4px}
+.cat-note{grid-column:1/-1;margin:0;font-family:var(--body);font-size:1.05rem;font-weight:700;color:#fff;background:#1E4FD8;border:3px solid #000;border-radius:12px;box-shadow:5px 5px 0 #000;padding:14px 18px}
+.cat-intro p.brand-disc{grid-column:1/-1;margin-top:-6px;border:0;padding:0;text-align:center;font-size:.92rem;font-weight:500;font-style:italic;line-height:1.45;color:#1a1a1a}
+@media (max-width:760px){.cat-intro p.brand-disc{text-align:left}}
+.subhead+.card{grid-column-start:1}
+.subhead h3{font-family:var(--display);font-size:clamp(1.6rem,3.5vw,2.3rem)}
+.subhead span{font-family:var(--mono);font-size:.85rem}
+.grid .subhead:not(:first-of-type){margin-top:24px}
+.frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.frame img.fit{object-fit:contain;background:var(--panel)}
+.frame .detail{opacity:0;transition:opacity .35s}
+.card:hover .frame .detail{opacity:1}
+.frame .slide{opacity:0;transition:opacity .35s}
+.frame video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.frame video.fit{object-fit:contain;background:var(--panel)}
+.frame .slide.on{opacity:1}
+.arrow{position:absolute;top:50%;z-index:3;width:42px;height:42px;margin-top:-21px;border-radius:50%;border:3px solid #000;background:#fff;color:#000;display:grid;place-items:center;cursor:pointer;box-shadow:3px 3px 0 #000;padding:0}
+.arrow:hover{background:var(--hl)}
+.arrow:active{transform:translate(2px,2px);box-shadow:1px 1px 0 #000}
+.arrow.prev{left:10px}.arrow.prev svg{transform:scaleX(-1)}
+.arrow.next{right:10px}
+.dots{position:absolute;left:0;right:0;bottom:12px;z-index:3;display:flex;justify-content:center;gap:7px;pointer-events:none}
+.dots i{width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.75);border:2px solid #000}
+.dots i.on{background:var(--hl)}
+.price{font-family:var(--mono);font-size:.85rem;font-weight:500;white-space:nowrap;align-self:end;line-height:1.4}
+
+/* About */
+.about{background:var(--mint);color:var(--fg)}
+.about .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
+.portrait{aspect-ratio:2/3;max-width:100%;margin:0;border:3px solid var(--ink);border-radius:20px;overflow:hidden;box-shadow:12px 12px 0 var(--ink);background:var(--panel);transform:rotate(-2deg)}
+.portrait img{display:block;width:100%;height:100%;object-fit:cover}
+.about h2{font-size:clamp(2.2rem,5vw,3.4rem);margin-bottom:22px}
+.about p{max-width:60ch;color:var(--fg);margin:0 0 16px}
+.about-quote{margin:0 0 24px;padding:16px 20px;background:var(--panel);border:3px solid #000;border-radius:14px;box-shadow:5px 5px 0 #0B2E8A;transform:rotate(-1deg)}
+.about-quote p{margin:0 0 6px!important;font-size:clamp(1.05rem,1.8vw,1.2rem);font-style:italic;font-weight:600;line-height:1.5}
+.about-quote cite{font-style:normal;font-family:var(--mono);font-size:.82rem;letter-spacing:.06em}
+.about-quote cite::before{content:"— "}
+.about .about-lead{font-family:var(--display);font-size:clamp(1.2rem,2.4vw,1.6rem);line-height:1.3;margin-bottom:18px}
+.about .label{color:var(--fg)}
+.about .about-cols{margin-top:28px}
+.about .about-gifts{grid-column:1/-1;display:flex;align-items:center;gap:18px;margin-top:4px}
+.about .about-gifts p{max-width:none;margin:0;font-size:1.1rem}
+.about .gift-link{font-weight:700;color:inherit;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+.about .gift-icon{width:56px;height:56px;flex:0 0 56px;transform:rotate(-8deg)}
+.about .about-cols-title{font-family:var(--display);font-size:clamp(1.05rem,2vw,1.25rem);margin-bottom:16px}
+.facts{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px;padding:0;list-style:none}
+.facts li{border:2px solid var(--ink);background:var(--panel);border-radius:999px;padding:6px 14px;font-family:var(--mono);font-size:.82rem}
+
+/* Contact */
+.contact .box{background:var(--panel);border:3px solid var(--ink);border-radius:24px;box-shadow:10px 10px 0 var(--pink);padding:48px clamp(20px,5vw,56px);display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+.contact h2{font-size:clamp(2rem,5vw,3.4rem)}
+.contact p{color:var(--muted);max-width:44ch}
+.email{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:8px}
+.email code{font-family:var(--mono);font-size:1.05rem;background:var(--bg);border:2px solid var(--line);border-radius:10px;padding:10px 14px;user-select:all;word-break:break-all}
+.socials{display:grid;gap:12px;list-style:none;margin:0;padding:0}
+.socials li{display:flex;justify-content:space-between;gap:12px;border-bottom:2px dashed var(--line);padding-bottom:10px;font-family:var(--mono);font-size:.9rem}
+.socials span:last-child{color:var(--muted)}
+.socials .email-row{flex-wrap:wrap;align-items:center}
+.socials .email-val{display:flex;flex-wrap:wrap;align-items:center;gap:8px;justify-content:flex-end;color:inherit}
+.socials .email-val code{font-family:var(--mono);font-size:.9rem;word-break:break-all}
+.btn.sm{padding:6px 12px;font-size:.8rem;box-shadow:3px 3px 0 #000}
+.socials #copied{color:var(--muted);font-size:.8rem}
+.custom-link{display:inline-flex;align-items:center;gap:8px;margin-top:22px;font-family:var(--display);font-size:1rem;color:#0B2E8A;text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:5px;text-decoration-color:var(--hl)}
+.custom-link:hover{background:var(--hl);text-decoration-color:#0B2E8A}
+.custom-link span{transition:transform .15s}
+.custom-link:hover span{transform:translateX(4px)}
+.contact-how{font-weight:600;color:var(--fg)!important;border-left:4px solid #0B2E8A;padding-left:14px}
+.contact-how a{color:#0B2E8A;text-decoration-color:var(--hl);text-decoration-thickness:3px;text-underline-offset:3px}
+#copied{font-family:var(--mono);font-size:.85rem;color:var(--mint)}
+
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-block:28px 40px;color:var(--muted);font-size:.9rem}
+
+
+
+
+/* Lightbox */
+.frame:has(img,video),.can-opt .pic,.portrait{cursor:zoom-in}
+.lb{position:fixed;inset:0;z-index:1000;isolation:isolate;background:rgba(5,14,40,.92);display:grid;grid-template-rows:auto 1fr auto;
+  padding:calc(env(safe-area-inset-top,0px) + 12px) max(16px,env(safe-area-inset-right,0px)) calc(env(safe-area-inset-bottom,0px) + 14px) max(16px,env(safe-area-inset-left,0px))}
+.lb[hidden]{display:none}
+.lb-top{display:flex;justify-content:space-between;align-items:center;gap:12px;color:#fff}
+.lb-title{font-family:var(--display);font-size:1.05rem;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lb-stage{position:relative;display:grid;place-items:center;min-height:0;padding-block:12px}
+.lb-stage img,.lb-stage video{max-width:calc(100% - 100px);max-height:calc(100dvh - 150px);object-fit:contain;border:3px solid #000;border-radius:12px;box-shadow:8px 8px 0 #000;background:#fff;display:block}
+.lb-close{width:44px;height:44px;flex:none;border-radius:50%;border:3px solid #000;background:var(--hl);color:#000;font-size:1.5rem;line-height:1;cursor:pointer;box-shadow:3px 3px 0 #000}
+.lb .arrow{position:absolute;margin-top:-21px}
+.lb .arrow.prev{left:0}.lb .arrow.next{right:0}
+.lb .arrow[hidden]{display:none}
+.lb-count{text-align:center;color:#fff;font-family:var(--mono);font-size:.85rem}
+body.lb-open{overflow:hidden}
+
+/* Collections landing page */
+.col-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
+.col-box{position:relative;display:block;aspect-ratio:4/3;max-width:100%;border:4px solid var(--frame);border-radius:18px;overflow:hidden;box-shadow:8px 8px 0 #000;text-decoration:none;color:#fff;background:#000;transition:transform .15s,box-shadow .15s}
+.col-box:hover,.col-box:focus-visible{transform:translate(-3px,-3px);box-shadow:11px 11px 0 var(--frame)}
+.col-box img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.col-split{position:absolute;inset:0;display:grid;grid-template-columns:1fr 1fr;gap:4px;background:var(--frame)}
+.col-split img{position:static;inset:auto;min-width:0}
+.col-split img+img{object-position:50% 40%}
+.col-box:hover img{transform:scale(1.04)}
+.col-box::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 30%,rgba(0,0,0,.75))}
+.col-text{position:absolute;left:20px;right:20px;bottom:18px;z-index:1;display:grid;gap:4px}
+.col-name{font-family:var(--graf);font-size:clamp(2rem,4vw,3rem);line-height:1;color:var(--hl);-webkit-text-stroke:1.5px #000;paint-order:stroke fill;text-shadow:4px 4px 0 #000}
+.col-sub{font-weight:600;font-size:1rem}
+.col-go{font-family:var(--mono);font-size:.8rem;letter-spacing:.04em;opacity:.9}
+@media (max-width:640px){.col-grid{grid-template-columns:1fr;gap:20px}}
+
+/* Can builder */
+.builder-cta{display:grid;grid-template-columns:110px 1fr;gap:22px;align-items:center;margin:0 0 36px;padding:18px 22px;background:#0B2E8A;color:#fff;border:3px solid #000;border-radius:18px;box-shadow:7px 7px 0 #000;text-decoration:none;max-width:760px;transition:transform .15s,box-shadow .15s}
+.builder-cta:hover,.builder-cta:focus-visible{transform:translate(-2px,-2px);box-shadow:10px 10px 0 #000}
+.builder-cta img{width:110px;height:auto;border:3px solid #000;border-radius:10px;background:#fff;transform:rotate(-4deg)}
+.bc-text{display:grid;gap:6px;min-width:0}
+.bc-title{font-family:var(--graf);font-size:clamp(1.6rem,3.4vw,2.3rem);line-height:1.05;color:var(--hl);-webkit-text-stroke:1px #000;paint-order:stroke fill;text-shadow:3px 3px 0 #000}
+.bc-sub{font-weight:600}
+.bc-go{font-family:var(--display);font-size:.9rem;justify-self:start;background:var(--hl);color:#000;border:3px solid #000;border-radius:10px;padding:6px 12px;box-shadow:3px 3px 0 #000}
+.builder{display:grid;grid-template-columns:auto minmax(0,1fr);gap:44px;align-items:start}
+.b-preview{position:sticky;top:calc(env(safe-area-inset-top,0px) + 84px);display:grid;gap:12px;justify-items:center}
+.b-frame{width:min(380px,calc((100vh - 200px)*.476));border:4px solid #000;border-radius:14px;box-shadow:9px 9px 0 #0B2E8A;overflow:hidden;background:#fff}
+.b-frame canvas{display:block;width:100%;height:auto}
+.b-summary{margin:0;max-width:380px;text-align:center;font-family:var(--mono);font-size:.8rem}
+.b-options{display:grid;gap:30px;min-width:0}
+.b-options .b-group{padding:0}
+.subpage .b-size{padding:0;margin:6px 0 34px}
+.b-sizes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:720px}
+.b-size-opt{display:flex;align-items:center;gap:14px;padding:10px 14px 10px 10px;background:#fff;border:3px solid #000;border-radius:14px;color:inherit;text-decoration:none;box-shadow:4px 4px 0 #000;transition:transform .15s,box-shadow .15s}
+.b-size-opt:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 #000}
+.b-size-opt img{width:64px;height:64px;object-fit:cover;border-radius:9px;border:2px solid #000;flex:none}
+.b-size-opt strong{display:block;font-family:var(--display);font-size:1.15rem}
+.b-size-opt em{display:block;font-style:normal;font-size:.85rem;opacity:.75;line-height:1.35}
+.b-size-opt.on{background:var(--hl);box-shadow:4px 4px 0 #0B2E8A}
+@media (max-width:560px){.b-sizes{grid-template-columns:1fr}.b-size-opt img{width:52px;height:52px}}
+.b-group h3{display:flex;align-items:center;gap:10px;font-family:var(--display);font-size:1.3rem;margin-bottom:14px}
+.b-group h3 span{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--hl);border:2px solid #000;font-size:.9rem}
+.b-bgs{display:grid;grid-template-columns:repeat(auto-fill,minmax(84px,1fr));gap:12px}
+.b-bg{display:grid;gap:6px;justify-items:center;background:none;border:0;padding:0;cursor:pointer;font:inherit;font-size:.78rem;font-weight:600;color:var(--fg);text-align:center}
+.b-bg canvas{width:64px;height:auto;border:3px solid #000;border-radius:8px;box-shadow:3px 3px 0 #000;transition:transform .12s}
+.b-bg[aria-pressed="true"] canvas{outline:4px solid var(--cobalt);outline-offset:3px;transform:translateY(-2px)}
+.b-picker{display:flex;flex-wrap:wrap;gap:24px;align-items:center}
+.b-wheel-wrap{position:relative;width:min(260px,100%);aspect-ratio:1;flex:none;touch-action:none}
+.b-wheel-wrap canvas{width:100%;height:100%;display:block;border-radius:50%;box-shadow:5px 5px 0 #000;border:3px solid #000;cursor:crosshair}
+.b-knob{position:absolute;width:26px;height:26px;margin:-13px 0 0 -13px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 2px #000,2px 2px 6px rgba(0,0,0,.4);pointer-events:none;background:var(--k,#9a9a9a)}
+.b-pick-side{display:grid;gap:10px;min-width:0;flex:1 1 180px;max-width:280px}
+.b-current{display:flex;align-items:center;gap:12px}
+.b-current i{width:52px;height:52px;border-radius:12px;border:3px solid #000;box-shadow:3px 3px 0 #000;background:#9a9a9a;flex:none}
+.b-current strong{display:block;font-family:var(--display);font-weight:400;font-size:1.1rem}
+.b-current span{font-family:var(--mono);font-size:.85rem}
+.b-shade{font-weight:700;font-size:.92rem}.b-shade span{font-weight:500;font-size:.8rem;margin-left:4px}
+#b-shade{width:100%;height:22px;-webkit-appearance:none;appearance:none;border:2px solid #000;border-radius:999px;background:linear-gradient(90deg,#000,var(--hue,#fff))}
+#b-shade::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;border-radius:50%;background:#fff;border:3px solid #000;cursor:pointer}
+#b-shade::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:#fff;border:3px solid #000;cursor:pointer}
+.b-hexlab{font-size:.8rem;font-weight:600}
+#b-hex{font-family:var(--mono);font-size:.95rem;padding:8px 10px;border:2px solid #000;border-radius:8px;width:120px;background:var(--panel);color:var(--fg)}
+.b-color{display:grid;gap:5px;justify-items:center;background:none;border:0;padding:0;cursor:pointer;font:inherit;font-size:.74rem;font-weight:600;color:var(--fg)}
+.b-color i{width:40px;height:40px;border-radius:50%;border:3px solid #000;box-shadow:2px 2px 0 #000;background:var(--c)}
+.b-color[aria-pressed="true"] i{outline:4px solid var(--cobalt);outline-offset:3px}
+.b-hint{margin:-4px 0 12px;font-size:.9rem;font-style:italic}
+.b-tint{display:flex;align-items:center;gap:8px;font-weight:600;margin-bottom:12px;font-size:.92rem}
+.b-tint input{width:18px;height:18px;accent-color:#0B2E8A}
+.b-tint.off{opacity:.45}
+.b-designs{display:grid;grid-template-columns:repeat(auto-fill,minmax(78px,1fr));gap:12px}
+.b-design{display:grid;gap:5px;background:none;border:0;padding:0;cursor:pointer;font:inherit;font-size:.7rem;font-weight:600;color:var(--fg);text-align:center}
+.b-design .t{aspect-ratio:378/872;width:100%;border:3px solid #000;border-radius:8px;overflow:hidden;background:var(--chosen,#9a9a9a);box-shadow:3px 3px 0 #000;display:grid;place-items:center}
+.b-design .t img{width:100%;height:100%;object-fit:fill;display:block}
+.b-design .t b{font-family:var(--display);font-size:.8rem;font-weight:400}
+.b-design[aria-pressed="true"] .t{outline:4px solid var(--cobalt);outline-offset:3px}
+.b-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.b-reset{background:none;border:0;font:inherit;font-weight:600;text-decoration:underline;cursor:pointer;color:var(--fg)}
+#b-copied{font-family:var(--mono);font-size:.85rem}
+.b-note{margin:0;font-size:.88rem;font-style:italic;max-width:56ch}
+.b-frame.sq{width:min(520px,calc(100vh - 240px),88vw);background:#000}
+.b-frame.sq+.b-summary{max-width:min(520px,88vw)}
+#f4-canvas{cursor:pointer}
+.f4-cans{display:flex;flex-wrap:wrap;gap:10px}
+.f4-can{display:flex;align-items:center;gap:8px;padding:8px 12px;border:3px solid #000;border-radius:10px;background:var(--panel);color:var(--fg);font:inherit;font-weight:700;font-size:.9rem;cursor:pointer;box-shadow:3px 3px 0 #000}
+.f4-can i{width:22px;height:22px;border-radius:50%;border:2px solid #000;background:var(--c);flex:none}
+.f4-can small{font-weight:500;font-size:.75rem}
+.f4-can[aria-pressed="true"]{outline:4px solid var(--cobalt);outline-offset:2px}
+#f4-shade{width:100%;height:22px;-webkit-appearance:none;appearance:none;border:2px solid #000;border-radius:999px;background:linear-gradient(90deg,#000,var(--hue,#fff))}
+#f4-shade::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;border-radius:50%;background:#fff;border:3px solid #000;cursor:pointer}
+#f4-shade::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:#fff;border:3px solid #000;cursor:pointer}
+#f4-hex{font-family:var(--mono);font-size:.95rem;padding:8px 10px;border:2px solid #000;border-radius:8px;width:120px;background:var(--panel);color:var(--fg)}
+#f4-copied{font-family:var(--mono);font-size:.85rem}
+@media (max-width:860px){
+  .builder{grid-template-columns:1fr;gap:22px}
+  .b-bgs{grid-template-columns:repeat(auto-fill,minmax(70px,1fr))}.b-bg canvas{width:50px}
+  .b-preview{top:calc(env(safe-area-inset-top,0px) + 92px);z-index:5;background:var(--bg);padding-block:8px 10px;border-bottom:2px solid #000}
+  .b-frame{width:auto;height:36vh;aspect-ratio:613/1288;box-shadow:5px 5px 0 #0B2E8A}
+  .b-frame canvas{height:100%;width:auto}
+  .b-frame.sq{width:auto;height:40vh;aspect-ratio:1000/1009}
+  .b-summary{font-size:.72rem}
+}
+@media (max-width:480px){.builder-cta{grid-template-columns:72px 1fr;gap:14px;padding:14px}.builder-cta img{width:72px}}
+/* Custom selections card */
+.select-link{display:block;text-decoration:none;color:inherit}
+.select-card .frame{--frame:#0B2E8A;background:#0B2E8A;border-style:dashed;display:grid;place-items:center;text-align:center;padding:28px 22px}
+.select-card .frame::before{content:"";position:absolute;inset:14px;border:2px dashed rgba(248,230,139,.6);border-radius:10px;pointer-events:none}
+.sel-inner{display:grid;gap:18px;justify-items:center;position:relative}
+.mini-can{width:58px;display:grid;justify-items:center;transform:rotate(-12deg)}
+.mini-can b{display:block;width:16px;height:12px;background:#C9D6F5;border:3px solid #000;border-radius:4px 4px 1px 1px}
+.mini-can i{display:block;width:50px;height:30px;margin-top:-3px;background:var(--hl);border:3px solid #000;border-radius:25px 25px 6px 6px/22px 22px 6px 6px}
+.mini-can u{display:block;width:58px;height:96px;margin-top:-3px;background:linear-gradient(90deg,#9FD0FF,#fff 30%,#9FD0FF 55%,#5DB4FF);border:3px solid #000;border-radius:12px 12px 9px 9px;position:relative}
+.mini-can u::after{content:"?";position:absolute;inset:0;display:grid;place-items:center;font-family:var(--fun);font-size:2.2rem;color:#0B2E8A;text-decoration:none}
+.sel-title{font-family:var(--graf);font-size:clamp(1.7rem,2.6vw,2.1rem);line-height:1.1;color:var(--hl);-webkit-text-stroke:1px #000;paint-order:stroke fill;text-shadow:3px 3px 0 #000;text-wrap:balance}
+.sel-cta{font-family:var(--display);font-size:.9rem;background:var(--hl);color:#000;border:3px solid #000;border-radius:10px;padding:8px 14px;box-shadow:4px 4px 0 #000}
+.select-link:hover .sel-cta,.select-link:focus-visible .sel-cta{transform:translate(-2px,-2px);box-shadow:6px 6px 0 #000}
+
+/* Selections subpage */
+.subpage{padding-block:48px 84px}
+.back{display:inline-flex;align-items:center;gap:8px;font-family:var(--display);font-size:.9rem;text-decoration:none;border:3px solid #000;border-radius:10px;padding:8px 14px;background:var(--panel);box-shadow:4px 4px 0 #000}
+.back:hover{background:var(--hl)}
+.sub-head{display:grid;gap:14px;margin:34px 0 26px;max-width:62ch}
+.sub-head h2{font-family:var(--graf);font-size:clamp(2.4rem,6vw,4.2rem);line-height:1.02;color:#0B2E8A;text-shadow:3px 3px 0 #fff,6px 6px 0 #000}
+.sub-head p{margin:0}
+.sub-head .how{margin-top:10px}
+.inline-link{color:#0B2E8A;font-weight:700;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+.inline-link:hover{background:var(--hl)}
+.ig-label{display:inline-flex;align-items:center;gap:8px}
+.ig-icon{width:22px;height:22px;flex:none}
+.order-box{margin:18px 0 14px;max-width:62ch;padding:16px 18px;background:#fff;border:3px solid var(--ink);border-radius:14px;box-shadow:5px 5px 0 #0B2E8A;line-height:1.55}
+.order-box .ob-title{display:block;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:#0B2E8A;margin-bottom:4px}
+.email-inline{background:var(--hl);padding:0 .3em;border-radius:4px;user-select:all;word-break:break-all}
+.sub-head .example{font-family:var(--mono);font-size:.92rem;border-left:4px solid #0B2E8A;padding:8px 0 8px 14px;background:var(--panel);border-radius:0 8px 8px 0}
+.sub-head .example span{font-weight:700;text-transform:uppercase;letter-spacing:.06em;margin-right:6px}
+.brand-index{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:40px}
+.brand-index a{font-family:var(--mono);font-size:.85rem;text-decoration:none;padding:8px 14px;border-radius:999px;border:2px solid #000;background:var(--panel)}
+.brand-index a:hover{background:var(--hl)}
+.brand{scroll-margin-top:90px}
+.brand+.brand{margin-top:64px}
+.brand-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;border-bottom:3px solid #000;padding-bottom:10px;margin-bottom:26px}
+.brand-head h3{font-family:var(--display);font-size:clamp(1.8rem,4vw,2.6rem)}
+.brand-head span{font-family:var(--mono);font-size:.85rem}
+.cans{display:grid;grid-template-columns:repeat(4,1fr);gap:26px;list-style:none;margin:0;padding:0}
+.can-opt{margin:0;display:grid;gap:12px}
+.can-opt .pic{aspect-ratio:2/3;max-width:100%;border:3px solid #000;border-radius:14px;overflow:hidden;background:#0B2E8A;box-shadow:6px 6px 0 #000;transition:transform .15s,box-shadow .15s}
+.can-opt:hover .pic{transform:translate(-2px,-2px) rotate(-1deg);box-shadow:9px 9px 0 #000}
+.can-opt img{width:100%;height:100%;object-fit:contain;display:block}
+.can-opt figcaption{display:grid;gap:2px}
+.can-opt .num{font-family:var(--mono);font-size:.75rem;letter-spacing:.08em;text-transform:uppercase}
+.can-opt strong{font-size:1rem;line-height:1.3}
+.can-opt .from{font-family:var(--mono);font-size:.8rem;color:var(--muted)}
+.sub-cta{margin-top:56px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px;border:3px solid #000;border-radius:18px;background:var(--panel);box-shadow:8px 8px 0 #0B2E8A;padding:24px clamp(18px,4vw,36px)}
+.sub-cta p{margin:0;max-width:52ch}
+@media (max-width:900px){.cans{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:560px){.cans{grid-template-columns:repeat(2,1fr);gap:18px}}
+@media (max-width:900px){
+  .hero .wrap,.about .wrap,.contact .box{grid-template-columns:1fr}
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .stage{min-height:260px}
+  .hero-row{width:100%;flex-direction:column;align-items:stretch;gap:22px}
+  .hero-video{max-width:none;flex:none;width:100%}
+  .hero .stage{min-height:400px}
+  .hero .tagwall{top:110px}
+  .hero .can-wrap{top:150px}
+  .portrait{max-width:300px}
+}
+@media (max-width:560px){
+  .grid{grid-template-columns:1fr}
+  nav ul{gap:14px} nav ul li:nth-child(1){display:none}
+  .can-wrap{scale:.5;left:calc(100% - 110px);top:190px}
+  .stage{min-height:400px}
+  .tagwall{top:130px}
+  .f4{transform:rotateY(-90deg) translateZ(70px)}.f5{transform:rotateX(90deg) translateZ(70px)}.f6{transform:rotateX(-90deg) translateZ(70px)}
+  section{padding-block:60px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* phone: tag sits right of the name, sprayed diagonally */
+@media (max-width:560px){
+  .hero .wrap{position:relative}
+  .hero .stage{position:absolute;right:6px;top:118px;width:150px;height:170px;min-height:0;z-index:3;pointer-events:none}
+  .hero .stage .can-wrap{pointer-events:auto}
+  .hero .tagwall{top:108px;left:0;transform:rotate(-20deg)}
+  .hero .tagline{font-size:1.9rem;-webkit-text-stroke:1.2px #000;text-shadow:2px 2px 0 var(--pink),0 0 10px rgba(93,180,255,.7);padding-right:6px}
+  .hero .tagline+.tagline{text-shadow:2px 2px 0 var(--cobalt),0 0 10px rgba(93,180,255,.7)}
+  .hero .can-wrap{scale:.286;left:calc(100% - 70px);top:-182px}
+}
+
+/* phone: three pieces per row */
+@media (max-width:560px){
+  .grid,.cans{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 10px}
+  .frame{border-width:2px;border-radius:9px;box-shadow:3px 3px 0 var(--frame,var(--ink))}
+  .card:hover .frame{box-shadow:4px 4px 0 var(--frame,var(--ink))}
+  .frame .tag{left:5px;top:5px;font-size:.5rem;letter-spacing:.04em;padding:2px 4px;border-radius:4px}
+  .card figcaption{flex-direction:column;gap:2px;margin-top:8px}
+  .card h3{font-size:.8rem;line-height:1.2}
+  .card .meta,.card .note{font-size:.62rem}
+  .card .price{font-size:.75rem}
+  .sel-inner{gap:8px;padding:0 4px}
+  .mini-can{width:30px}
+  .sel-title{font-size:.95rem;text-shadow:2px 2px 0 #000}
+  .sel-cta{font-size:.6rem;padding:4px 6px;border-width:2px;box-shadow:2px 2px 0 #000}
+  .can-opt{gap:6px}
+  .can-opt .pic{border-width:2px;border-radius:9px;box-shadow:3px 3px 0 #000}
+  .can-opt .num{font-size:.6rem}
+  .can-opt strong{font-size:.78rem}
+  .can-opt .from{font-size:.62rem}
+  .card .arrow{width:24px;height:24px;margin-top:-12px;border-width:2px;box-shadow:1px 1px 0 #000}
+  .card .arrow svg{width:12px;height:12px}
+  .card .arrow.prev{left:3px}.card .arrow.next{right:3px}
+  .card .dots{bottom:5px;gap:3px}.card .dots i{width:5px;height:5px;border-width:1px}
+}
+</style>
+
+<nav>
+  <div class="wrap">
+    <div class="nav-left">
+      <div class="nav-icons">
+      <a href="https://www.instagram.com/sophia_rae2025/" target="_blank" rel="noopener" aria-label="Instagram @sophia_rae2025"><img src="ig-glyph.png" alt="" width="24" height="24"></a>
+      <a href="mailto:sophiaklepper@me.com" aria-label="Email sophiaklepper@me.com"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><rect width="24" height="24" rx="6" fill="#E8679A"/><rect x="5" y="7" width="14" height="10" rx="1.6" fill="#fff"/><path d="M5.6 7.8l6.4 4.9 6.4-4.9" fill="none" stroke="#E8679A" stroke-width="1.5" stroke-linejoin="round"/></svg></a>
+    </div>
+      <a class="logo" href="#top">SOPHIA RAE<span> DESIGNS</span></a>
+    </div>
+    <div class="nav-right">
+    <ul>
+      <li><a href="#all-collections">Collections</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <div class="label hero-label">3D Pop Artist · Based in Boca Raton, Florida</div>
+      <h1>Sophia Rae<span class="line2">Designs</span></h1>
+      <div class="slogan">Art that stands out… <mark>Literally</mark></div>
+      <div class="hero-row">
+        <p>From her signature Canned Couture Collection, to making just about anything POP, Sophia Rae art is one of a kind and commands attention.</p>
+        <a class="hero-video" href="#c-icons" aria-label="See Racing in Dubai in the Living Icons collection"><video src="racing-in-dubai.mp4" poster="racing-in-dubai-poster.jpg" autoplay muted loop playsinline preload="auto" aria-label="Video of Racing in Dubai showing the 3D race car from different angles"></video></a>
+      </div>
+      <div class="btns">
+        <a class="btn" href="#all-collections">See the collections</a>
+        <a class="btn alt" href="#contact">Talk with Sophia</a>
+        <a class="btn" href="#selections">Customize your own piece!</a>
+      </div>
+    </div>
+    <div class="stage" id="stage">
+      <div class="tagwall" aria-label="Custom pop art"><span class="tagline" aria-hidden="true">CUSTOM</span><span class="tagline" aria-hidden="true">POP ART</span></div>
+      <button class="can-wrap" id="can" type="button" aria-label="Replay the spray paint animation"><div class="can"><div class="spray"><i style="--x:-30px;--y:30px;--s:14px;--c:var(--cobalt);--d:0s"></i><i style="--x:-55px;--y:45px;--s:10px;--c:var(--mint);--d:0.1s"></i><i style="--x:-20px;--y:55px;--s:12px;--c:var(--pink);--d:0.2s"></i><i style="--x:-65px;--y:25px;--s:9px;--c:var(--cobalt);--d:0.3s"></i><i style="--x:-40px;--y:70px;--s:11px;--c:var(--mint);--d:0.4s"></i><i style="--x:-75px;--y:55px;--s:8px;--c:var(--pink);--d:0.5s"></i><i style="--x:-25px;--y:40px;--s:9px;--c:var(--mint);--d:0.6s"></i><i style="--x:-50px;--y:15px;--s:10px;--c:var(--cobalt);--d:0.7s"></i></div><div class="nozzle"></div><div class="cap"></div><div class="body"><div class="band"><img src="signature.png" alt=""></div><div class="drip"></div><div class="drip b"></div></div></div></button>
+    </div>
+  </div>
+</header>
+
+<div class="ticker" aria-hidden="true"><div>
+  <span>3D POP ART ✦ DIGITAL RENDERING ✦ CUSTOM GIFTS ✦ SCULPTURE ✦</span><span>3D POP ART ✦ DIGITAL RENDERING ✦ CUSTOM GIFTS ✦ SCULPTURE ✦</span>
+  <span>3D POP ART ✦ DIGITAL RENDERING ✦ CUSTOM GIFTS ✦ SCULPTURE ✦</span><span>3D POP ART ✦ DIGITAL RENDERING ✦ CUSTOM GIFTS ✦ SCULPTURE ✦</span>
+</div></div>
+
+<section id="collections">
+  <div class="wrap">
+    <div class="head">
+      <h2>Collections</h2>
+    </div>
+    <div class="filters" role="group" aria-label="Filter collections">
+      <button class="chip" id="f-all" data-f="all" aria-pressed="true">All</button>
+      <button class="chip" id="f-icons" data-f="icons" aria-pressed="false">Living Icons</button>
+      <button class="chip" id="f-couture" data-f="couture" aria-pressed="false">Canned Couture</button>
+      <button class="chip" id="f-bounds" data-f="bounds" aria-pressed="false">Out of Bounds</button>
+      <button class="chip" id="f-custom" data-f="custom" aria-pressed="false">Custom Products</button>
+    </div>
+    <div class="grid">
+      <div class="cat-intro" data-cat="couture" hidden><div class="cat-hero-name">Canned<br>Couture</div><p>The Canned Couture Collection represents the art of <strong class="em-word">contrast</strong>—where the world of high fashion crosses over with raw street culture—blending luxury aesthetics with the edge of graffiti to create pieces that feel both elevated and rebellious.</p><p class="brand-disc">Sophia Rae Designs is not affiliated with or endorsed by any brand shown. Brand names are used only to describe the subject of the artwork.</p></div>
+      <p class="cat-note" data-cat="couture" hidden>*all single can pieces are $450 unframed and $500 with the frame</p>
+      <div class="cat-intro" data-cat="icons" hidden><div class="cat-hero-name">Living<br>Icons</div><p>The Living Icons Collection brings beloved and recognizable characters to life in a bold, 3 dimensional form, reimagining figures like the Pink Panther, Batman, and the Simpsons with a fresh, contemporary energy that bridges nostalgia and modern art.</p></div>
+      <div class="cat-intro" data-cat="bounds" hidden><div class="cat-hero-name">Out of<br>Bounds</div><p>The Out of Bounds Collection captures the essence of sports, translating motion, precision, and intensity into an abstracted visual form, making the viewer feel as if they are standing in front of the perfect shot.</p></div>
+      <figure class="card select-card" data-cat="couture"><a class="select-link" href="#selections"><div class="frame"><div class="sel-inner"><div class="mini-can" aria-hidden="true"><b></b><i></i><u></u></div><div class="sel-title">Find Inspiration from Previous Canned Couture</div><span class="sel-cta">See can designs →</span></div><span class="tag">Canned Couture</span></div></a>
+        <figcaption><div><h3>Design your own</h3><div class="meta">Choose a can design by brand</div></div></figcaption></figure>
+      <figure class="card" data-cat="couture" style="--frame:#C9A23A"><div class="frame"><img src="urban-elegance.jpg" alt="Urban Elegance: a glossy black spray can with dripping white logo and pearls, mounted on a textured brick canvas above a second canvas splashed with black and gold paint"><img class="detail" src="urban-elegance-detail.jpg" alt="" aria-hidden="true"><span class="tag">Canned Couture</span></div>
+        <figcaption><div><h3>Urban Elegance</h3><div class="meta">10 × 20 in</div></div><span class="price">$350</span></figcaption></figure>
+      <figure class="card" data-cat="couture" style="--frame:#7A1C1C"><div class="frame"><img src="urban-elegance-maroon.jpg" alt="Urban Elegance-Maroon: a glossy maroon spray can covered in monogram print and hand-lettered graffiti, mounted on a textured gold brick canvas above a second canvas splashed with maroon and gold paint"><img class="detail" src="urban-elegance-maroon-detail.jpg" alt="" aria-hidden="true"><span class="tag">Canned Couture</span></div>
+        <figcaption><div><h3>Urban Elegance-Maroon</h3><div class="meta">10 × 20 in</div></div><span class="price">$350</span></figcaption></figure>
+      <figure class="card" data-cat="couture" style="--frame:#F25C9A"><div class="frame"><img class="fit" src="pretty-in-pearls.jpg" alt="Pretty in Pearls: a pink spray can outlined in pearls, mounted on a white and gold marbled canvas, spraying thick pink paint, in a white shadow-box frame"><img class="detail" src="pretty-in-pearls-detail.jpg" alt="" aria-hidden="true"><span class="tag">Canned Couture</span></div>
+        <figcaption><div><h3>Pretty in Pearls</h3><div class="meta">12 × 24 in</div></div><span class="price">$500</span></figcaption></figure>
+      <figure class="card" data-cat="couture" style="--frame:#0F5A2E"><div class="frame" data-slides><img class="slide on fit" src="timeless-flex.jpg" alt="Timeless Flex: a glossy green spray can with a gold crown emblem, mounted on a white and gold marbled canvas over cork, spraying thick green paint onto a second canvas, in a white shadow-box frame"><img class="slide" src="timeless-flex-detail.jpg" alt="Close-up of the green crown-emblem can on the marbled canvas" loading="lazy"><img class="slide" src="timeless-flex-3.jpg" alt="Close-up of the thick green paint spray on the lower marbled canvas, signed Sophia Rae, over a cork backing" loading="lazy"><span class="tag">Canned Couture</span><button class="arrow prev" type="button" aria-label="Previous photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="arrow next" type="button" aria-label="Next photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="dots" aria-hidden="true"></div></div>
+        <figcaption><div><h3>Timeless Flex</h3><div class="meta">12 × 24 in</div></div><span class="price">$500</span></figcaption></figure>
+      <figure class="card" data-cat="couture" style="--frame:#B8862E"><div class="frame" data-slides><img class="slide on fit" src="tiger-eye-1.jpg" alt="Tiger Eye: a black-framed 12 by 24 inch piece with a sparkling gold backing, a sculpted black Rolex-style can covered in rhinestones on white marble, spraying a cascade of black and gold paint down the lower panel, shown with its gold backlighting on"><img class="slide fit" src="tiger-eye-2.jpg" alt="Tiger Eye shown with the lighting off, the gold textured backing and black and gold spray against white marble" loading="lazy"><span class="tag">Canned Couture</span><button class="arrow prev" type="button" aria-label="Previous photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="arrow next" type="button" aria-label="Next photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="dots" aria-hidden="true"></div></div>
+        <figcaption><div><h3>Tiger Eye</h3><div class="meta">12 × 24 in</div></div><span class="price">$500</span></figcaption></figure>
+      <figure class="card" data-cat="couture" style="--frame:#F2541B"><div class="frame" data-slides><img class="slide on fit" src="mane-attraction.jpg" alt="Mane Attraction: a glossy orange spray can with a horse-and-carriage emblem and ribbon wrap, mounted on a dark brown marbled canvas, spraying thick orange paint, in a white shadow-box frame"><img class="slide" src="mane-attraction-2.jpg" alt="Close-up of the thick orange paint spray on the dark brown marbled canvas, signed Sophia Rae" loading="lazy"><span class="tag">Canned Couture</span><button class="arrow prev" type="button" aria-label="Previous photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="arrow next" type="button" aria-label="Next photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="dots" aria-hidden="true"></div></div>
+        <figcaption><div><h3>Mane Attraction</h3><div class="meta">12 × 24 in</div></div><span class="price">$500</span></figcaption></figure>
+      <figure class="card" data-cat="couture" style="--frame:#F03C14"><div class="frame"><img src="equestrian-edit.jpg" alt="Mane Attraction-The Equestrian Edit: a glossy red-orange spray can with a horse-and-carriage crest, mounted on a peach, silver and orange patterned canvas, spraying thick orange paint, in a black shadow-box frame"><img class="detail" src="equestrian-edit-detail.jpg" alt="" aria-hidden="true"><span class="tag">Canned Couture</span></div>
+        <figcaption><div><h3>Mane Attraction-The Equestrian Edit</h3><div class="meta">12 × 24 in</div></div><span class="price">$500</span></figcaption></figure>
+      <figure class="card" data-cat="couture" style="--frame:#8E97A3"><div class="frame"><img class="fit" src="coco-after-dark.jpg" alt="Coco After Dark: a white spray can with a dripping black logo, mounted on a black and gold marbled canvas above a second canvas sprayed with thick white and silver paint, in a black shadow-box frame"><img class="detail" src="coco-after-dark-room.jpg" alt="" aria-hidden="true"><span class="tag">Canned Couture</span></div>
+        <figcaption><div><h3>Coco After Dark</h3><div class="meta">12 × 24 in</div></div><span class="price">$500</span></figcaption></figure>
+      <figure class="card" data-cat="couture" style="--frame:#D8141E"><div class="frame" data-slides><img class="slide on fit" src="coco-stripes-back.jpg" alt="Coco Stripes Back; Red: a glossy red spray can with a dripping black logo, mounted on a black and white striped canvas above a second striped canvas sprayed with thick red paint, in a black shadow-box frame"><img class="slide" src="coco-red-2.jpg" alt="Close-up of the red Chanel can with a dripping black logo above the striped canvas" loading="lazy"><img class="slide" src="coco-red-3.jpg" alt="Close-up of the thick red paint spray on the lower striped canvas, signed Sophia Rae" loading="lazy"><span class="tag">Canned Couture</span><button class="arrow prev" type="button" aria-label="Previous photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="arrow next" type="button" aria-label="Next photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="dots" aria-hidden="true"></div></div>
+        <figcaption><div><h3>Coco Stripes Back; Red</h3><div class="meta">12 × 24 in</div></div><span class="price">$500</span></figcaption></figure>
+      <figure class="card" data-cat="couture" style="--frame:#1F5FD6"><div class="frame"><img class="fit" src="coco-stripes-back-blue.jpg" alt="Coco Stripes Back; Blue: a glossy cobalt spray can draped in painted pearls over a black interlocking logo, mounted on a navy and white striped canvas, spraying thick cobalt paint, in a white shadow-box frame"><span class="tag">Canned Couture</span></div>
+        <figcaption><div><h3>Coco Stripes Back; Blue</h3><div class="meta">12 × 24 in</div></div><span class="price">$500</span></figcaption></figure>
+      <figure class="card" data-cat="couture" style="--frame:#A98BD8"><div class="frame" data-slides><img class="slide on fit" src="lady-coco-lavender.jpg" alt="Lady Coco; Lavender: a spray can painted as a woman with dark hair, logo sunglasses, red lips and a pearl necklace, mounted on white and gold marbled canvas, spraying lavender paint, in a white shadow-box frame with a lavender mat"><video class="slide" src="lady-coco-lavender.mp4" poster="lady-coco-lavender-poster.jpg" muted loop playsinline preload="metadata" aria-label="Video of Lady Coco; Lavender"></video><span class="tag">Canned Couture</span><button class="arrow prev" type="button" aria-label="Previous photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="arrow next" type="button" aria-label="Next photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="dots" aria-hidden="true"></div></div>
+        <figcaption><div><h3>Lady Coco; Lavender</h3><div class="meta">12 × 24 in</div></div><span class="price">$500</span></figcaption></figure>
+      <figure class="card" data-cat="couture" style="--frame:#D0181F"><div class="frame"><img class="fit" src="lady-coco-red.jpg" alt="Lady Coco; Red: a spray can painted as a woman with a black bob, logo sunglasses, red lips and a sculpted pearl necklace, mounted on a black and white striped canvas, spraying thick red paint"><span class="tag">Canned Couture</span></div>
+        <figcaption><div><h3>Lady Coco; Red</h3><div class="meta">12 × 24 in</div></div><span class="price">$500</span></figcaption></figure>
+      <figure class="card" data-cat="couture" style="--frame:#B9BEC8"><div class="frame"><img class="fit" src="lady-coco-white.jpg" alt="Lady Coco; White: a spray can painted as a woman with a black bob, rose-gold studded logo sunglasses, red lips and a sculpted pearl necklace, mounted on a black marbled canvas, spraying thick white paint"><span class="tag">Canned Couture</span></div>
+        <figcaption><div><h3>Lady Coco; White</h3><div class="meta">12 × 24 in</div></div><span class="price">$500</span></figcaption></figure>
+      <figure class="card" data-cat="couture" style="--frame:#D11A1A"><div class="frame" data-slides><img class="slide on" src="red-carpet-1.jpg" alt="Red Carpet Ready: a red monogram spray can mounted on a gold and blush textured canvas, spraying thick red paint, in a black shadow-box frame"><img class="slide" src="red-carpet-2.jpg" alt="Close-up of the red can with gold monogram flowers and the red paint spray" loading="lazy"><img class="slide" src="red-carpet-3.jpg" alt="Close-up of the red paint spray dripping off the canvas, signed Sophia Rae" loading="lazy"><span class="tag">Canned Couture</span><button class="arrow prev" type="button" aria-label="Previous photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="arrow next" type="button" aria-label="Next photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="dots" aria-hidden="true"></div></div>
+        <figcaption><div><h3>Red Carpet Ready</h3><div class="meta">12 × 24 in</div></div><span class="price">$500</span></figcaption></figure>
+      <figure class="card" data-cat="couture" style="--frame:#C9A23A"><div class="frame" data-slides><img class="slide on" src="chanel-no5-black-1.jpg" alt="Chanel N°5; Black: a black perfume-bottle spray can mounted on gold and silver textured canvas above a second canvas sprayed with thick black paint, in a black shadow-box frame with a white mat"><img class="slide" src="chanel-no5-black-2.jpg" alt="Close-up of the black can with a gold No. 5 perfume bottle drawing" loading="lazy"><img class="slide" src="chanel-no5-black-3.jpg" alt="Close-up of the black paint spray on the lower gold canvas, signed Sophia Rae" loading="lazy"><span class="tag">Canned Couture</span><button class="arrow prev" type="button" aria-label="Previous photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="arrow next" type="button" aria-label="Next photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="dots" aria-hidden="true"></div></div>
+        <figcaption><div><h3>Chanel N°5; Black</h3><div class="meta">12 × 24 in</div></div><span class="price">$500</span></figcaption></figure>
+      <figure class="card" data-cat="couture" style="--frame:#6A2FB5"><div class="frame" data-slides><img class="slide on fit" src="purple-goyard-main.jpg" alt="Purple Goyard: a purple chevron-pattern spray can mounted on a white marbled canvas, spraying thick purple paint, in a white shadow-box frame with a purple mat"><img class="slide" src="purple-goyard-2.jpg" alt="Close-up of the hand-painted purple chevron pattern on the can, with a paint pen adding details" loading="lazy"><span class="tag">Canned Couture</span><button class="arrow prev" type="button" aria-label="Previous photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="arrow next" type="button" aria-label="Next photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="dots" aria-hidden="true"></div></div>
+        <figcaption><div><h3>Purple Goyard</h3><div class="meta">12 × 24 in</div></div><span class="price">$500</span></figcaption></figure>
+      <figure class="card" data-cat="couture" style="--frame:#E87AA8"><div class="frame"><img class="fit" src="prowl-in-pink.jpg" alt="Prowl in Pink: a pink spray can painted with a tiger in gold glasses and a studded floral jacket, mounted on gold canvas, spraying thick pink paint, in a white shadow-box frame with a rose mat"><span class="tag">Canned Couture</span></div>
+        <figcaption><div><h3>Prowl in Pink</h3><div class="meta">12 × 24 in</div></div><span class="price">$500</span></figcaption></figure>
+      <figure class="card" data-cat="couture" style="--frame:#F2C81B"><div class="frame"><img class="fit" src="classic-gg-yellow.jpg" alt="Classic GG Yellow: a yellow spray can with green and red stripes and an interlocking-G logo, mounted on a black and silver marbled canvas, spraying thick yellow paint"><span class="tag">Canned Couture</span></div>
+        <figcaption><div><h3>Classic GG Yellow</h3><div class="meta">12 × 24 in</div></div><span class="price">$500</span></figcaption></figure>
+      <figure class="card" data-cat="couture" style="--frame:#E0141B"><div class="frame"><img class="fit" src="enzo.jpg" alt="Enzo: a red spray can with a yellow prancing-horse shield, mounted on a black and silver marbled canvas, spraying thick red paint, in a black shadow-box frame"><span class="tag">Canned Couture</span></div>
+        <figcaption><div><h3>Enzo</h3><div class="meta">12 × 24 in</div></div><span class="price">$500</span></figcaption></figure>
+      <figure class="card" data-cat="couture" style="--frame:#1B9CC4"><div class="frame" data-slides><img class="slide on" src="eyeconic.jpg" alt="Eyeconic: a light turquoise spray can painted with blue evil-eye symbols and gold accents, mounted on a gold and silver canvas, spraying thick turquoise and blue paint, in a black shadow-box frame"><img class="slide" src="eyeconic-2.jpg" alt="Close-up of the turquoise evil-eye can on the gold and silver canvas" loading="lazy"><img class="slide" src="eyeconic-3.jpg" alt="Close-up of the turquoise and blue paint spray dripping off the canvas, signed Sophia Rae" loading="lazy"><span class="tag">Canned Couture</span><button class="arrow prev" type="button" aria-label="Previous photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="arrow next" type="button" aria-label="Next photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="dots" aria-hidden="true"></div></div>
+        <figcaption><div><h3>Eyeconic</h3><div class="meta">12 × 24 in</div></div><span class="price">$500</span></figcaption></figure>
+      <figure class="card" data-cat="couture" style="--frame:#1E56C8"><div class="frame" data-slides><img class="slide on" src="santorini-1.jpg" alt="Santorini: a square black canvas splashed with blues, yellow, orange and gold drips, with a large white interlocking-C emblem and four sculpted spray cans spraying paint"><img class="slide" src="santorini-2.jpg" alt="Close-up of the neon yellow studded can spraying yellow paint" loading="lazy"><img class="slide" src="santorini-3.jpg" alt="Close-up of the light blue monogram can spraying pale blue paint" loading="lazy"><img class="slide" src="santorini-4.jpg" alt="Close-up of the orange can wrapped in blue ribbon, spraying royal blue paint" loading="lazy"><img class="slide" src="santorini-5.jpg" alt="Close-up of the light blue can with gold bees, spraying sky blue paint" loading="lazy"><img class="slide fit" src="santorini-6.jpg" alt="Close-up of the white emblem with a white camellia, over the splattered background" loading="lazy"><span class="tag">Canned Couture</span><button class="arrow prev" type="button" aria-label="Previous photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="arrow next" type="button" aria-label="Next photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="dots" aria-hidden="true"></div></div>
+        <figcaption><div><h3>Santorini</h3><div class="meta">36 × 36 in</div></div><span class="price">$5,000</span></figcaption></figure>
+      <figure class="card" data-cat="couture" style="--frame:#EE6FB0"><div class="frame" data-slides><img class="slide on fit" src="lisbon-1.jpg" alt="Lisbon: a square black canvas splattered with pastel pink, mint, yellow and red drips, with a large white interlocking-letter emblem and four sculpted spray cans spraying paint"><img class="slide" src="lisbon-2.jpg" alt="Close-up of the yellow can with a horse-and-carriage crest, spraying yellow paint" loading="lazy"><img class="slide" src="lisbon-3.jpg" alt="Close-up of the navy can painted with a striped snake and flowers, spraying navy paint" loading="lazy"><img class="slide" src="lisbon-4.jpg" alt="Close-up of the pink can draped in pearls, spraying pink paint" loading="lazy"><img class="slide" src="lisbon-5.jpg" alt="Close-up of the mint can painted with leopards, spraying mint paint" loading="lazy"><span class="tag">Canned Couture</span><button class="arrow prev" type="button" aria-label="Previous photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="arrow next" type="button" aria-label="Next photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="dots" aria-hidden="true"></div></div>
+        <figcaption><div><h3>Lisbon</h3><div class="meta">36 × 36 in</div></div><span class="price">$5,000</span></figcaption></figure>
+      <figure class="card" data-cat="couture" style="--frame:#E0262B"><div class="frame" data-slides><img class="slide on fit" src="tulum.jpg" alt="Tulum: a square black canvas splattered with red, turquoise, pink and tan drips, with a large white interlocking-C emblem and four sculpted spray cans spraying pink, gold, red and turquoise paint"><img class="slide" src="tulum-2.jpg" alt="Close-up of the blush can with a dripping black logo, spraying pink paint" loading="lazy"><img class="slide" src="tulum-3.jpg" alt="Close-up of the tan monogram Life is can spraying gold paint" loading="lazy"><img class="slide" src="tulum-4.jpg" alt="Close-up of the red pearl-trimmed label can spraying red paint" loading="lazy"><img class="slide fit" src="tulum-5.jpg" alt="Close-up of the light blue floral can spraying turquoise paint" loading="lazy"><span class="tag">Canned Couture</span><button class="arrow prev" type="button" aria-label="Previous photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="arrow next" type="button" aria-label="Next photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="dots" aria-hidden="true"></div></div>
+        <figcaption><div><h3>Tulum</h3><div class="meta">36 × 36 in</div></div><span class="price">$5,000</span></figcaption></figure>
+      <figure class="card" data-cat="couture" style="--frame:#B8975A"><div class="frame" data-slides><img class="slide on fit" src="vienna.jpg" alt="Vienna: a square gold canvas splattered with purple, red, navy and white drips, with a large white interlocking-C emblem and four sculpted spray cans spraying white, navy, red and purple paint"><img class="slide" src="vienna-2.jpg" alt="Close-up of the white can with a floral double-V wreath, spraying white paint" loading="lazy"><img class="slide" src="vienna-3.jpg" alt="Close-up of the black can with a striped snake and flowers, spraying navy paint" loading="lazy"><img class="slide" src="vienna-4.jpg" alt="Close-up of the red monogram can spraying red paint" loading="lazy"><img class="slide" src="vienna-5.jpg" alt="Close-up of the purple can with rhinestone lettering, spraying purple paint" loading="lazy"><span class="tag">Canned Couture</span><button class="arrow prev" type="button" aria-label="Previous photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="arrow next" type="button" aria-label="Next photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="dots" aria-hidden="true"></div></div>
+        <figcaption><div><h3>Vienna</h3><div class="meta">36 × 36 in</div></div><span class="price">$5,000</span></figcaption></figure>
+      <figure class="card" data-cat="couture" style="--frame:#1E8A44"><div class="frame" data-slides><img class="slide on fit" src="vienna-clock.jpg" alt="Time is Money: a square black canvas splattered with red, green, navy and yellow drips, with gold clock hands and hour markers at the center and four sculpted watch-brand spray cans spraying blue, green, gold and red paint"><img class="slide" src="time-is-money-2.jpg" alt="Close-up of the blue grid-pattern watch-brand can spraying blue paint" loading="lazy"><img class="slide" src="time-is-money-3.jpg" alt="Close-up of the green crown-logo can spraying green paint" loading="lazy"><img class="slide" src="time-is-money-4.jpg" alt="Close-up of the cream Geneve can spraying cream paint" loading="lazy"><img class="slide" src="time-is-money-5.jpg" alt="Close-up of the red script-logo can spraying red-orange paint" loading="lazy"><img class="slide" src="time-is-money-6.jpg" alt="Close-up of the working clock hands and gold hour markers over the splattered canvas" loading="lazy"><span class="tag">Canned Couture</span><button class="arrow prev" type="button" aria-label="Previous photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="arrow next" type="button" aria-label="Next photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="dots" aria-hidden="true"></div></div>
+        <figcaption><div><h3>Time is Money</h3><div class="meta">36 × 36 in</div><div class="note">*functional clock</div></div><span class="price">$5,000</span></figcaption></figure>
+      <figure class="card" data-cat="couture" style="--frame:#D94FC8"><div class="frame" data-slides><img class="slide on" src="istanbul-1.jpg" alt="Istanbul: a large square black canvas splattered with blue, pink, yellow and red drips, with a white interlocking-letter emblem and six sculpted spray cans spraying paint"><img class="slide" src="istanbul-2.jpg" alt="Close-up of the red can covered in monogram print and hand-lettered graffiti, spraying deep red paint" loading="lazy"><img class="slide" src="istanbul-3.jpg" alt="Close-up of the yellow can with a perfume bottle drawing, spraying yellow paint" loading="lazy"><img class="slide" src="istanbul-4.jpg" alt="Close-up of the pink can with a pearl-trimmed label and arrow, spraying pink paint" loading="lazy"><span class="tag">Canned Couture</span><button class="arrow prev" type="button" aria-label="Previous photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="arrow next" type="button" aria-label="Next photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="dots" aria-hidden="true"></div></div>
+        <figcaption><div><h3>Istanbul</h3><div class="meta">48 × 48 in</div></div><span class="price">$7,000</span></figcaption></figure>
+      <figure class="card" data-cat="couture" style="--frame:#2FBF71"><div class="frame" data-slides><img class="slide on fit" src="marrakesh-1.jpg" alt="Marrakesh: a large square black canvas splattered with green, orange, yellow, blue and red drips, with a white interlocking-letter emblem and six sculpted spray cans spraying paint"><img class="slide" src="marrakesh-2.jpg" alt="Close-up of the white emblem over the colorful splattered background" loading="lazy"><img class="slide" src="marrakesh-3.jpg" alt="Close-up of the green Medusa-pattern can and the plum pearl-trimmed can, spraying green and plum paint" loading="lazy"><img class="slide" src="marrakesh-4.jpg" alt="Close-up of the orange ribbon-wrapped carriage can and the red garden-print can, spraying orange and pink paint" loading="lazy"><img class="slide" src="marrakesh-5.jpg" alt="Close-up of the yellow perfume-bottle can and the blue monogram can, spraying yellow and blue paint" loading="lazy"><span class="tag">Canned Couture</span><button class="arrow prev" type="button" aria-label="Previous photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="arrow next" type="button" aria-label="Next photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="dots" aria-hidden="true"></div></div>
+        <figcaption><div><h3>Marrakesh</h3><div class="meta">48 × 48 in</div></div><span class="price">$7,000</span></figcaption></figure>
+      <figure class="card" data-cat="icons" style="--frame:#6B3FB8"><div class="frame"><img class="fit" src="the-last-laugh.jpg" alt="The Last Laugh: a painted grinning villain in a purple suit against a brick wall with red HA HA graffiti, holding a sculpted lime-green Giggle Gas spray can that pops off the canvas"><span class="tag">Living Icons</span></div>
+        <figcaption><div><h3>The Last Laugh</h3><div class="meta">16 × 20 in</div></div><span class="price">$600</span></figcaption></figure>
+      <figure class="card" data-cat="bounds" style="--frame:#4F9A2C"><div class="frame" data-slides><img class="slide on" src="off-the-tee-1.jpg" alt="Off the Tee: a heavily textured painting of a golfer mid-swing on a green course, with a sculpted 3D golf ball rising off the canvas"><img class="slide" src="off-the-tee-2.jpg" alt="Angled close-up of the dimpled 3D golf ball standing out from the thick textured paint" loading="lazy"><video class="slide" src="off-the-tee.mp4" poster="off-the-tee-poster.jpg" muted loop playsinline preload="metadata" aria-label="Video of Off the Tee showing the textured paint and 3D golf ball"></video><span class="tag">Out of Bounds</span><button class="arrow prev" type="button" aria-label="Previous photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="arrow next" type="button" aria-label="Next photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="dots" aria-hidden="true"></div></div>
+        <figcaption><div><h3>Off the Tee</h3><div class="meta">18 × 24 in</div></div><span class="price">$650</span></figcaption></figure>
+      <figure class="card" data-cat="bounds" style="--frame:#C8102E"><div class="frame" data-slides><img class="slide on" src="front-row-panthers-2.jpg" alt="Front Row at the Panthers: angled close-up of the sculpted 3D hockey puck flying off the textured ice, with a player in a red jersey behind it"><img class="slide fit" src="front-row-panthers-1.jpg" alt="Full view of the painting: a hockey player in a red jersey skating through a burst of ice spray, with the 3D puck flying off the canvas" loading="lazy"><video class="slide fit" src="front-row-panthers.mp4" poster="front-row-panthers-poster.jpg" muted loop playsinline preload="metadata" aria-label="Video of Front Row at the Panthers showing the textured ice and 3D puck"></video><span class="tag">Out of Bounds</span><button class="arrow prev" type="button" aria-label="Previous photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="arrow next" type="button" aria-label="Next photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="dots" aria-hidden="true"></div></div>
+        <figcaption><div><h3>Front Row at the Panthers</h3><div class="meta">18 × 24 in</div></div><span class="price">$650</span></figcaption></figure>
+      <figure class="card" data-cat="icons" style="--frame:#E8679A"><div class="frame" data-slides><img class="slide on fit" src="purr-fect-heist.jpg" alt="Purr-fect Heist: a painted pink cartoon panther peeking around a corner over a comic-strip collage background, holding a sculpted pink Panther Paint spray can that pops off the canvas"><video class="slide" src="purr-fect-heist.mp4" poster="purr-fect-heist-poster.jpg" muted loop playsinline preload="metadata" aria-label="Video of Purr-fect Heist"></video><span class="tag">Living Icons</span><button class="arrow prev" type="button" aria-label="Previous photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="arrow next" type="button" aria-label="Next photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="dots" aria-hidden="true"></div></div>
+        <figcaption><div><h3>Purr-fect Heist</h3><div class="meta">12 × 24 in</div></div><span class="price">$600</span></figcaption></figure>
+      <figure class="card" data-cat="icons" style="--frame:#E8A92E"><div class="frame" data-slides><img class="slide on" src="arkham-aether-1.jpg" alt="Arkham Aether: a painted caped hero leaping over a night city skyline, holding a sculpted yellow Arkham Aether spray can that pops off the canvas"><img class="slide" src="arkham-aether-2.jpg" alt="Angled view showing the 3D yellow spray can standing out from the canvas" loading="lazy"><span class="tag">Living Icons</span><button class="arrow prev" type="button" aria-label="Previous photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="arrow next" type="button" aria-label="Next photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="dots" aria-hidden="true"></div></div>
+        <figcaption><div><h3>Arkham Aether</h3><div class="meta">20 × 20 in</div></div><span class="price">$700</span></figcaption></figure>
+      <figure class="card" data-cat="icons" style="--frame:#D4161D"><div class="frame" data-slides><img class="slide on fit" src="iron-man-led.jpg" alt="Red and Gold Rising; LED Hand Repulsor-remote controlled: a painted armored hero flying through clouds past fighter jets, with a sculpted 3D red and gold hand reaching off the canvas and an LED light in its palm"><video class="slide fit" src="iron-man-led.mp4" poster="iron-man-led-poster.jpg" muted loop playsinline preload="metadata" aria-label="Video of the LED in the sculpted hand lighting up"></video><img class="slide" src="iron-man-show.jpg" alt="A young fan in a superhero costume reaching up to high-five the sculpted armored hand at an art show" loading="lazy"><span class="tag">Living Icons</span><button class="arrow prev" type="button" aria-label="Previous photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="arrow next" type="button" aria-label="Next photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="dots" aria-hidden="true"></div></div>
+        <figcaption><div><h3>Red and Gold Rising; LED Hand Repulsor-remote controlled</h3><div class="meta">18 × 24 in</div></div><span class="price">$850</span></figcaption></figure>
+      <figure class="card" data-cat="icons" style="--frame:#D51A1F"><div class="frame" data-slides><img class="slide on" src="racing-in-dubai.jpg" alt="Racing in Dubai: a sculpted red number 74 race car bursting off a canvas painted with a colorful blurred crowd and a Dubai Autodrome wall"><video class="slide" src="racing-in-dubai.mp4" poster="racing-in-dubai-poster.jpg" muted loop playsinline preload="metadata" aria-label="Video of Racing in Dubai showing the 3D race car from different angles"></video><video class="slide" src="racing-in-dubai-2.mp4" poster="racing-in-dubai-2-poster.jpg" muted loop playsinline preload="metadata" aria-label="Video of Racing in Dubai from the other side, showing the back of the 3D race car"></video><span class="tag">Living Icons</span><button class="arrow prev" type="button" aria-label="Previous photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="arrow next" type="button" aria-label="Next photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="dots" aria-hidden="true"></div></div>
+        <figcaption><div><h3>Racing in Dubai</h3><div class="meta">Size on request</div></div><span class="price">$9,500</span></figcaption></figure>
+      <figure class="card" data-cat="icons" style="--frame:#2B5FB8"><div class="frame" data-slides><img class="slide on" src="friendly-neighborhood.jpg" alt="Friendly Neighborhood: a square canvas of a red and blue masked hero swinging over a gray city skyline under a blue sky, with a sculpted 3D hand reaching out of the canvas"><video class="slide fit" src="friendly-neighborhood.mp4" poster="friendly-neighborhood-poster.jpg" muted loop playsinline preload="metadata" aria-label="Video of Friendly Neighborhood showing the sculpted hand from different angles"></video><video class="slide" src="racing-in-dubai-2.mp4" poster="racing-in-dubai-2-poster.jpg" muted loop playsinline preload="metadata" aria-label="Video of Racing in Dubai from the other side, showing the back of the 3D race car"></video><span class="tag">Living Icons</span><button class="arrow prev" type="button" aria-label="Previous photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="arrow next" type="button" aria-label="Next photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="dots" aria-hidden="true"></div></div>
+        <figcaption><div><h3>Friendly Neighborhood</h3><div class="meta">20 × 20 in</div></div><span class="price">$550</span></figcaption></figure>
+      <div class="cat-intro" data-cat="custom" hidden><div class="cat-hero-name">Custom<br>Products</div><p>The Custom Products Collection turns the things you love into <strong class="em-word">one-of-a-kind</strong> gifts, hand painting everything from anniversary bottles to game-day jackets, jeans and sneakers that show you truly know them.</p></div>
+      <p class="cat-note" data-cat="custom" hidden>*please email for inquiries about pricing as each custom job varies depending on details and materials</p>
+      <div class="subhead" data-cat="custom" hidden><h3>Custom AF1s</h3><span>Hand-painted Air Force 1s</span></div>
+      <figure class="card" data-cat="custom" style="--frame:#7DC520"><div class="frame" data-slides><img class="slide on fit" src="merry-grinchmas.jpg" alt="Merry Grinchmas: a pair of white kids' Air Force 1s hand-painted with lime green panels, red and white peppermint swooshes, holiday characters and the words Merry Grinchmas"><img class="slide fit" src="merry-grinchmas-2.jpg" alt="Side view of the Merry Grinchmas AF1s showing the peppermint swoosh and Merry Grinchmas lettering" loading="lazy"><video class="slide" src="merry-grinchmas.mp4" poster="merry-grinchmas-3.jpg" muted loop playsinline preload="metadata" aria-label="Video of the Merry Grinchmas AF1s on a marble table outdoors"></video><span class="tag">Custom AF1s</span><button class="arrow prev" type="button" aria-label="Previous photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="arrow next" type="button" aria-label="Next photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="dots" aria-hidden="true"></div></div>
+        <figcaption><div><h3>Merry Grinchmas</h3><div class="meta">Hand-painted Air Force 1s</div></div></figcaption></figure>
+      <figure class="card" data-cat="custom" style="--frame:#B3122E"><div class="frame" data-slides><img class="slide on" src="brick-af1-1.jpg" alt="Custom Name+Number Brick AF1s: red, white and grey sneakers with hand-painted brick-wall swooshes"><img class="slide fit" src="brick-af1-2.jpg" alt="Side view of both shoes showing the cracked brick-wall swooshes" loading="lazy"><img class="slide" src="brick-af1-3.jpg" alt="Back view with the name CHRIS on one heel and the number 53 on the other" loading="lazy"><span class="tag">Custom AF1s</span><button class="arrow prev" type="button" aria-label="Previous photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="arrow next" type="button" aria-label="Next photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="dots" aria-hidden="true"></div></div>
+        <figcaption><div><h3>Custom Name+Number Brick AF1s</h3><div class="meta">Hand-painted Air Force 1s</div></div></figcaption></figure>
+      <figure class="card" data-cat="custom" style="--frame:#1F4FD1"><div class="frame" data-slides><img class="slide on" src="optimus-af1-1.jpg" alt="Optimus Prime AF1s: red and blue sneakers hand-painted with robot armor panels, a black swoosh and a faction emblem on the heel"><img class="slide" src="optimus-af1-2.jpg" alt="Front view of the toes painted with silver and blue robot armor details and blue laces" loading="lazy"><span class="tag">Custom AF1s</span><button class="arrow prev" type="button" aria-label="Previous photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="arrow next" type="button" aria-label="Next photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="dots" aria-hidden="true"></div></div>
+        <figcaption><div><h3>Optimus Prime AF1s</h3><div class="meta">Hand-painted Air Force 1s</div></div></figcaption></figure>
+      <figure class="card" data-cat="custom" style="--frame:#0E7A3E"><div class="frame" data-slides><img class="slide on" src="masters-af1-1.jpg" alt="Masters AF1s: white sneakers with green swooshes, yellow trim and a hand-painted golf flag on each swoosh"><img class="slide" src="masters-af1-2.jpg" alt="Back view with MATT painted on one heel and a golf flag on the other" loading="lazy"><span class="tag">Custom AF1s</span><button class="arrow prev" type="button" aria-label="Previous photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="arrow next" type="button" aria-label="Next photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="dots" aria-hidden="true"></div></div>
+        <figcaption><div><h3>Masters AF1s</h3><div class="meta">Hand-painted Air Force 1s</div></div></figcaption></figure>
+      <figure class="card" data-cat="custom" style="--frame:#C8952E"><div class="frame" data-slides><img class="slide on" src="lion-king-af1-1.jpg" alt="Lion King AF1s: gold and red-orange sneakers with red laces, each toe hand-painted with a different lion face"><img class="slide" src="lion-king-af1-new2.jpg" alt="Close-up of the right shoe with a smiling lion king face painted on the toe" loading="lazy"><img class="slide" src="lion-king-af1-new3.jpg" alt="Close-up of the left shoe with a scarred dark-maned lion face painted on the toe" loading="lazy"><img class="slide fit" src="lion-king-af1-2.jpg" alt="Side view of both shoes painted with sunset silhouettes, a lion cub emblem and Hakuna Matata lettering" loading="lazy"><span class="tag">Custom AF1s</span><button class="arrow prev" type="button" aria-label="Previous photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="arrow next" type="button" aria-label="Next photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="dots" aria-hidden="true"></div></div>
+        <figcaption><div><h3>Lion King AF1s</h3><div class="meta">Hand-painted Air Force 1s</div></div></figcaption></figure>
+      <figure class="card" data-cat="custom" style="--frame:#008E97"><div class="frame" data-slides><img class="slide on fit" src="dolphins-af1-1.jpg" alt="Miami Dolphins AF1s: one aqua and one orange sneaker, hand-painted with team logos on the toes, Fins Up and Miami Dolphins lettering on the sides"><img class="slide" src="dolphins-af1-2.jpg" alt="The aqua shoe stacked behind the orange shoe, showing Miami Dolphins lettering and the leaping dolphin logo on the orange toe" loading="lazy"><img class="slide" src="dolphins-af1-3.jpg" alt="The orange shoe stacked on the aqua shoe, showing Fins Up lettering and the classic dolphin logo on the aqua toe" loading="lazy"><video class="slide" src="dolphins-af1.mp4" poster="dolphins-af1-poster.jpg" muted loop playsinline preload="metadata" aria-label="Video of the Miami Dolphins AF1s"></video><span class="tag">Custom AF1s</span><button class="arrow prev" type="button" aria-label="Previous photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="arrow next" type="button" aria-label="Next photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="dots" aria-hidden="true"></div></div>
+        <figcaption><div><h3>Miami Dolphins AF1s</h3><div class="meta">Hand-painted Air Force 1s</div></div></figcaption></figure>
+      <figure class="card" data-cat="custom" style="--frame:#C8202E"><div class="frame" data-slides><img class="slide on" src="school-af1-1.jpg" alt="Local Highschool + Sport Custom AF1s: red, grey and white sneakers hand-painted with a school crest on the toe, SA initials and a football flying through goalposts on the heel"><img class="slide" src="school-af1-2.jpg" alt="Both shoes from the front showing the school crest on each toe and Go Scots graffiti lettering on the side" loading="lazy"><img class="slide fit" src="school-af1-3.jpg" alt="Back view of the heels with SA and a football through goalposts on one, and a personalized name on the other" loading="lazy"><video class="slide" src="school-af1.mp4" poster="school-af1-poster.jpg" muted loop playsinline preload="metadata" aria-label="Video of the Local Highschool + Sport Custom AF1s"></video><span class="tag">Custom AF1s</span><button class="arrow prev" type="button" aria-label="Previous photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="arrow next" type="button" aria-label="Next photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="dots" aria-hidden="true"></div></div>
+        <figcaption><div><h3>Local Highschool + Sport Custom AF1s</h3><div class="meta">Hand-painted Air Force 1s</div></div></figcaption></figure>
+      <figure class="card" data-cat="custom" style="--frame:#9E1B32"><div class="frame" data-slides><img class="slide on" src="bama-af1-1.jpg" alt="Bama Roll Tide AF1s: crimson, grey and white sneakers hand-painted with a script A, an elephant mascot on the heel and BAMA lettering"><video class="slide" src="bama-af1.mp4" poster="bama-af1-poster.jpg" muted loop playsinline preload="metadata" aria-label="Video of the Bama Roll Tide AF1s"></video><span class="tag">Custom AF1s</span><button class="arrow prev" type="button" aria-label="Previous photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="arrow next" type="button" aria-label="Next photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="dots" aria-hidden="true"></div></div>
+        <figcaption><div><h3>Bama Roll Tide AF1s</h3><div class="meta">Hand-painted Air Force 1s</div></div><span class="price">$150</span></figcaption></figure>
+      <figure class="card" data-cat="custom" style="--frame:#1E4FB8"><div class="frame" data-slides><img class="slide on" src="penn-state-af1-1.jpg" alt="We Are Penn State AF1s: white sneakers with blue paw prints painted along the swooshes and WE. ARE. PENN STATE. lettered on the heels"><img class="slide fit" src="penn-state-af1-2.jpg" alt="Side view of both heels showing the paw-print swooshes and WE. ARE. PENN STATE. lettering" loading="lazy"><video class="slide" src="penn-state-af1.mp4" poster="penn-state-af1-poster.jpg" muted loop playsinline preload="metadata" aria-label="Video of the We Are Penn State AF1s"></video><span class="tag">Custom AF1s</span><button class="arrow prev" type="button" aria-label="Previous photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="arrow next" type="button" aria-label="Next photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="dots" aria-hidden="true"></div></div>
+        <figcaption><div><h3>We Are Penn State AF1s</h3><div class="meta">Hand-painted Air Force 1s</div></div></figcaption></figure>
+      <figure class="card" data-cat="custom" style="--frame:#1F8A3A"><div class="frame" data-slides><img class="slide on" src="jungle-book-af1-1.jpg" alt="Jungle Book AF1s: white sneakers with green swooshes, hand-painted with jungle leaves and storybook animal characters on the toes"><img class="slide fit" src="jungle-book-af1-2.jpg" alt="Side view of one shoe with jungle leaves wrapping around the base" loading="lazy"><img class="slide fit" src="jungle-book-af1-3.jpg" alt="Both shoes from the side showing the painted jungle foliage around the whole base" loading="lazy"><span class="tag">Custom AF1s</span><button class="arrow prev" type="button" aria-label="Previous photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="arrow next" type="button" aria-label="Next photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="dots" aria-hidden="true"></div></div>
+        <figcaption><div><h3>Jungle Book AF1s</h3><div class="meta">Hand-painted Air Force 1s</div></div></figcaption></figure>
+      <figure class="card" data-cat="custom" style="--frame:#B8232F"><div class="frame" data-slides><img class="slide on fit" src="golden-goose-1.jpg" alt="Custom Golden Goose sneakers: red and cream leather sneakers hand-painted with a school mascot on the toe, SA initials, crossed lacrosse sticks and a name on the heel"><video class="slide" src="golden-goose.mp4" poster="golden-goose-poster.jpg" muted loop playsinline preload="metadata" aria-label="Video of the custom Golden Goose sneakers"></video><span class="tag">Custom Sneakers</span><button class="arrow prev" type="button" aria-label="Previous photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="arrow next" type="button" aria-label="Next photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="dots" aria-hidden="true"></div></div>
+        <figcaption><div><h3>Custom Golden Goose; Local Highschool Mascot, Logo, Sport, and Name</h3><div class="meta">Hand-painted Golden Goose sneakers</div></div></figcaption></figure>
+      <div class="subhead" data-cat="custom" hidden><h3>Custom Painted Bottles</h3><span>Hand-painted bottles</span></div>
+      <figure class="card" data-cat="custom" style="--frame:#1F5A3A"><div class="frame"><img src="packers-bottle-1.jpg" alt="Green Bay Packers Bourbon Bottle: front hand-painted with Lambeau Field, the Packers end zone and a green stadium sign, with a personalized birthday message painted on the back"><img class="detail" src="packers-bottle-2.jpg" alt="" aria-hidden="true"><span class="tag">Custom Painted Bottles</span></div>
+        <figcaption><div><h3>Green Bay Packers Bourbon Bottle with Personalized Message</h3><div class="meta">Hand-painted bottle</div></div></figcaption></figure>
+      <figure class="card" data-cat="custom" style="--frame:#2A4FB8"><div class="frame" data-slides><img class="slide on" src="bourbon-stadium-1.jpg" alt="Custom Bourbon Bottle; Stadium+Name: a bourbon bottle hand-painted with a college football stadium, fireworks and the name CHRIS, on a wooden bar shelf"><img class="slide" src="bourbon-stadium-2.jpg" alt="Angled view of the bottle showing PONY UP painted down the side" loading="lazy"><video class="slide" src="bourbon-stadium.mp4" poster="bourbon-stadium-poster.jpg" muted loop playsinline preload="metadata" aria-label="Video of the hand-painted stadium bourbon bottles outdoors in the sun"></video><span class="tag">Custom Painted Bottles</span><button class="arrow prev" type="button" aria-label="Previous photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="arrow next" type="button" aria-label="Next photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="dots" aria-hidden="true"></div></div>
+        <figcaption><div><h3>Custom Bourbon Bottle; Stadium+Name</h3><div class="meta">Hand-painted bottle</div></div><span class="price">$200</span></figcaption></figure>
+      <figure class="card" data-cat="custom" style="--frame:#3E7BE0"><div class="frame" data-slides><img class="slide on" src="hydrangeas-1.jpg" alt="Hand Painted Hydrangeas: a champagne bottle painted black with blue hydrangeas and green leaves, and Happy 25th Birthday Lauren! lettered in gold"><img class="slide" src="hydrangeas-2.jpg" alt="Side view of the bottle showing two large blue hydrangea blooms over the label" loading="lazy"><img class="slide" src="hydrangeas-3.jpg" alt="Back view of the bottle covered in painted blue hydrangeas" loading="lazy"><img class="slide" src="hydrangeas-4.jpg" alt="The bottle on a table beneath a chandelier, showing the gold birthday message and hydrangeas" loading="lazy"><span class="tag">Custom Painted Bottles</span><button class="arrow prev" type="button" aria-label="Previous photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="arrow next" type="button" aria-label="Next photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="dots" aria-hidden="true"></div></div>
+        <figcaption><div><h3>Hand Painted Hydrangeas</h3><div class="meta">Hand-painted bottle</div></div></figcaption></figure>
+      <figure class="card" data-cat="custom" style="--frame:#C5050C"><div class="frame" data-slides><img class="slide on" src="wisconsin-bottle-1.jpg" alt="Wisconsin Football Stadium + Personal Message Custom Bourbon: a bourbon bottle hand-painted with a red and white college football stadium and Wisconsin end zones, on a sunny bar top"><img class="slide" src="wisconsin-bottle-2.jpg" alt="Back of the bottle hand-lettered in gold: Happy Father's Day '26" loading="lazy"><video class="slide" src="wisconsin-bottle.mp4" poster="wisconsin-bottle-poster.jpg" muted loop playsinline preload="metadata" aria-label="Video of the Wisconsin stadium bourbon bottle"></video><span class="tag">Custom Painted Bottles</span><button class="arrow prev" type="button" aria-label="Previous photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="arrow next" type="button" aria-label="Next photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="dots" aria-hidden="true"></div></div>
+        <figcaption><div><h3>Wisconsin Football Stadium + Personal Message Custom Bourbon</h3><div class="meta">Hand-painted bottle</div></div></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+
+
+<section class="subpage" id="all-collections" hidden>
+  <div class="wrap">
+    <a class="back" href="#top">← Back to home</a>
+    <div class="sub-head">
+      <div class="label">Sophia Rae Designs</div>
+      <h2>Collections</h2>
+      <p>Choose a collection to explore its pieces.</p>
+    </div>
+    <div class="col-grid">
+      <a class="col-box" href="#c-couture" style="--frame:#1E56C8"><img src="santorini-1.jpg" alt="Santorini, a Canned Couture piece" loading="lazy"><span class="col-text"><span class="col-name">Canned Couture</span><span class="col-sub">Luxury meets graffiti</span><span class="col-go">View collection →</span></span></a>
+      <a class="col-box" href="#c-icons" style="--frame:#E8679A"><img src="purr-fect-heist.jpg" alt="Purr-fect Heist, a Living Icons piece" loading="lazy"><span class="col-text"><span class="col-name">Living Icons</span><span class="col-sub">Beloved characters in 3D</span><span class="col-go">View collection →</span></span></a>
+      <a class="col-box" href="#c-bounds" style="--frame:#4F9A2C"><img src="off-the-tee-1.jpg" alt="Off the Tee, an Out of Bounds piece" loading="lazy"><span class="col-text"><span class="col-name">Out of Bounds</span><span class="col-sub">The motion of sport</span><span class="col-go">View collection →</span></span></a>
+      <a class="col-box" href="#c-custom" style="--frame:#B3122E"><span class="col-split"><img src="brick-af1-1.jpg" alt="Custom Name+Number Brick AF1s" loading="lazy"><img src="wisconsin-bottle-1.jpg" alt="Wisconsin Football Stadium custom painted bourbon bottle" loading="lazy"></span><span class="col-text"><span class="col-name">Custom Products</span><span class="col-sub">Hand-painted sneakers and bottles</span><span class="col-go">View collection →</span></span></a>
+    </div>
+  </div>
+</section>
+
+
+<section class="subpage" id="can-builder" hidden>
+  <div class="wrap">
+    <a class="back" href="#selections">← Back to Design Your Own</a>
+    <div class="sub-head">
+      <div class="label">Canned Couture · Custom</div>
+      <h2>See your custom piece come to life</h2>
+      <p>Start by choosing a single-can or a four-can piece, then pick colors and designs. Your piece updates as you go. When you love it, send it to Sophia and she'll get back to you with a rendering.</p>
+    </div>
+    <section class="b-group b-size"><h3><span>1</span> Choose your piece</h3><div class="b-sizes" role="group" aria-label="Piece size"><a class="b-size-opt on" href="#can-builder" aria-current="page"><img src="builder/thumb.jpg" alt=""><span><strong>Single can</strong><em>12 × 24 in · one can, background of your choice</em></span></a><a class="b-size-opt" href="#four-builder"><img src="builder/four/thumb.jpg" alt=""><span><strong>Four cans</strong><em>36 × 36 in · four cans on black with matching splatter</em></span></a></div></section>
+    <div class="builder">
+      <div class="b-preview">
+        <div class="b-frame"><canvas id="b-canvas" width="613" height="1288" aria-label="Preview of your custom piece"></canvas></div>
+        <p class="b-summary" id="b-summary" aria-live="polite"></p>
+      </div>
+      <div class="b-options">
+        <section class="b-group"><h3><span>2</span> Background</h3><div class="b-bgs" id="b-bgs" role="group" aria-label="Background"></div></section>
+        <section class="b-group"><h3><span>3</span> Can &amp; spray color</h3>
+          <div class="b-picker">
+            <div class="b-wheel-wrap"><canvas id="b-wheel" width="520" height="520" aria-label="Color wheel. Drag to pick a color."></canvas><span class="b-knob" id="b-knob" aria-hidden="true"></span></div>
+            <div class="b-pick-side">
+              <div class="b-current"><i id="b-swatch"></i><div><strong id="b-cname">Grey</strong><span id="b-chex">#9A9A9A</span></div></div>
+              <label class="b-shade" for="b-shade">Shade <span>dark to light</span></label>
+              <input type="range" id="b-shade" min="8" max="100" value="60" aria-label="Shade, from dark to light">
+              <label class="b-hexlab" for="b-hex">Or type a color code</label>
+              <input type="text" id="b-hex" value="#9A9A9A" maxlength="7" spellcheck="false" autocomplete="off">
+            </div>
+          </div></section>
+        <section class="b-group"><h3><span>4</span> Design on the can</h3>
+          <p class="b-hint">Each design is shown on the can color you picked in step 2.</p>
+          <div class="b-designs" id="b-designs" role="group" aria-label="Design on the can"></div></section>
+        <div class="b-actions">
+          <a class="btn" id="b-send" href="#">Email this design to Sophia</a>
+          <button class="btn alt" id="b-copy" type="button">Copy design details</button>
+          <button class="b-reset" id="b-reset" type="button">Start over</button>
+          <span id="b-copied" aria-live="polite"></span>
+        </div>
+        <p class="b-note">This is a digital preview. Every piece is hand-painted by Sophia, so your finished piece will have its own texture and detail.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="subpage" id="four-builder" hidden>
+  <div class="wrap">
+    <a class="back" href="#selections">← Back to Design Your Own</a>
+    <div class="sub-head">
+      <div class="label">Canned Couture · Custom</div>
+      <h2>See your custom piece come to life</h2>
+      <p>Start by choosing a single-can or a four-can piece, then pick colors and designs. Your piece updates as you go. When you love it, send it to Sophia and she'll get back to you with a rendering.</p>
+    </div>
+    <section class="b-group b-size"><h3><span>1</span> Choose your piece</h3><div class="b-sizes" role="group" aria-label="Piece size"><a class="b-size-opt" href="#can-builder"><img src="builder/thumb.jpg" alt=""><span><strong>Single can</strong><em>12 × 24 in · one can, background of your choice</em></span></a><a class="b-size-opt on" href="#four-builder" aria-current="page"><img src="builder/four/thumb.jpg" alt=""><span><strong>Four cans</strong><em>36 × 36 in · four cans on black with matching splatter</em></span></a></div></section>
+    <div class="builder">
+      <div class="b-preview">
+        <div class="b-frame sq"><canvas id="f4-canvas" width="1000" height="1009" aria-label="Preview of your four-can piece"></canvas></div>
+        <p class="b-summary" id="f4-summary" aria-live="polite"></p>
+      </div>
+      <div class="b-options">
+        <section class="b-group"><h3><span>2</span> Pick a can</h3>
+          <p class="b-hint">Or tap a can on the picture.</p>
+          <div class="f4-cans" id="f4-cans" role="group" aria-label="Which can"></div></section>
+        <section class="b-group"><h3><span>3</span> Can &amp; spray color</h3>
+          <div class="b-picker">
+            <div class="b-wheel-wrap"><canvas id="f4-wheel" width="520" height="520" aria-label="Color wheel. Drag to pick a color."></canvas><span class="b-knob" id="f4-knob" aria-hidden="true"></span></div>
+            <div class="b-pick-side">
+              <div class="b-current"><i id="f4-swatch"></i><div><strong id="f4-cname">Sky blue</strong><span id="f4-chex">#A9D3EF</span></div></div>
+              <label class="b-shade" for="f4-shade">Shade <span>dark to light</span></label>
+              <input type="range" id="f4-shade" min="8" max="100" value="94" aria-label="Shade, from dark to light">
+              <label class="b-hexlab" for="f4-hex">Or type a color code</label>
+              <input type="text" id="f4-hex" value="#A9D3EF" maxlength="7" spellcheck="false" autocomplete="off">
+            </div>
+          </div></section>
+        <section class="b-group"><h3><span>4</span> Design on the can</h3>
+          <p class="b-hint">Each design is shown on the color of the can you picked.</p>
+          <div class="b-designs" id="f4-designs" role="group" aria-label="Design on the can"></div></section>
+        <div class="b-actions">
+          <a class="btn" id="f4-send" href="#">Email this design to Sophia</a>
+          <button class="btn alt" id="f4-copy" type="button">Copy design details</button>
+          <button class="b-reset" id="f4-reset" type="button">Start over</button>
+          <span id="f4-copied" aria-live="polite"></span>
+        </div>
+        <p class="b-note">This is a digital preview. Every piece is hand-painted by Sophia, so your finished piece will have its own texture and detail.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="subpage" id="selections" hidden>
+  <div class="wrap">
+    <a class="back" href="#collections">← Back to collections</a>
+    <div class="sub-head">
+      <div class="label">Canned Couture · Custom</div>
+      <h2>Find Inspiration from Previous Canned Couture</h2>
+      <p>This page is meant to help spark your creativity and get an idea for your own custom piece. All photos below are examples of designs Sophia has previously done, and can be used to find inspiration for your own piece. Any design can be replicated with colors of your choosing. Mention the design number when you get in touch with Sophia, or use the <a class="inline-link" href="#can-builder">“See your custom piece come to life” page</a> below to design your very own Canned Couture!</p>
+      <div class="order-box"><span class="ob-title">How to order:</span> Email <strong class="email-inline">sophiaklepper@me.com</strong> with what size painting you want (12x24, 36x36, or 48x48), background and specifications for each can you want (brand, style number, and color) and she will get back to you with a rendering!</div>
+      <p class="example"><span>Example:</span> 12x24 painting on white marble with design C6 in lavender purple.</p>
+    </div>
+    <a class="builder-cta" href="#can-builder"><img src="builder/thumb.jpg" alt=""><span class="bc-text"><span class="bc-title">See your custom piece come to life!</span><span class="bc-sub">Choose a single-can 12x24 or a four-can 36x36 piece, then pick colors and designs and watch your piece come together.</span><span class="bc-go">Start designing →</span></span></a>
+    <div class="brand-index" role="navigation" aria-label="Brands">
+      <a href="#brand-chanel" data-jump="brand-chanel">Chanel · 12</a>
+      <a href="#brand-hermes" data-jump="brand-hermes">Hermès · 3</a>
+      <a href="#brand-prada" data-jump="brand-prada">Prada · 4</a>
+      <a href="#brand-gucci" data-jump="brand-gucci">Gucci · 8</a>
+      <a href="#brand-rolex" data-jump="brand-rolex">Rolex · 3</a>
+      <a href="#brand-valentino" data-jump="brand-valentino">Valentino · 2</a>
+      <a href="#brand-dior" data-jump="brand-dior">Dior · 2</a>
+    </div>
+    <section class="brand" id="brand-chanel">
+      <div class="brand-head"><h3>Chanel</h3><span>12 designs</span></div>
+      <ul class="cans">
+          <li><figure class="can-opt"><div class="pic"><img src="can-chanel-1.jpg" alt="Chanel design 1: black with pearl-studded white drip logo" loading="lazy"></div><figcaption><span class="num">C1</span><strong>Black with pearl-studded white drip logo</strong><span class="from">As seen in Urban Elegance</span></figcaption></figure></li>
+          <li><figure class="can-opt"><div class="pic"><img src="can-chanel-2.jpg" alt="Chanel design 2: pink with pearl-outlined logo" loading="lazy"></div><figcaption><span class="num">C2</span><strong>Pink with pearl-outlined logo</strong><span class="from">As seen in Pretty in Pearls</span></figcaption></figure></li>
+          <li><figure class="can-opt"><div class="pic"><img src="can-chanel-3.jpg" alt="Chanel design 3: white with black drip logo" loading="lazy"></div><figcaption><span class="num">C3</span><strong>White with black drip logo</strong><span class="from">As seen in Coco After Dark</span></figcaption></figure></li>
+          <li><figure class="can-opt"><div class="pic"><img src="can-chanel-4.jpg" alt="Chanel design 4: red with black drip logo" loading="lazy"></div><figcaption><span class="num">C4</span><strong>Red with black drip logo</strong><span class="from">As seen in Coco Stripes Back; Red</span></figcaption></figure></li>
+          <li><figure class="can-opt"><div class="pic"><img src="can-chanel-5.jpg" alt="Chanel design 5: cobalt with pearl strands" loading="lazy"></div><figcaption><span class="num">C5</span><strong>Cobalt with pearl strands</strong><span class="from">As seen in Coco Stripes Back; Blue</span></figcaption></figure></li>
+          <li><figure class="can-opt"><div class="pic"><img src="can-chanel-6.jpg" alt="Chanel design 6: pink with pearl strands" loading="lazy"></div><figcaption><span class="num">C6</span><strong>Pink with pearl strands</strong><span class="from">As seen in Lisbon</span></figcaption></figure></li>
+          <li><figure class="can-opt"><div class="pic"><img src="can-chanel-7.jpg" alt="Chanel design 7: blush with black drip logo" loading="lazy"></div><figcaption><span class="num">C7</span><strong>Blush with black drip logo</strong><span class="from">As seen in Tulum</span></figcaption></figure></li>
+          <li><figure class="can-opt"><div class="pic"><img src="can-chanel-8.jpg" alt="Chanel design 8: yellow with no. 5 perfume bottle" loading="lazy"></div><figcaption><span class="num">C8</span><strong>Yellow with No. 5 perfume bottle</strong><span class="from">As seen in Istanbul</span></figcaption></figure></li>
+          <li><figure class="can-opt"><div class="pic"><img src="can-chanel-9.jpg" alt="Chanel design 9: black with gold no. 5 perfume bottle" loading="lazy"></div><figcaption><span class="num">C9</span><strong>Black with gold No. 5 perfume bottle</strong><span class="from">As seen in Chanel N°5; Black</span></figcaption></figure></li>
+          <li><figure class="can-opt"><div class="pic"><img src="can-chanel-10.jpg" alt="Chanel design 10: lady coco in lavender with purple logo sunglasses and pearls" loading="lazy"></div><figcaption><span class="num">C10</span><strong>Lady Coco in lavender with purple logo sunglasses and pearls</strong><span class="from">As seen in Lady Coco; Lavender</span></figcaption></figure></li>
+          <li><figure class="can-opt"><div class="pic"><img src="can-chanel-11.jpg" alt="Chanel design 11: lady coco in red with red logo sunglasses and pearls" loading="lazy"></div><figcaption><span class="num">C11</span><strong>Lady Coco in red with red logo sunglasses and pearls</strong><span class="from">As seen in Lady Coco; Red</span></figcaption></figure></li>
+          <li><figure class="can-opt"><div class="pic"><img src="can-chanel-12.jpg" alt="Chanel design 12: lady coco in white with rose-gold studded sunglasses and pearls" loading="lazy"></div><figcaption><span class="num">C12</span><strong>Lady Coco in white with rose-gold studded sunglasses and pearls</strong><span class="from">As seen in Lady Coco; White</span></figcaption></figure></li>
+      </ul>
+    </section>
+    <section class="brand" id="brand-hermes">
+      <div class="brand-head"><h3>Hermès</h3><span>3 designs</span></div>
+      <ul class="cans">
+          <li><figure class="can-opt"><div class="pic"><img src="can-hermes-1.jpg" alt="Hermès design 1: orange with ribbon wrap and carriage logo" loading="lazy"></div><figcaption><span class="num">H1</span><strong>Orange with ribbon wrap and carriage logo</strong><span class="from">As seen in Mane Attraction</span></figcaption></figure></li>
+          <li><figure class="can-opt"><div class="pic"><img src="can-hermes-2.jpg" alt="Hermès design 2: red-orange with carriage and h crest" loading="lazy"></div><figcaption><span class="num">H2</span><strong>Red-orange with carriage and H crest</strong><span class="from">As seen in Mane Attraction-The Equestrian Edit</span></figcaption></figure></li>
+          <li><figure class="can-opt"><div class="pic"><img src="can-hermes-3.jpg" alt="Hermès design 3: yellow pattern with carriage and h crest" loading="lazy"></div><figcaption><span class="num">H3</span><strong>Yellow pattern with carriage and H crest</strong><span class="from">As seen in Lisbon</span></figcaption></figure></li>
+      </ul>
+    </section>
+    <section class="brand" id="brand-prada">
+      <div class="brand-head"><h3>Prada</h3><span>4 designs</span></div>
+      <ul class="cans">
+          <li><figure class="can-opt"><div class="pic"><img src="can-prada-1.jpg" alt="Prada design 1: mint with leopards and gold lettering" loading="lazy"></div><figcaption><span class="num">P1</span><strong>Mint with leopards and gold lettering</strong><span class="from">As seen in Lisbon</span></figcaption></figure></li>
+          <li><figure class="can-opt"><div class="pic"><img src="can-prada-2.jpg" alt="Prada design 2: red with pearl-trimmed label and arrow" loading="lazy"></div><figcaption><span class="num">P2</span><strong>Red with pearl-trimmed label and arrow</strong><span class="from">As seen in Tulum</span></figcaption></figure></li>
+          <li><figure class="can-opt"><div class="pic"><img src="can-prada-3.jpg" alt="Prada design 3: purple with rhinestone lettering" loading="lazy"></div><figcaption><span class="num">P3</span><strong>Purple with rhinestone lettering</strong><span class="from">As seen in Vienna</span></figcaption></figure></li>
+          <li><figure class="can-opt"><div class="pic"><img src="can-prada-4.jpg" alt="Prada design 4: pink with pearl-trimmed label and arrow" loading="lazy"></div><figcaption><span class="num">P4</span><strong>Pink with pearl-trimmed label and arrow</strong><span class="from">As seen in Istanbul</span></figcaption></figure></li>
+      </ul>
+    </section>
+    <section class="brand" id="brand-gucci">
+      <div class="brand-head"><h3>Gucci</h3><span>8 designs</span></div>
+      <ul class="cans">
+          <li><figure class="can-opt"><div class="pic"><img src="can-gucci-1.jpg" alt="Gucci design 1: maroon with monogram and graffiti lettering" loading="lazy"></div><figcaption><span class="num">G1</span><strong>Maroon with monogram and graffiti lettering</strong><span class="from">As seen in Urban Elegance-Maroon</span></figcaption></figure></li>
+          <li><figure class="can-opt"><div class="pic"><img src="can-gucci-2.jpg" alt="Gucci design 2: sky blue life is gucci with gold bees" loading="lazy"></div><figcaption><span class="num">G2</span><strong>Sky blue &quot;Life is Gucci&quot; with gold bees</strong><span class="from">As seen in Santorini</span></figcaption></figure></li>
+          <li><figure class="can-opt"><div class="pic"><img src="can-gucci-3.jpg" alt="Gucci design 3: navy with striped snake and flowers" loading="lazy"></div><figcaption><span class="num">G3</span><strong>Navy with striped snake and flowers</strong><span class="from">As seen in Lisbon</span></figcaption></figure></li>
+          <li><figure class="can-opt"><div class="pic"><img src="can-gucci-4.jpg" alt="Gucci design 4: tan monogram life is gucci" loading="lazy"></div><figcaption><span class="num">G4</span><strong>Tan monogram &quot;Life is Gucci&quot;</strong><span class="from">As seen in Tulum</span></figcaption></figure></li>
+          <li><figure class="can-opt"><div class="pic"><img src="can-gucci-5.jpg" alt="Gucci design 5: black with striped snake and flowers" loading="lazy"></div><figcaption><span class="num">G5</span><strong>Black with striped snake and flowers</strong><span class="from">As seen in Vienna</span></figcaption></figure></li>
+          <li><figure class="can-opt"><div class="pic"><img src="can-gucci-6.jpg" alt="Gucci design 6: red monogram with graffiti hearts and lettering" loading="lazy"></div><figcaption><span class="num">G6</span><strong>Red monogram with graffiti hearts and lettering</strong><span class="from">As seen in Istanbul</span></figcaption></figure></li>
+          <li><figure class="can-opt"><div class="pic"><img src="can-gucci-7.jpg" alt="Gucci design 7: pink with a tiger in gold glasses and a studded floral jacket" loading="lazy"></div><figcaption><span class="num">G7</span><strong>Pink with a tiger in gold glasses and studded floral jacket</strong><span class="from">As seen in Prowl in Pink</span></figcaption></figure></li>
+          <li><figure class="can-opt"><div class="pic"><img src="can-gucci-8.jpg" alt="Gucci design 8: yellow with green and red stripes and interlocking-G logo" loading="lazy"></div><figcaption><span class="num">G8</span><strong>Yellow with green and red stripes and GG logo</strong><span class="from">As seen in Classic GG Yellow</span></figcaption></figure></li>
+      </ul>
+    </section>
+    <section class="brand" id="brand-rolex">
+      <div class="brand-head"><h3>Rolex</h3><span>3 designs</span></div>
+      <ul class="cans">
+          <li><figure class="can-opt"><div class="pic"><img src="can-rolex-1.jpg" alt="Glossy deep green can with a gold crown and gold lettering" loading="lazy"></div><figcaption><span class="num">R1</span><strong>Deep green with gold crown and lettering</strong><span class="from">As seen in Timeless Flex</span></figcaption></figure></li>
+          <li><figure class="can-opt"><div class="pic"><img src="can-rolex-2.jpg" alt="Sage green can with a gold and green crown and gold lettering" loading="lazy"></div><figcaption><span class="num">R2</span><strong>Sage green with gold crown and lettering</strong><span class="from">As seen in Time is Money</span></figcaption></figure></li>
+          <li><figure class="can-opt"><div class="pic"><img src="can-rolex-3.jpg" alt="Black can covered in rhinestone swirls with a gold crown, gold lettering and three gold dials" loading="lazy"></div><figcaption><span class="num">R3</span><strong>Black with rhinestone swirls, gold crown and gold dials</strong><span class="from">As seen in Tiger Eye</span></figcaption></figure></li>
+      </ul>
+    </section>
+    <section class="brand" id="brand-valentino">
+      <div class="brand-head"><h3>Valentino</h3><span>2 designs</span></div>
+      <ul class="cans">
+          <li><figure class="can-opt"><div class="pic"><img src="can-valentino-1.jpg" alt="Neon yellow can lined with rows of gold pyramid studs and black vertical lettering" loading="lazy"></div><figcaption><span class="num">V1</span><strong>Neon yellow with gold studs and black lettering</strong><span class="from">As seen in Santorini</span></figcaption></figure></li>
+          <li><figure class="can-opt"><div class="pic"><img src="can-valentino-2.jpg" alt="White can with a V shape made of painted pink, red and purple roses and green leaves" loading="lazy"></div><figcaption><span class="num">V2</span><strong>White with a floral V wreath</strong><span class="from">As seen in Vienna</span></figcaption></figure></li>
+      </ul>
+    </section>
+    <section class="brand" id="brand-dior">
+      <div class="brand-head"><h3>Dior</h3><span>2 designs</span></div>
+      <ul class="cans">
+          <li><figure class="can-opt"><div class="pic"><img src="can-dior-1.jpg" alt="Light blue can covered in a royal blue and silver repeating letter monogram" loading="lazy"></div><figcaption><span class="num">D1</span><strong>Light blue with royal blue monogram</strong><span class="from">As seen in Santorini</span></figcaption></figure></li>
+          <li><figure class="can-opt"><div class="pic"><img src="can-dior-2.jpg" alt="Sky blue can with yellow lettering surrounded by painted pink and purple flowers and green leaves" loading="lazy"></div><figcaption><span class="num">D2</span><strong>Sky blue with yellow lettering and painted flowers</strong><span class="from">As seen in Tulum</span></figcaption></figure></li>
+      </ul>
+    </section>
+    <div class="sub-cta"><p>Found the one? Send the design number, the size you want and any colors or details to change.</p><a class="btn" href="mailto:sophiaklepper@me.com?subject=Custom%20Canned%20Couture%20Piece&amp;body=Hi%20Sophia%2C%0A%0AI%27d%20love%20a%20custom%20Canned%20Couture%20piece%21%0A%0ASize%20%2812x24%2C%2036x36%2C%20or%2048x48%29%3A%0ABackground%3A%0ACans%20%28brand%2C%20style%20number%2C%20and%20color%29%3A%0A1.%0A2.%0A%0AThank%20you%21">Start a custom piece</a></div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <figure class="portrait"><img src="about.jpg" alt="The artist hanging a two-panel spray can piece on a white wall"></figure>
+    <div>
+      <div class="label">About the artist</div>
+      <h2>Making everyday things loud</h2>
+      <blockquote class="about-quote"><p>“What started as an appreciation for fashion and an interest in graffiti art, is now modern art that represents a dialogue between urban rebellion and refined luxury.”</p><cite>Sophia Rae</cite></blockquote>
+      <p class="about-lead">🎨 Original. Elevated. Unapologetic.</p>
+      <p>This is art that commands attention, celebrates individuality, and boosts dopamine when looking at it. Sophia Rae’s pieces don’t just decorate walls—they own the room.</p>
+      <p>In her first and signature collection, Canned Couture, she shows off Chanel’s sleek minimalism and Gucci’s fearless opulence, recast through a modern lens that pushes beyond the canvas.</p>
+      <p>Her original, expressive, and elevated designs command attention and speak to the modernity and popularity of street culture. Every piece is one of a kind, and custom commissions are always welcome.</p>
+      <div class="about-cols">
+        <p class="about-cols-title">Find out more about each of Sophia Rae's Collections</p>
+        <div class="btns">
+          <a class="btn" href="#c-couture">Canned Couture</a>
+          <a class="btn" href="#c-icons">Living Icons</a>
+          <a class="btn" href="#c-bounds">Out of Bounds</a>
+        </div>
+      </div>
+    </div>
+    <div class="about-gifts"><svg class="gift-icon" viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="26" width="48" height="32" rx="3" fill="#E8679A" stroke="#111" stroke-width="3"/><rect x="5" y="18" width="54" height="11" rx="3" fill="#F7A8C8" stroke="#111" stroke-width="3"/><rect x="28" y="18" width="8" height="40" fill="#FFD23F" stroke="#111" stroke-width="3"/><path d="M32 18c-4-9-15-12-17-6s9 7 17 6z" fill="#FFD23F" stroke="#111" stroke-width="3" stroke-linejoin="round"/><path d="M32 18c4-9 15-12 17-6s-9 7-17 6z" fill="#FFD23F" stroke="#111" stroke-width="3" stroke-linejoin="round"/><circle cx="32" cy="18" r="4" fill="#FFD23F" stroke="#111" stroke-width="3"/></svg><p>She even designs custom gifts! Hand painted objects from anniversary bottles, to game-day jackets and jeans, as well as fun sneakers that show you know them! <a class="gift-link" href="#c-custom">See Custom Products <span aria-hidden="true">→</span></a></p></div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="box">
+      <div>
+        <div class="label">Get in touch</div>
+        <h2>Let's make something pop</h2>
+        <p>For exhibitions, collaborations or just to say hi.</p>
+        <p class="contact-how">Please include your number in your email along with the piece you're interested in, and we can set up a time to chat about your piece! If this is regarding a custom piece, please follow the instructions in the <a href="#selections">Design Your Own</a> section.</p>
+        <a class="custom-link" href="#selections">See what your custom piece will look like <span aria-hidden="true">→</span></a>
+      </div>
+      <ul class="socials">
+        <li><span class="ig-label"><img class="ig-icon" src="ig-glyph.png" alt="" width="22" height="22">Instagram</span><a href="https://www.instagram.com/sophia_rae2025/" target="_blank" rel="noopener">@sophia_rae2025</a></li>
+        <li><span class="ig-label"><svg class="ig-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="0" y="0" width="24" height="24" rx="6" fill="#0B2E8A"/><path d="M8.6 5.5c.4 0 .7.2.8.6l.9 2.4c.1.3 0 .7-.2.9l-1.2 1.1c.8 1.7 2.1 3 3.8 3.8l1.1-1.2c.2-.2.6-.3.9-.2l2.4.9c.4.1.6.4.6.8v2.3c0 .6-.5 1.1-1.1 1.1C10.9 18 6 13.1 6 6.6c0-.6.5-1.1 1.1-1.1h1.5z" fill="#fff"/></svg>Phone</span><a href="tel:+15618661557">(561) 866-1557</a></li>
+        <li class="email-row"><span class="ig-label"><svg class="ig-icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="6" fill="#E8679A"/><rect x="5" y="7" width="14" height="10" rx="1.6" fill="#fff"/><path d="M5.6 7.8l6.4 4.9 6.4-4.9" fill="none" stroke="#E8679A" stroke-width="1.5" stroke-linejoin="round"/></svg>Email</span><span class="email-val"><code id="addr">sophiaklepper@me.com</code><button class="btn sm" id="copy" type="button">Copy email</button><span id="copied" aria-live="polite"></span></span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap"><span>© 2026 Sophia Rae Designs</span><span>3D pop art</span></div></footer>
+
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Enlarged photo">
+  <div class="lb-top"><span class="lb-title" id="lb-title"></span><button class="lb-close" id="lb-close" type="button" aria-label="Close">×</button></div>
+  <div class="lb-stage" id="lb-stage"><button class="arrow prev" id="lb-prev" type="button" aria-label="Previous photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="arrow next" id="lb-next" type="button" aria-label="Next photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+  <div class="lb-count" id="lb-count"></div>
+</div>
+
+<script>
+// Filters
+const chips=document.querySelectorAll('.chip'), cards=document.querySelectorAll('.card');
+chips.forEach(c=>c.addEventListener('click',()=>{
+  chips.forEach(x=>x.setAttribute('aria-pressed',x===c));
+  const f=c.dataset.f;
+  cards.forEach(k=>k.classList.toggle('hide',f!=='all'&&k.dataset.cat!==f));
+  document.querySelectorAll('.subhead,.cat-note,.cat-intro').forEach(h=>h.hidden=h.dataset.cat!==f);
+}));
+// Tilt on hover
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(!reduce) cards.forEach(card=>{
+  const fr=card.querySelector('.frame');
+  card.addEventListener('pointermove',e=>{
+    const r=fr.getBoundingClientRect(), x=(e.clientX-r.left)/r.width-.5, y=(e.clientY-r.top)/r.height-.5;
+    fr.style.transform=`rotateY(${x*14}deg) rotateX(${-y*14}deg)`;
+  });
+  card.addEventListener('pointerleave',()=>fr.style.transform='');
+});
+// Copy email
+document.getElementById('copy').addEventListener('click',()=>{
+  const t=document.getElementById('addr').textContent, out=document.getElementById('copied');
+  try{
+    navigator.clipboard.writeText(t).then(()=>out.textContent='Copied',()=>sel());
+  }catch(e){sel()}
+  function sel(){const r=document.createRange();r.selectNodeContents(document.getElementById('addr'));const s=getSelection();s.removeAllRanges();s.addRange(r);out.textContent='Selected, press Ctrl+C'}
+});
+
+// Graffiti tag: the can sprays "CUSTOM POP ART" once, the first time the page is opened
+(function(){
+  const stage=document.getElementById('stage'), can=document.getElementById('can'), lines=[...stage.querySelectorAll('.tagline')], nozzle=can.querySelector('.spray');
+  const KEY='srd-tag-played';
+  const reveal=(el,p)=>{el.style.clipPath=p>=1?'none':p<=0?'inset(0 100% 0 0)':`inset(-40% calc(${(1-p)*100}% - ${p*40}px) -40% -40px)`};
+  const rest=()=>{can.classList.remove('busy');can.style.left='';can.style.top=''};
+  function play(){
+    lines.forEach(l=>reveal(l,0));
+    can.classList.add('busy');
+    const sr=stage.getBoundingClientRect(), nr=nozzle.getBoundingClientRect();
+    const off={x:nr.left-sr.left-can.offsetLeft, y:nr.top-sr.top-can.offsetTop};
+    const per=1300, gap=250, total=lines.length*(per+gap);
+    let t0=null;
+    function frame(t){
+      if(t0===null)t0=t;
+      const el=t-t0;
+      lines.forEach((l,i)=>{
+        const p=Math.min(1,Math.max(0,(el-i*(per+gap))/per));
+        reveal(l,p);
+        if(el>=i*(per+gap)&&el<i*(per+gap)+per){
+          const r=l.getBoundingClientRect();
+          const x=r.left-sr.left+p*r.width, y=r.top-sr.top+r.height*(.62-p*.12);
+          can.style.left=(x+28-off.x)+'px'; can.style.top=(y-62-off.y)+'px';
+          nozzle.style.visibility='visible';
+        }
+      });
+      const between=lines.every((l,i)=>!(el>=i*(per+gap)&&el<i*(per+gap)+per));
+      nozzle.style.visibility=between?'hidden':'';
+      if(el<total) requestAnimationFrame(frame);
+      else {nozzle.style.visibility='';lines.forEach(l=>reveal(l,1));requestAnimationFrame(rest)}
+    }
+    requestAnimationFrame(frame);
+  }
+  let seen=false; try{seen=localStorage.getItem(KEY)==='1'}catch(e){}
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!seen&&!reduce){
+    lines.forEach(l=>reveal(l,0));
+    (document.fonts?document.fonts.ready:Promise.resolve()).then(()=>setTimeout(play,350));
+    try{localStorage.setItem(KEY,'1')}catch(e){}
+  }
+  can.addEventListener('click',()=>{if(!can.classList.contains('busy')&&!reduce)play()});
+})();
+
+// Photo carousels on gallery frames
+document.querySelectorAll('.frame[data-slides]').forEach(fr=>{
+  const slides=[...fr.querySelectorAll('.slide')], dots=fr.querySelector('.dots');
+  slides.forEach(()=>dots.appendChild(document.createElement('i')));
+  let i=0;
+  const show=n=>{i=(n+slides.length)%slides.length;slides.forEach((s,k)=>s.classList.toggle('on',k===i));slides.forEach((v,k)=>{if(v.tagName==='VIDEO'){if(k===i){v.play().catch(()=>{})}else{v.pause()}}});[...dots.children].forEach((d,k)=>d.classList.toggle('on',k===i))};
+  fr.querySelector('.prev').addEventListener('click',e=>{e.stopPropagation();show(i-1)});
+  fr.querySelector('.next').addEventListener('click',e=>{e.stopPropagation();show(i+1)});
+  let x0=null;
+  fr.addEventListener('touchstart',e=>{x0=e.touches[0].clientX},{passive:true});
+  fr.addEventListener('touchend',e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40)show(dx<0?i+1:i-1);x0=null});
+  show(0);
+});
+
+// Selections subpage: shown when the address ends in #selections
+(function(){
+  const sub=document.getElementById('selections'), colsPage=document.getElementById('all-collections'), buildPage=document.getElementById('can-builder'), fourPage=document.getElementById('four-builder');
+  const main=[document.querySelector('.hero'),document.querySelector('.ticker'),document.getElementById('collections'),document.getElementById('about'),document.getElementById('contact')];
+  function route(){
+    const h=location.hash.slice(1);
+    const onSel=h==='selections', onCols=h==='all-collections', onBuild=h==='can-builder', onFour=h==='four-builder', on=onSel||onCols||onBuild||onFour;
+    sub.hidden=!onSel; colsPage.hidden=!onCols; buildPage.hidden=!onBuild; fourPage.hidden=!onFour; main.forEach(el=>el.hidden=on);
+    if(onBuild&&window.startBuilder) window.startBuilder();
+    if(onFour&&window.startFour) window.startFour();
+    if(on){window.scrollTo(0,0)}
+    else if(h.startsWith('c-')){const b=document.getElementById('f-'+h.slice(2)); if(b){b.click();} document.getElementById('collections').scrollIntoView()}
+    else if(h==='top'){window.scrollTo(0,0)}
+    else if(h){const t=document.getElementById(h); if(t) t.scrollIntoView()}
+  }
+  sub.querySelectorAll('[data-jump]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();document.getElementById(a.dataset.jump).scrollIntoView({behavior:'smooth'})}));
+  window.addEventListener('hashchange',route); route();
+})();
+
+// Lightbox: click any photo to enlarge it
+(function(){
+  const lb=document.getElementById('lb'), stage=document.getElementById('lb-stage'), title=document.getElementById('lb-title'), count=document.getElementById('lb-count'), prev=document.getElementById('lb-prev'), next=document.getElementById('lb-next');
+  let items=[], i=0, last=null, media=null;
+  function render(){
+    if(media) media.remove();
+    const it=items[i];
+    if(it.tagName==='VIDEO'){media=document.createElement('video');media.src=it.currentSrc||it.src;media.controls=true;media.loop=true;media.muted=true;media.playsInline=true;media.autoplay=true}
+    else{media=document.createElement('img');media.src=it.currentSrc||it.src;media.alt=it.alt||''}
+    stage.insertBefore(media,prev);
+    const many=items.length>1; prev.hidden=next.hidden=!many;
+    count.textContent=many?(i+1)+' / '+items.length:'';
+  }
+  function open(list,start,name,from){items=list;i=start;last=from;title.textContent=name||'';render();lb.hidden=false;document.body.classList.add('lb-open');document.getElementById('lb-close').focus()}
+  function close(){lb.hidden=true;document.body.classList.remove('lb-open');if(media){media.remove();media=null}if(last)last.focus&&last.focus()}
+  function step(d){i=(i+d+items.length)%items.length;render()}
+  prev.addEventListener('click',e=>{e.stopPropagation();step(-1)});
+  next.addEventListener('click',e=>{e.stopPropagation();step(1)});
+  document.getElementById('lb-close').addEventListener('click',close);
+  lb.addEventListener('click',e=>{if(e.target===lb||e.target===stage)close()});
+  document.addEventListener('keydown',e=>{if(lb.hidden)return;if(e.key==='Escape')close();else if(e.key==='ArrowLeft'&&items.length>1)step(-1);else if(e.key==='ArrowRight'&&items.length>1)step(1)});
+  let x0=null;
+  stage.addEventListener('touchstart',e=>{x0=e.touches[0].clientX},{passive:true});
+  stage.addEventListener('touchend',e=>{if(x0===null||items.length<2)return;const dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40)step(dx<0?1:-1);x0=null});
+  function nameOf(el){const c=el.closest('.card,.can-opt');const h=c&&c.querySelector('h3,strong');return h?h.textContent:(el.closest('.portrait')?'Sophia Rae':'')}
+  function bind(el,getList,getStart){
+    el.setAttribute('tabindex','0');el.setAttribute('role','button');
+    if(!el.getAttribute('aria-label'))el.setAttribute('aria-label','Enlarge photo');
+    const go=()=>{const l=getList();if(l.length)open(l,getStart(l),nameOf(el),el)};
+    el.addEventListener('click',e=>{if(e.target.closest('.arrow,a'))return;go()});
+    el.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target===el){e.preventDefault();go()}});
+  }
+  document.querySelectorAll('.card .frame').forEach(fr=>{
+    if(fr.closest('.select-card')||!fr.querySelector('img,video'))return;
+    const list=()=>[...fr.querySelectorAll('img,video')];
+    bind(fr,list,l=>{const on=fr.querySelector('.slide.on');return on?Math.max(0,l.indexOf(on)):0});
+  });
+  document.querySelectorAll('.can-opt .pic,.portrait').forEach(el=>bind(el,()=>[...el.querySelectorAll('img')],()=>0));
+})();
+
+// Single can builder
+(function(){
+  const DESIGNS=[{"src": "can-chanel-1.jpg", "num": "C1", "name": "Black with pearl-studded white drip logo", "mark": "builder/marks/can-chanel-1.webp"}, {"src": "can-chanel-2.jpg", "num": "C2", "name": "Pink with pearl-outlined logo", "mark": "builder/marks/can-chanel-2.webp"}, {"src": "can-chanel-3.jpg", "num": "C3", "name": "White with black drip logo", "mark": "builder/marks/can-chanel-3.webp"}, {"src": "can-chanel-5.jpg", "num": "C5", "name": "Cobalt with pearl strands", "mark": "builder/marks/can-chanel-5.webp"}, {"src": "can-chanel-6.jpg", "num": "C6", "name": "Pearl strands over a CC logo that shades to match your can", "mark": "builder/marks/can-chanel-6.webp", "tint": "builder/marks/can-chanel-6-cc.webp", "thumb": "builder/marks/can-chanel-6-thumb.webp"}, {"src": "can-chanel-7.jpg", "num": "C7", "name": "Black drip logo with an outline that glows in a brighter shade of your can color", "mark": "builder/marks/can-chanel-7.webp", "tint": "builder/marks/can-chanel-7-outline.webp", "tintMode": "vivid", "thumb": "builder/marks/can-chanel-7-thumb.webp"}, {"src": "can-chanel-8.jpg", "num": "C8-Gold", "name": "No. 5 perfume bottle over a CC logo that shades to match your can", "mark": "builder/marks/can-chanel-8.webp", "tint": "builder/marks/can-chanel-8-cc.webp", "thumb": "builder/marks/can-chanel-8-thumb.webp"}, {"src": "can-chanel-8.jpg", "num": "C8-Silver", "name": "No. 5 perfume bottle in silver over a CC logo that shades to match your can", "mark": "builder/marks/can-chanel-8-silver.webp", "tint": "builder/marks/can-chanel-8-silver-cc.webp", "thumb": "builder/marks/can-chanel-8-silver-thumb.webp"}, {"src": "can-chanel-9.jpg", "num": "C9", "name": "Black with gold No. 5 perfume bottle", "mark": "builder/marks/can-chanel-9.webp"}, {"src": "can-chanel-9.jpg", "num": "C9-Black", "name": "Black No. 5 perfume bottle sketch", "mark": "builder/marks/can-chanel-9-black.webp"}, {"src": "can-chanel-10.jpg", "num": "C10", "name": "Lady Coco with blonde hair, pearls and CC sunglasses outlined in a brighter shade of your can color", "mark": "builder/marks/can-chanel-10b.webp", "tint": "builder/marks/can-chanel-10b-outline.webp", "tintMode": "vivid", "thumb": "builder/marks/can-chanel-10b-thumb.webp"}, {"src": "can-chanel-11.jpg", "num": "C11", "name": "Lady Coco in red with red logo sunglasses and pearls", "mark": "builder/marks/can-chanel-11.webp"}, {"src": "can-chanel-12.jpg", "num": "C12", "name": "Lady Coco in white with rose-gold studded sunglasses and pearls", "mark": "builder/marks/can-chanel-12.webp"}, {"num": "C13", "name": "Blue and teal camellia flower line drawing with CC centers", "mark": "builder/marks/can-chanel-13.webp", "thumb": "builder/marks/can-chanel-13-thumb.webp"}, {"num": "C14", "name": "Black houndstooth with COCO CHANEL lettering, a blue peace sign and a yellow circled A", "mark": "builder/marks/can-chanel-14.webp", "thumb": "builder/marks/can-chanel-14-thumb.webp"}, {"src": "can-hermes-1.jpg", "num": "H1", "name": "Orange with ribbon wrap and carriage logo", "mark": "builder/marks/can-hermes-1.webp"}, {"src": "can-hermes-2.jpg", "num": "H2", "name": "Red-orange with carriage and H crest", "mark": "builder/marks/can-hermes-2.webp"}, {"src": "can-hermes-3.jpg", "num": "H3", "name": "Yellow pattern with carriage and H crest", "mark": "builder/marks/can-hermes-3.webp", "tint": "builder/marks/can-hermes-3-straps.webp", "tintMode": "light", "thumb": "builder/marks/can-hermes-3-thumb.webp", "tint2": "builder/marks/can-hermes-3-outline.webp", "tint2Mode": "vivid"}, {"src": "can-prada-1.jpg", "num": "P1", "name": "Mint with leopards and gold lettering", "mark": "builder/marks/can-prada-1.webp"}, {"src": "can-prada-2.jpg", "num": "P2", "name": "Red with pearl-trimmed label and arrow", "mark": "builder/marks/can-prada-2.webp"}, {"src": "can-prada-3.jpg", "num": "P3", "name": "Purple with rhinestone lettering", "mark": "builder/marks/can-prada-3.webp"}, {"src": "can-prada-4.jpg", "num": "P4", "name": "Pink with pearl-trimmed label and arrow", "mark": "builder/marks/can-prada-4.webp"}, {"src": "can-gucci-1.jpg", "num": "G1", "name": "Maroon with monogram and graffiti lettering", "mark": "builder/marks/can-gucci-1.webp"}, {"src": "can-gucci-2.jpg", "num": "G2", "name": "Sky blue &quot;Life is Gucci&quot; with gold bees", "mark": "builder/marks/can-gucci-2.webp"}, {"src": "can-gucci-3.jpg", "num": "G3", "name": "Navy with striped snake and flowers", "mark": "builder/marks/can-gucci-3.webp"}, {"num": "G4", "name": "Graffiti &quot;Life is Gucci&quot; with monogram, hearts and doodles", "mark": "builder/marks/can-gucci-4b.webp", "thumb": "builder/marks/can-gucci-4b-thumb.webp"}, {"src": "can-gucci-6.jpg", "num": "G5", "name": "Red monogram with graffiti hearts and lettering", "mark": "builder/marks/can-gucci-6.webp"}, {"src": "can-gucci-7.jpg", "num": "G6", "name": "Pink with a tiger in gold glasses and studded floral jacket", "mark": "builder/marks/can-gucci-7.webp", "tint": "builder/marks/can-gucci-7-glasses.webp", "tintMode": "bright", "thumb": "builder/marks/can-gucci-7-thumb.webp"}, {"num": "G7", "name": "Green and red stripe with black interlocking logo and white lettering", "mark": "builder/marks/can-gucci-7b.webp", "thumb": "builder/marks/can-gucci-7b-thumb.webp"}, {"src": "can-lv-1.jpg", "num": "L-vector", "name": "Gold monogram pattern from Red Carpet Ready", "mark": "builder/marks/can-lv-1.webp"}, {"src": "can-eye-1.jpg", "num": "Evil Eye of Protection", "name": "Blue evil eyes with gold accents from Eyeconic", "mark": "builder/marks/can-eye-1.webp"}, {"src": "", "num": "Y1", "name": "Dripping YSL logo outlined in a brighter shade of your can color", "mark": "builder/marks/can-ysl-1.webp", "tint": "builder/marks/can-ysl-1-outline.webp", "tintMode": "vivid", "thumb": "builder/marks/can-ysl-1-thumb.webp"}, {"src": "", "num": "R1", "name": "Gold crown and lettering outlined in a brighter shade of your can color", "mark": "builder/marks/can-rolex-1.webp", "tint": "builder/marks/can-rolex-1-outline.webp", "tintMode": "vivid", "thumb": "builder/marks/can-rolex-1-thumb.webp"}];
+  const W=613,H=1288, CAN={x:223,y:146,w:189,h:436,r:17};
+  const COLORS_UNUSED=[['Grey','#9a9a9a'],['White','#f4f4f4'],['Black','#1d1d1f'],['Red','#d0181f'],['Pink','#f06aa6'],['Blush','#f2b8c6'],['Lavender','#b49be0'],['Purple','#6a2fb5'],['Cobalt','#1f4fd8'],['Sky blue','#6fb8ff'],['Turquoise','#1aa6b7'],['Emerald','#1f8a3a'],['Yellow','#f2c81b'],['Orange','#f26a1b'],['Maroon','#7a1c1c'],['Gold','#c9a23a']];
+  function rng(seed){return function(){seed|=0;seed=seed+0x6D2B79F5|0;let t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+  function noise(x,w,h,alpha,seed){const R=rng(seed);x.save();for(let i=0;i<w*h/90;i++){x.fillStyle=R()<.5?`rgba(0,0,0,${alpha})`:`rgba(255,255,255,${alpha})`;x.fillRect(R()*w,R()*h,1.4*w/613+.6,1.4*w/613+.6)}x.restore()}
+  function veins(x,w,h,color,n,seed,maxW){const R=rng(seed),k=w/613;x.save();x.strokeStyle=color;x.lineCap='round';for(let i=0;i<n;i++){let px=R()*w*1.2-w*.1,py=R()*h;x.lineWidth=(.6+R()*maxW)*k;x.beginPath();x.moveTo(px,py);for(let s=0;s<6;s++){const nx=px+(R()-.3)*w*.35,ny=py+(R()-.5)*h*.12;x.quadraticCurveTo(px+(R()-.5)*w*.2,py+(R()-.5)*h*.08,nx,ny);px=nx;py=ny}x.stroke()}x.restore()}
+  function stripes(x,w,h,dark){x.fillStyle='#f7f7f5';x.fillRect(0,0,w,h);const n=16,bh=h/n;x.fillStyle=dark;for(let i=0;i<n;i+=2)x.fillRect(0,i*bh,w,bh*.92);noise(x,w,h,.05,7)}
+  const BGS=[
+    ['Blank white',(x,w,h)=>{x.fillStyle='#f7f6f2';x.fillRect(0,0,w,h);noise(x,w,h,.035,3)}],
+    ['Black & white stripes',(x,w,h)=>stripes(x,w,h,'#111')],
+    ['Navy & white stripes',(x,w,h)=>stripes(x,w,h,'#132a63')],
+    ['White marble',(x,w,h)=>{if(MARBLE){x.drawImage(MARBLE,0,0,w,h);return}x.fillStyle='#f3f1ec';x.fillRect(0,0,w,h);veins(x,w,h,'rgba(120,120,125,.28)',22,11,2.6);veins(x,w,h,'rgba(185,160,90,.35)',8,12,1.6);noise(x,w,h,.03,4)}],
+    ['Black & silver marble',(x,w,h)=>{if(BLACKM){x.drawImage(BLACKM,0,0,w,h);return}x.fillStyle='#141416';x.fillRect(0,0,w,h);veins(x,w,h,'rgba(255,255,255,.55)',40,21,1.4);veins(x,w,h,'rgba(200,200,210,.25)',30,22,3)}],
+    ['Gold',(x,w,h)=>{const g=x.createLinearGradient(0,0,w,h);g.addColorStop(0,'#7d5f1c');g.addColorStop(.35,'#d6b257');g.addColorStop(.6,'#a8852f');g.addColorStop(1,'#e2c46e');x.fillStyle=g;x.fillRect(0,0,w,h);const R=rng(31);x.save();for(let i=0;i<160;i++){x.fillStyle=R()<.5?'rgba(255,240,190,.10)':'rgba(70,50,10,.10)';x.fillRect(R()*w,R()*h,(30+R()*120)*w/613,(2+R()*6)*w/613)}x.restore()}],
+    ['Brown marble',(x,w,h)=>{if(BROWN){x.drawImage(BROWN,0,0,w,h);return}x.fillStyle='#3a2a22';x.fillRect(0,0,w,h);veins(x,w,h,'rgba(214,180,140,.45)',26,41,2);veins(x,w,h,'rgba(255,230,200,.25)',14,42,1)}],
+    ['Stone',(x,w,h)=>{if(STONE){x.drawImage(STONE,0,0,w,h);return}x.fillStyle='#4b4e55';x.fillRect(0,0,w,h);noise(x,w,h,.08,9)}],
+    ['Metallic',(x,w,h)=>{if(METAL){x.drawImage(METAL,0,0,w,h);return}x.fillStyle='#c4b28c';x.fillRect(0,0,w,h);noise(x,w,h,.08,10)}],
+    ['Blush',(x,w,h)=>{x.fillStyle='#f3cbd5';x.fillRect(0,0,w,h);noise(x,w,h,.04,5)}],
+    ['Sky blue',(x,w,h)=>{x.fillStyle='#cfe5fb';x.fillRect(0,0,w,h);noise(x,w,h,.04,6)}],
+    ['Graffiti',(x,w,h)=>{if(GRAF){x.drawImage(GRAF,0,0,w,h);return}x.fillStyle='#2a2830';x.fillRect(0,0,w,h);noise(x,w,h,.06,13)}],
+    ['Splatter',(x,w,h)=>{x.fillStyle='#111';x.fillRect(0,0,w,h);const R=rng(51),pal=['#1f4fd8','#6fb8ff','#f2c81b','#f26a1b','#f06aa6','#ffffff','#1aa6b7'],k=w/613;x.save();for(let i=0;i<70;i++){const c=pal[(R()*pal.length)|0],cx=R()*w,cy=R()*h*.85,wd=(6+R()*26)*k,len=(60+R()*380)*k;x.fillStyle=c;x.globalAlpha=.85;x.fillRect(cx-wd/2,cy,wd,len);x.beginPath();x.arc(cx,cy+len,wd/2,0,7);x.fill()}x.restore()}]
+  ];
+  let MARBLE=null, BROWN=null, BLACKM=null, STONE=null, METAL=null, GRAF=null;
+  const canvas=document.getElementById('b-canvas'), ctx=canvas.getContext('2d');
+  const state={bg:0,hex:'#9a9a9a',design:-1};
+  const NAMES=[['Black','#111111'],['Charcoal','#3a3a3d'],['Grey','#9a9a9a'],['Silver','#c8c8cc'],['White','#f7f7f7'],['Red','#d0181f'],['Maroon','#7a1c1c'],['Hot pink','#ff2d95'],['Pink','#f06aa6'],['Blush','#f2b8c6'],['Coral','#ff7a5c'],['Orange','#f26a1b'],['Peach','#ffc49a'],['Gold','#c9a23a'],['Amber','#f5a623'],['Tangerine','#f28c28'],['Mustard','#d4a017'],['Olive','#6b7a1f'],['Seafoam','#5fd3b0'],['Periwinkle','#8c9cf0'],['Rose','#e8607e'],['Burgundy','#5c0f22'],['Fuchsia','#e535ab'],['Aqua','#3fe0e0'],['Yellow','#f2c81b'],['Butter yellow','#f8e68b'],['Lime','#9be01f'],['Mint','#9fe7c4'],['Emerald','#1f8a3a'],['Forest green','#1d4d2a'],['Turquoise','#1aa6b7'],['Teal','#127a7a'],['Sky blue','#6fb8ff'],['Baby blue','#bcdcff'],['Cobalt','#1f4fd8'],['Royal blue','#2245b8'],['Navy','#14234f'],['Lavender','#b49be0'],['Lilac','#d6c2f0'],['Purple','#6a2fb5'],['Plum','#5a1f4f'],['Magenta','#d41fbf'],['Brown','#6b3e22'],['Tan','#c9a27a'],['Cream','#f3ead2']];
+  function hexToRgb(h){h=h.replace('#','');return[0,2,4].map(i=>parseInt(h.substr(i,2),16))}
+  function colorName(h){const[r,g,b]=hexToRgb(h);let best=null,bd=1e9;NAMES.forEach(([n,c])=>{const[R,G,B]=hexToRgb(c);const d=(r-R)**2*.3+(g-G)**2*.59+(b-B)**2*.11;if(d<bd){bd=d;best=n}});return best}
+  const imgs={};
+  function load(src){if(!imgs[src]){imgs[src]=new Promise(res=>{const i=new Image();i.onload=()=>res(i);i.onerror=()=>res(null);i.src=src})}return imgs[src]}
+  function off(){const c=document.createElement('canvas');c.width=W;c.height=H;return c}
+  function tinted(img,color){const c=off(),x=c.getContext('2d');x.drawImage(img,0,0,W,H);x.globalCompositeOperation='multiply';x.fillStyle=color;x.fillRect(0,0,W,H);x.globalCompositeOperation='overlay';x.globalAlpha=.35;x.drawImage(img,0,0,W,H);x.globalAlpha=1;x.globalCompositeOperation='destination-in';x.drawImage(img,0,0,W,H);return c}
+  function darker(h){let[r,g,b]=hexToRgb(h).map(c=>c/255);const mx=Math.max(r,g,b),mn=Math.min(r,g,b),d=mx-mn;let hh=0;if(d){hh=mx===r?((g-b)/d)%6:mx===g?(b-r)/d+2:(r-g)/d+4;hh*=60;if(hh<0)hh+=360}let s=mx?d/mx:0,v=mx;if(v<.18){v=.34}else{v=v*.74;s=Math.min(1,s*1.3)}const f=n=>{const k=(n+hh/60)%6;return v-v*s*Math.max(0,Math.min(k,4-k,1))};return'#'+[f(5),f(3),f(1)].map(c=>Math.round(Math.min(1,c/.88)*255).toString(16).padStart(2,'0')).join('')}
+  function lighter(h){return'#'+hexToRgb(h).map(c=>Math.round(c+(255-c)*.68).toString(16).padStart(2,'0')).join('')}
+  function brighter(h){let[r,g,b]=hexToRgb(h);const mx=Math.max(r,g,b,1),k=Math.min(255/mx,1.35);[r,g,b]=[r,g,b].map(c=>Math.min(255,c*k));return'#'+[r,g,b].map(c=>Math.round(c+(255-c)*(mx<70?.6:.32)).toString(16).padStart(2,'0')).join('')}
+  function vivid(hx){let[r,g,b]=hexToRgb(hx).map(c=>c/255);const mx=Math.max(r,g,b),mn=Math.min(r,g,b),d=mx-mn;if(d<.08){const v=mx<.5?.62:.85;return'#'+[v,v,v].map(c=>Math.round(c*255).toString(16).padStart(2,'0')).join('')}let hh=d?(mx===r?((g-b)/d)%6:mx===g?(b-r)/d+2:(r-g)/d+4)*60:0;if(hh<0)hh+=360;const s=Math.min(1,(d/mx)*1.35+.15),v=Math.max(mx,.92);const f=n=>{const k=(n+hh/60)%6;return v-v*s*Math.max(0,Math.min(k,4-k,1))};return'#'+[f(5),f(3),f(1)].map(c=>Math.round(c*255).toString(16).padStart(2,'0')).join('')}
+  function shadeLayer(img,color){const c=document.createElement('canvas');c.width=img.width;c.height=img.height;const x=c.getContext('2d');x.drawImage(img,0,0);x.globalCompositeOperation='multiply';x.fillStyle=color;x.fillRect(0,0,c.width,c.height);x.globalCompositeOperation='destination-in';x.drawImage(img,0,0);return c}
+  function rr(x,{x:a,y:b,w,h,r}){x.beginPath();x.moveTo(a+r,b);x.arcTo(a+w,b,a+w,b+h,r);x.arcTo(a+w,b+h,a,b+h,r);x.arcTo(a,b+h,a,b,r);x.arcTo(a,b,a+w,b,r);x.closePath()}
+  let token=0;
+  async function render(){
+    const my=++token;
+    const [spray,can,noz]=await Promise.all([load('builder/spray.png'),load('builder/can.png'),load('builder/nozzle.png')]);
+    const d=state.design>=0?await load(DESIGNS[state.design].mark):null;
+    const dt=state.design>=0&&DESIGNS[state.design].tint?await load(DESIGNS[state.design].tint):null;
+    const dt2=state.design>=0&&DESIGNS[state.design].tint2?await load(DESIGNS[state.design].tint2):null;
+    if(my!==token||!spray)return;
+    const color=state.hex;
+    ctx.clearRect(0,0,W,H);BGS[state.bg][1](ctx,W,H);
+    ctx.drawImage(tinted(spray,color),0,0);
+    let canLayer=tinted(can,color);
+    if(d){const x=canLayer.getContext('2d');x.globalCompositeOperation='source-over';x.globalAlpha=1;if(dt)x.drawImage(shadeLayer(dt,DESIGNS[state.design].tintMode==='light'?lighter(color):DESIGNS[state.design].tintMode==='bright'?brighter(color):DESIGNS[state.design].tintMode==='vivid'?vivid(color):darker(color)),CAN.x,CAN.y,CAN.w,CAN.h);x.drawImage(d,CAN.x,CAN.y,CAN.w,CAN.h);if(dt2)x.drawImage(shadeLayer(dt2,vivid(color)),CAN.x,CAN.y,CAN.w,CAN.h);x.globalCompositeOperation='multiply';x.globalAlpha=.45;x.drawImage(can,0,0,W,H);x.globalAlpha=1;x.globalCompositeOperation='destination-in';x.drawImage(can,0,0,W,H)}
+    ctx.save();ctx.shadowColor='rgba(0,0,0,.38)';ctx.shadowBlur=22;ctx.shadowOffsetX=9;ctx.shadowOffsetY=12;ctx.drawImage(canLayer,0,0);ctx.restore();
+    ctx.drawImage(tinted(noz,color),0,0);
+    summary();
+  }
+  async function canOnly(color,di){
+    const [can,noz]=await Promise.all([load('builder/can.png'),load('builder/nozzle.png')]);
+    const D=di>=0?DESIGNS[di]:null, d=D?await load(D.mark):null, dt=D&&D.tint?await load(D.tint):null, dt2=D&&D.tint2?await load(D.tint2):null;
+    const canLayer=tinted(can,color);
+    if(d){const x=canLayer.getContext('2d');x.globalCompositeOperation='source-over';x.globalAlpha=1;if(dt)x.drawImage(shadeLayer(dt,D.tintMode==='light'?lighter(color):D.tintMode==='bright'?brighter(color):D.tintMode==='vivid'?vivid(color):darker(color)),CAN.x,CAN.y,CAN.w,CAN.h);x.drawImage(d,CAN.x,CAN.y,CAN.w,CAN.h);if(dt2)x.drawImage(shadeLayer(dt2,vivid(color)),CAN.x,CAN.y,CAN.w,CAN.h);x.globalCompositeOperation='multiply';x.globalAlpha=.45;x.drawImage(can,0,0,W,H);x.globalAlpha=1;x.globalCompositeOperation='destination-in';x.drawImage(can,0,0,W,H)}
+    const out=off(),o=out.getContext('2d');o.drawImage(canLayer,0,0);o.drawImage(tinted(noz,color),0,0);return out}
+  window.__canKit={DESIGNS,NAMES,load,canOnly,shadeLayer,colorName,hexToRgb};
+  function details(){const d=state.design>=0?DESIGNS[state.design]:null;return{bg:BGS[state.bg][0],color:`${colorName(state.hex)} (${state.hex.toUpperCase()})`,design:d?`${d.num} (${d.name}) design on a ${colorName(state.hex).toLowerCase()} can`:'Blank can'}}
+  function summary(){const t=details();document.getElementById('b-summary').textContent=`${t.bg} · ${t.color} · ${t.design}`;const body=`Hi Sophia,\n\nI designed a single can piece on your website and would love a rendering!\n\nSize: 12x24\nBackground: ${t.bg}\nCan & spray color: ${t.color}\nCan design: ${t.design}\n\nMy name:\nMy phone number:\n\nThank you!`;document.getElementById('b-send').href='mailto:sophiaklepper@me.com?subject='+encodeURIComponent('Custom single can piece')+'&body='+encodeURIComponent(body)}
+  function press(group,i){[...group.children].forEach((b,k)=>b.setAttribute('aria-pressed',k===i))}
+  let built=false;
+  window.startBuilder=async function(){
+    if(built)return;built=true;
+    [MARBLE,BROWN,BLACKM,STONE,METAL,GRAF]=await Promise.all([load('builder/bg-white-marble.jpg'),load('builder/bg-brown-marble.jpg'),load('builder/bg-black-marble.jpg'),load('builder/bg-stone.jpg'),load('builder/bg-metallic.jpg'),load('builder/bg-graffiti.jpg')]);
+    const bgs=document.getElementById('b-bgs');
+    BGS.forEach(([name,fn],i)=>{const b=document.createElement('button');b.type='button';b.className='b-bg';const c=document.createElement('canvas');c.width=64;c.height=134;fn(c.getContext('2d'),64,134);b.append(c,document.createTextNode(name));b.onclick=()=>{state.bg=i;press(bgs,i);render()};bgs.append(b)});
+    const wheel=document.getElementById('b-wheel'),wx=wheel.getContext('2d'),knob=document.getElementById('b-knob'),shade=document.getElementById('b-shade'),hexIn=document.getElementById('b-hex');
+    const WS=wheel.width,R=WS/2;
+    (function(){const img=wx.createImageData(WS,WS),d=img.data;for(let y=0;y<WS;y++)for(let x=0;x<WS;x++){const dx=x-R,dy=y-R,r=Math.hypot(dx,dy)/R,i=(y*WS+x)*4;if(r>1){d[i+3]=0;continue}const h=(Math.atan2(dy,dx)*180/Math.PI+360)%360,[cr,cg,cb]=hsv(h,Math.min(1,r),1);d[i]=cr;d[i+1]=cg;d[i+2]=cb;d[i+3]=r>.995?Math.round((1-r)*200*255):255}wx.putImageData(img,0,0)})();
+    function hsv(h,s,v){const f=n=>{const k=(n+h/60)%6;return v-v*s*Math.max(0,Math.min(k,4-k,1))};return[f(5),f(3),f(1)].map(c=>Math.round(c*255))}
+    function toHex(rgb){return'#'+rgb.map(c=>c.toString(16).padStart(2,'0')).join('')}
+    function rgb2hsv(r,g,b){r/=255;g/=255;b/=255;const mx=Math.max(r,g,b),mn=Math.min(r,g,b),d=mx-mn;let h=0;if(d){h=mx===r?((g-b)/d)%6:mx===g?(b-r)/d+2:(r-g)/d+4;h*=60;if(h<0)h+=360}return[h,mx?d/mx:0,mx]}
+    const pick={h:0,s:0,v:.6};let shadeTouched=false;
+    function apply(fromHex){const rgb=hsv(pick.h,pick.s,pick.v),hx=fromHex||toHex(rgb);state.hex=hx;
+      const a=pick.h*Math.PI/180,wrap=wheel.parentElement.getBoundingClientRect().width||260;knob.style.left=(50+Math.cos(a)*pick.s*50)+'%';knob.style.top=(50+Math.sin(a)*pick.s*50)+'%';
+      knob.style.setProperty('--k',toHex(hsv(pick.h,pick.s,1)));shade.style.setProperty('--hue',toHex(hsv(pick.h,pick.s,1)));
+      document.getElementById('b-swatch').style.background=hx;document.getElementById('b-cname').textContent=colorName(hx);document.getElementById('b-chex').textContent=hx.toUpperCase();
+      if(document.activeElement!==hexIn)hexIn.value=hx.toUpperCase();
+      document.getElementById('b-designs').style.setProperty('--chosen',hx);render()}
+    let raf=0;
+    function fromPointer(e){const r=wheel.getBoundingClientRect(),dx=e.clientX-(r.left+r.width/2),dy=e.clientY-(r.top+r.height/2);pick.h=(Math.atan2(dy,dx)*180/Math.PI+360)%360;pick.s=Math.min(1,Math.hypot(dx,dy)/(r.width/2));if(!shadeTouched||pick.v<.15){pick.v=.95;shade.value=95}cancelAnimationFrame(raf);raf=requestAnimationFrame(()=>apply())}
+    let drag=false;
+    wheel.addEventListener('pointerdown',e=>{drag=true;wheel.setPointerCapture(e.pointerId);fromPointer(e)});
+    wheel.addEventListener('pointermove',e=>{if(drag)fromPointer(e)});
+    wheel.addEventListener('pointerup',()=>drag=false);wheel.addEventListener('pointercancel',()=>drag=false);
+    shade.addEventListener('input',()=>{shadeTouched=true;pick.v=shade.value/100;cancelAnimationFrame(raf);raf=requestAnimationFrame(()=>apply())});
+    hexIn.addEventListener('input',()=>{let v=hexIn.value.trim();if(!v.startsWith('#'))v='#'+v;if(/^#[0-9a-fA-F]{6}$/.test(v)){const[h,s2,v2]=rgb2hsv(...hexToRgb(v));pick.h=h;pick.s=s2;pick.v=v2;shade.value=Math.round(v2*100);apply(v.toLowerCase())}});
+    window.__setPick=(hx)=>{shadeTouched=false;const[h,s2,v2]=rgb2hsv(...hexToRgb(hx));pick.h=h;pick.s=s2;pick.v=v2;shade.value=Math.round(v2*100);apply(hx)};
+    const ds=document.getElementById('b-designs');ds.style.setProperty('--chosen',state.hex);
+    const blank=document.createElement('button');blank.type='button';blank.className='b-design';blank.innerHTML='<span class="t"><b>Blank</b></span>Blank can';
+    blank.onclick=()=>{state.design=-1;press(ds,0);render()};ds.append(blank);
+    DESIGNS.forEach((d,i)=>{const b=document.createElement('button');b.type='button';b.className='b-design';b.innerHTML=`<span class="t"><img src="${d.thumb||d.mark}" alt="" loading="lazy"></span>${d.num}`;b.title=d.name;b.onclick=()=>{state.design=i;press(ds,i+1);render()};ds.append(b)});
+    document.getElementById('b-reset').onclick=()=>{Object.assign(state,{bg:0,design:-1});press(bgs,0);press(ds,0);window.__setPick('#9a9a9a')};
+    document.getElementById('b-copy').onclick=()=>{const t=details(),txt=`Single can piece (12x24)\nBackground: ${t.bg}\nCan & spray color: ${t.color}\nCan design: ${t.design}`,out=document.getElementById('b-copied');try{navigator.clipboard.writeText(txt).then(()=>out.textContent='Copied',()=>out.textContent='Copy blocked, use the email button')}catch(e){out.textContent='Copy blocked, use the email button'}};
+    press(bgs,0);press(ds,0);window.__setPick('#9a9a9a');
+  };
+  if(location.hash==='#can-builder')window.startBuilder();
+})();
+
+// Four-can builder (36x36)
+(function(){
+  const META={"W": 1000, "H": 1009, "slots": [[67.3, 343.4, 85.5], [325.2, 576.0, 85.5], [633.5, 569.0, 85.5], [832.5, 342.0, 86.9]], "defaults": ["#a9d3ef", "#e8ea3c", "#2153e0", "#6cb4e4"]};
+  const POS=['Far left','Center left','Center right','Far right'];
+  const canvas=document.getElementById('f4-canvas'); if(!canvas)return;
+  const ctx=canvas.getContext('2d'), W=META.W, H=META.H;
+  const cans=META.defaults.map(hx=>({hex:hx,design:-1,layer:null,key:''}));
+  let sel=0, started=false, token=0, base=null, layers=[];
+  const K=()=>window.__canKit;
+  function load(src){return K().load(src)}
+  function hit(px,py){for(let i=0;i<4;i++){const[x,y,w]=META.slots[i];const h=w*438/190+w*.35;if(px>=x-12&&px<=x+w+12&&py>=y-12&&py<=y+h+12)return i}return -1}
+  async function canImg(i){const c=cans[i],key=c.hex+'|'+c.design;if(c.key!==key){c.layer=await K().canOnly(c.hex,c.design);c.key=key}return c.layer}
+  async function render(){
+    const my=++token;
+    const imgs=await Promise.all([0,1,2,3].map(canImg));
+    if(my!==token||!base)return;
+    ctx.clearRect(0,0,W,H);ctx.drawImage(base,0,0,W,H);
+    layers.forEach((l,i)=>{if(l)ctx.drawImage(K().shadeLayer(l,cans[i].hex),0,0,W,H)});
+    imgs.forEach((img,i)=>{const[x,y,w]=META.slots[i],s=w/190;ctx.save();ctx.shadowColor='rgba(0,0,0,.45)';ctx.shadowBlur=14;ctx.shadowOffsetX=6;ctx.shadowOffsetY=8;ctx.drawImage(img,x-222*s,y-145*s,613*s,1288*s);ctx.restore()});
+    const[x,y,w]=META.slots[sel],h=w*438/190+w*.36;ctx.save();ctx.strokeStyle='#F8E68B';ctx.lineWidth=4;ctx.setLineDash([10,7]);ctx.strokeRect(x-9,y-9,w+18,h+18);ctx.restore();
+    summary();
+  }
+  function label(i){const c=cans[i],d=c.design>=0?K().DESIGNS[c.design]:null,n=K().colorName(c.hex);return{pos:POS[i],color:`${n} (${c.hex.toUpperCase()})`,design:d?`${d.num} (${d.name})`:'Blank can'}}
+  function summary(){
+    document.getElementById('f4-summary').textContent=[0,1,2,3].map(i=>{const t=label(i);return`Can ${i+1}: ${K().colorName(cans[i].hex)}${cans[i].design>=0?' · '+K().DESIGNS[cans[i].design].num:''}`}).join('  |  ');
+    const lines=[0,1,2,3].map(i=>{const t=label(i);return`Can ${i+1} (${t.pos.toLowerCase()}): ${t.color}, ${t.design}`}).join('\n');
+    const body=`Hi Sophia,\n\nI designed a 36x36 four-can piece on your website and would love a rendering!\n\nSize: 36x36\nBackground: Black with matching splatter\n${lines}\n\nMy name:\nMy phone number:\n\nThank you!`;
+    document.getElementById('f4-send').href='mailto:sophiaklepper@me.com?subject='+encodeURIComponent('Custom 36x36 four-can piece')+'&body='+encodeURIComponent(body);
+    [...document.getElementById('f4-cans').children].forEach((b,i)=>{b.style.setProperty('--c',cans[i].hex);b.querySelector('small').textContent=K().colorName(cans[i].hex)});
+  }
+  function press(group,i){[...group.children].forEach((b,k)=>b.setAttribute('aria-pressed',k===i))}
+  window.startFour=async function(){
+    if(started)return;started=true;
+    const hexToRgb=K().hexToRgb;
+    const tabs=document.getElementById('f4-cans'), ds=document.getElementById('f4-designs');
+    cans.forEach((c,i)=>{const b=document.createElement('button');b.type='button';b.className='f4-can';b.innerHTML=`<i></i><span>Can ${i+1}<br><small></small></span>`;b.title=POS[i];b.onclick=()=>select(i);tabs.append(b)});
+    const wheel=document.getElementById('f4-wheel'),wx=wheel.getContext('2d'),knob=document.getElementById('f4-knob'),shade=document.getElementById('f4-shade'),hexIn=document.getElementById('f4-hex');
+    const WS=wheel.width,R=WS/2;
+    function hsv(h,s,v){const f=n=>{const k=(n+h/60)%6;return v-v*s*Math.max(0,Math.min(k,4-k,1))};return[f(5),f(3),f(1)].map(c=>Math.round(c*255))}
+    function toHex(rgb){return'#'+rgb.map(c=>c.toString(16).padStart(2,'0')).join('')}
+    function rgb2hsv(r,g,b){r/=255;g/=255;b/=255;const mx=Math.max(r,g,b),mn=Math.min(r,g,b),d=mx-mn;let h=0;if(d){h=mx===r?((g-b)/d)%6:mx===g?(b-r)/d+2:(r-g)/d+4;h*=60;if(h<0)h+=360}return[h,mx?d/mx:0,mx]}
+    (function(){const img=wx.createImageData(WS,WS),d=img.data;for(let y=0;y<WS;y++)for(let x=0;x<WS;x++){const dx=x-R,dy=y-R,r=Math.hypot(dx,dy)/R,i=(y*WS+x)*4;if(r>1){d[i+3]=0;continue}const h=(Math.atan2(dy,dx)*180/Math.PI+360)%360,[cr,cg,cb]=hsv(h,Math.min(1,r),1);d[i]=cr;d[i+1]=cg;d[i+2]=cb;d[i+3]=r>.995?Math.round((1-r)*200*255):255}wx.putImageData(img,0,0)})();
+    const pick={h:0,s:0,v:.6};let shadeTouched=false,raf=0;
+    function ui(hx){const a=pick.h*Math.PI/180;knob.style.left=(50+Math.cos(a)*pick.s*50)+'%';knob.style.top=(50+Math.sin(a)*pick.s*50)+'%';knob.style.setProperty('--k',toHex(hsv(pick.h,pick.s,1)));shade.style.setProperty('--hue',toHex(hsv(pick.h,pick.s,1)));
+      document.getElementById('f4-swatch').style.background=hx;document.getElementById('f4-cname').textContent=K().colorName(hx);document.getElementById('f4-chex').textContent=hx.toUpperCase();if(document.activeElement!==hexIn)hexIn.value=hx.toUpperCase();ds.style.setProperty('--chosen',hx)}
+    function apply(fromHex){const hx=fromHex||toHex(hsv(pick.h,pick.s,pick.v));cans[sel].hex=hx;ui(hx);render()}
+    function setPick(hx){const[h,s2,v2]=rgb2hsv(...hexToRgb(hx));pick.h=h;pick.s=s2;pick.v=v2;shade.value=Math.round(v2*100);ui(hx)}
+    function fromPointer(e){const r=wheel.getBoundingClientRect(),dx=e.clientX-(r.left+r.width/2),dy=e.clientY-(r.top+r.height/2);pick.h=(Math.atan2(dy,dx)*180/Math.PI+360)%360;pick.s=Math.min(1,Math.hypot(dx,dy)/(r.width/2));if(!shadeTouched||pick.v<.15){pick.v=.95;shade.value=95}cancelAnimationFrame(raf);raf=requestAnimationFrame(()=>apply())}
+    let drag=false;
+    wheel.addEventListener('pointerdown',e=>{drag=true;wheel.setPointerCapture(e.pointerId);fromPointer(e)});
+    wheel.addEventListener('pointermove',e=>{if(drag)fromPointer(e)});
+    wheel.addEventListener('pointerup',()=>drag=false);wheel.addEventListener('pointercancel',()=>drag=false);
+    shade.addEventListener('input',()=>{shadeTouched=true;pick.v=shade.value/100;cancelAnimationFrame(raf);raf=requestAnimationFrame(()=>apply())});
+    hexIn.addEventListener('input',()=>{let v=hexIn.value.trim();if(!v.startsWith('#'))v='#'+v;if(/^#[0-9a-fA-F]{6}$/.test(v)){setPick(v.toLowerCase());apply(v.toLowerCase())}});
+    const blank=document.createElement('button');blank.type='button';blank.className='b-design';blank.innerHTML='<span class="t"><b>Blank</b></span>Blank can';blank.onclick=()=>{cans[sel].design=-1;press(ds,0);render()};ds.append(blank);
+    K().DESIGNS.forEach((d,i)=>{const b=document.createElement('button');b.type='button';b.className='b-design';b.innerHTML=`<span class="t"><img src="${d.thumb||d.mark}" alt="" loading="lazy"></span>${d.num}`;b.title=d.name;b.onclick=()=>{cans[sel].design=i;press(ds,i+1);render()};ds.append(b)});
+    function select(i){sel=i;press(tabs,i);shadeTouched=false;setPick(cans[i].hex);press(ds,cans[i].design+1);render()}
+    canvas.addEventListener('click',e=>{const r=canvas.getBoundingClientRect(),px=(e.clientX-r.left)*W/r.width,py=(e.clientY-r.top)*H/r.height,i=hit(px,py);if(i>=0)select(i)});
+    document.getElementById('f4-reset').onclick=()=>{cans.forEach((c,i)=>{c.hex=META.defaults[i];c.design=-1});select(0)};
+    document.getElementById('f4-copy').onclick=()=>{const txt='36x36 four-can piece\nBackground: Black with matching splatter\n'+[0,1,2,3].map(i=>{const t=label(i);return`Can ${i+1} (${t.pos.toLowerCase()}): ${t.color}, ${t.design}`}).join('\n'),out=document.getElementById('f4-copied');try{navigator.clipboard.writeText(txt).then(()=>out.textContent='Copied',()=>out.textContent='Copy blocked, use the email button')}catch(e){out.textContent='Copy blocked, use the email button'}};
+    [base,...layers]=await Promise.all(['builder/four/base.jpg','builder/four/layer-1.png','builder/four/layer-2.png','builder/four/layer-3.png','builder/four/layer-4.png'].map(load));
+    select(0);
+  };
+  if(location.hash==='#four-builder')window.startFour();
+})();
+</script>
+
+</body></html>
