@@ -326,6 +326,7 @@ button.b-size-opt[aria-pressed="true"]{background:var(--hl);box-shadow:4px 4px 0
 .mm-word{font-family:var(--display);font-size:1.15rem;letter-spacing:.1em;padding:8px 16px;border:3px solid #000;border-radius:10px;background:var(--panel);color:var(--fg);cursor:pointer;box-shadow:3px 3px 0 #000}
 .mm-word[aria-pressed="true"]{background:var(--hl);outline:4px solid var(--cobalt);outline-offset:2px}
 .cat-cta{grid-column:1/-1;margin:6px 0 0}
+.cz-list{display:grid;gap:4px;margin-top:8px}
 .f4-cans{display:flex;flex-wrap:wrap;gap:10px}
 .f4-can{display:flex;align-items:center;gap:8px;padding:8px 12px;border:3px solid #000;border-radius:10px;background:var(--panel);color:var(--fg);font:inherit;font-weight:700;font-size:.9rem;cursor:pointer;box-shadow:3px 3px 0 #000}
 .f4-can i{width:22px;height:22px;border-radius:50%;border:2px solid #000;background:var(--c);flex:none}
@@ -491,7 +492,7 @@ button.b-size-opt[aria-pressed="true"]{background:var(--hl);box-shadow:4px 4px 0
       <div class="btns">
         <a class="btn" href="#all-collections">See the collections</a>
         <a class="btn alt" href="#contact">Talk with Sophia</a>
-        <a class="btn" href="#selections">Customize your own piece!</a>
+        <a class="btn" href="#customize">Customize your own piece!</a>
       </div>
     </div>
     <div class="stage" id="stage">
@@ -745,6 +746,21 @@ button.b-size-opt[aria-pressed="true"]{background:var(--hl);box-shadow:4px 4px 0
         </div>
         <p class="b-note">This is a digital preview. Every piece is hand-painted by Sophia, so your finished piece will have its own texture and detail.</p>
       </div>
+    </div>
+  </div>
+</section>
+
+<section class="subpage" id="customize" hidden>
+  <div class="wrap">
+    <a class="back" href="#top">← Back to home</a>
+    <div class="sub-head">
+      <div class="label">Custom</div>
+      <h2>Customize your own piece</h2>
+      <p>Pick a collection to start designing. Your piece updates as you go, and when you love it you can send it straight to Sophia for a rendering.</p>
+    </div>
+    <div class="cz-list">
+      <a class="builder-cta" href="#can-builder"><img src="builder/thumb.jpg" alt=""><span class="bc-text"><span class="bc-title">Canned Couture</span><span class="bc-sub">Design a single-can 12x24 or a four-can 36x36 piece. Choose the background, the can and spray colors, and a design for each can.</span><span class="bc-go">Start designing →</span></span></a>
+      <a class="builder-cta" href="#mood-builder"><img src="builder/mood/thumb.jpg" alt=""><span class="bc-text"><span class="bc-title">Mood in Motion</span><span class="bc-sub">Start from Happy Accident or Color Me Loved, then pick your background, colors and word.</span><span class="bc-go">Start designing →</span></span></a>
     </div>
   </div>
 </section>
@@ -1022,12 +1038,12 @@ document.querySelectorAll('.frame[data-slides]').forEach(fr=>{
 
 // Selections subpage: shown when the address ends in #selections
 (function(){
-  const sub=document.getElementById('selections'), colsPage=document.getElementById('all-collections'), buildPage=document.getElementById('can-builder'), fourPage=document.getElementById('four-builder'), moodPage=document.getElementById('mood-builder');
+  const sub=document.getElementById('selections'), colsPage=document.getElementById('all-collections'), buildPage=document.getElementById('can-builder'), fourPage=document.getElementById('four-builder'), moodPage=document.getElementById('mood-builder'), czPage=document.getElementById('customize');
   const main=[document.querySelector('.hero'),document.querySelector('.ticker'),document.getElementById('collections'),document.getElementById('about'),document.getElementById('contact')];
   function route(){
     const h=location.hash.slice(1);
-    const onSel=h==='selections', onCols=h==='all-collections', onBuild=h==='can-builder', onFour=h==='four-builder', onMood=h==='mood-builder', on=onSel||onCols||onBuild||onFour||onMood;
-    sub.hidden=!onSel; colsPage.hidden=!onCols; buildPage.hidden=!onBuild; fourPage.hidden=!onFour; moodPage.hidden=!onMood; main.forEach(el=>el.hidden=on);
+    const onSel=h==='selections', onCols=h==='all-collections', onBuild=h==='can-builder', onFour=h==='four-builder', onMood=h==='mood-builder', onCz=h==='customize', on=onSel||onCols||onBuild||onFour||onMood||onCz;
+    sub.hidden=!onSel; colsPage.hidden=!onCols; buildPage.hidden=!onBuild; fourPage.hidden=!onFour; moodPage.hidden=!onMood; czPage.hidden=!onCz; main.forEach(el=>el.hidden=on);
     if(onBuild&&window.startBuilder) window.startBuilder();
     if(onFour&&window.startFour) window.startFour();
     if(onMood&&window.startMood) window.startMood();
