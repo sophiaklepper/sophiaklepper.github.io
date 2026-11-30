@@ -326,6 +326,10 @@ button.b-size-opt[aria-pressed="true"]{background:var(--hl);box-shadow:4px 4px 0
 .mm-word{font-family:var(--display);font-size:1.15rem;letter-spacing:.1em;padding:8px 16px;border:3px solid #000;border-radius:10px;background:var(--panel);color:var(--fg);cursor:pointer;box-shadow:3px 3px 0 #000}
 .mm-word[aria-pressed="true"]{background:var(--hl);outline:4px solid var(--cobalt);outline-offset:2px}
 .cat-cta{grid-column:1/-1;margin:6px 0 0}
+.card figcaption{flex-wrap:wrap}
+.interest{flex:0 0 100%;display:block;width:max-content;margin-top:4px;font-weight:700;font-size:.9rem;color:#0B2E8A;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+.interest:hover{background:var(--hl)}
+@media (max-width:560px){.interest{font-size:.7rem;margin-top:5px}}
 .cz-list{display:grid;gap:4px;margin-top:8px}
 .f4-cans{display:flex;flex-wrap:wrap;gap:10px}
 .f4-can{display:flex;align-items:center;gap:8px;padding:8px 12px;border:3px solid #000;border-radius:10px;background:var(--panel);color:var(--fg);font:inherit;font-weight:700;font-size:.9rem;cursor:pointer;box-shadow:3px 3px 0 #000}
@@ -1268,6 +1272,20 @@ document.querySelectorAll('.frame[data-slides]').forEach(fr=>{
     select(0);
   };
   if(location.hash==='#four-builder')window.startFour();
+})();
+// "I'm interested!" email link under each piece
+(function(){
+  const COL={couture:'Canned Couture',icons:'Living Icons',bounds:'Out of Bounds',mood:'Mood in Motion',custom:'Custom Products'};
+  document.querySelectorAll('.card').forEach(card=>{
+    const cap=card.querySelector('figcaption'),h=cap&&cap.querySelector('h3');if(!h||cap.querySelector('.interest'))return;
+    const name=h.textContent.trim(),meta=(cap.querySelector('.meta')||{}).textContent||'',price=(cap.querySelector('.price')||{}).textContent||'',col=COL[card.dataset.cat]||'';
+    const details=[col&&`Collection: ${col}`,meta&&`Size: ${meta.trim()}`,price&&`Listed price: ${price.trim()}`].filter(Boolean).join('\n');
+    const body=`Hi Sophia,\n\nI'm interested in buying your piece "${name}"${details?'\n\n'+details:''}\n\nPlease let me know if it's available and how to purchase.\n\nMy name: (please fill in)\nMy phone number: (please fill in)\n\nThank you!`;
+    const a=document.createElement('a');a.className='interest';a.textContent="I'm interested!";
+    a.href='mailto:sophiaklepper@me.com?subject='+encodeURIComponent(`Interested buyer: ${name}`)+'&body='+encodeURIComponent(body);
+    a.addEventListener('click',e=>e.stopPropagation());
+    cap.appendChild(a);
+  });
 })();
 // Mood in Motion builder
 (function(){
