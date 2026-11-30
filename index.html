@@ -313,6 +313,19 @@ body.lb-open{overflow:hidden}
 .b-frame.sq{width:min(520px,calc(100vh - 240px),88vw);background:#000}
 .b-frame.sq+.b-summary{max-width:min(520px,88vw)}
 #f4-canvas{cursor:pointer}
+.mm-shade{width:100%;height:22px;-webkit-appearance:none;appearance:none;border:2px solid #000;border-radius:999px;background:linear-gradient(90deg,#000,var(--hue,#fff))}
+.mm-shade::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;border-radius:50%;background:#fff;border:3px solid #000;cursor:pointer}
+.mm-shade::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:#fff;border:3px solid #000;cursor:pointer}
+.mm-hex{font-family:var(--mono);font-size:.95rem;padding:8px 10px;border:2px solid #000;border-radius:8px;width:120px;background:var(--panel);color:var(--fg)}
+#mm-copied{font-family:var(--mono);font-size:.85rem}
+button.b-size-opt{font:inherit;text-align:left;cursor:pointer;width:100%}
+button.b-size-opt[aria-pressed="true"]{background:var(--hl);box-shadow:4px 4px 0 #0B2E8A}
+.b-frame.mm-ha{width:min(380px,calc((100vh - 200px)*.5))}
+.b-frame.mm-cml{width:min(460px,calc((100vh - 200px)*.75),88vw);cursor:pointer}
+.mm-words{display:flex;flex-wrap:wrap;gap:10px}
+.mm-word{font-family:var(--display);font-size:1.15rem;letter-spacing:.1em;padding:8px 16px;border:3px solid #000;border-radius:10px;background:var(--panel);color:var(--fg);cursor:pointer;box-shadow:3px 3px 0 #000}
+.mm-word[aria-pressed="true"]{background:var(--hl);outline:4px solid var(--cobalt);outline-offset:2px}
+.cat-cta{grid-column:1/-1;margin:6px 0 0}
 .f4-cans{display:flex;flex-wrap:wrap;gap:10px}
 .f4-can{display:flex;align-items:center;gap:8px;padding:8px 12px;border:3px solid #000;border-radius:10px;background:var(--panel);color:var(--fg);font:inherit;font-weight:700;font-size:.9rem;cursor:pointer;box-shadow:3px 3px 0 #000}
 .f4-can i{width:22px;height:22px;border-radius:50%;border:2px solid #000;background:var(--c);flex:none}
@@ -330,6 +343,8 @@ body.lb-open{overflow:hidden}
   .b-frame{width:auto;height:36vh;aspect-ratio:613/1288;box-shadow:5px 5px 0 #0B2E8A}
   .b-frame canvas{height:100%;width:auto}
   .b-frame.sq{width:auto;height:40vh;aspect-ratio:1000/1009}
+.b-frame.mm-ha{width:auto;height:40vh;aspect-ratio:900/1800}
+.b-frame.mm-cml{width:auto;height:40vh;aspect-ratio:1200/1600}
   .b-summary{font-size:.72rem}
 }
 @media (max-width:480px){.builder-cta{grid-template-columns:72px 1fr;gap:14px;padding:14px}.builder-cta img{width:72px}}
@@ -576,6 +591,7 @@ body.lb-open{overflow:hidden}
         <figcaption><div><h3>Happy Accident</h3><div class="meta">12 × 24 in</div></div><span class="price">$400</span></figcaption></figure>
       <figure class="card" data-cat="mood" style="--frame:#C8102E"><div class="frame" data-slides><img class="slide on" src="color-me-loved.jpg" alt="Color Me Loved: an 18 by 24 inch canvas painted like a cream and gold brick wall, with four sculpted spray cans in red, teal, pink and gold spelling LOVE in white, each spraying its own color down the canvas"><video class="slide fit" src="color-me-loved.mp4" poster="color-me-loved-poster.jpg" muted loop playsinline preload="metadata" aria-label="Video of Color Me Loved showing the four sculpted LOVE cans and their sprays from different angles"></video><button class="arrow prev" type="button" aria-label="Previous photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="arrow next" type="button" aria-label="Next photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="dots" aria-hidden="true"></div></div>
         <figcaption><div><h3>Color Me Loved</h3><div class="meta">18 × 24 in</div></div><span class="price">$400</span></figcaption></figure>
+      <a class="builder-cta cat-cta" data-cat="mood" href="#mood-builder" hidden><img src="builder/mood/thumb.jpg" alt=""><span class="bc-text"><span class="bc-title">Design your own Mood in Motion piece!</span><span class="bc-sub">Start from Happy Accident or Color Me Loved, then pick your background, colors and word, and watch your piece come together.</span><span class="bc-go">Start designing →</span></span></a>
       <figure class="card" data-cat="icons" style="--frame:#E8679A"><div class="frame" data-slides><img class="slide on fit" src="purr-fect-heist.jpg" alt="Purr-fect Heist: a painted pink cartoon panther peeking around a corner over a comic-strip collage background, holding a sculpted pink Panther Paint spray can that pops off the canvas"><video class="slide" src="purr-fect-heist.mp4" poster="purr-fect-heist-poster.jpg" muted loop playsinline preload="metadata" aria-label="Video of Purr-fect Heist"></video><span class="tag">Living Icons</span><button class="arrow prev" type="button" aria-label="Previous photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="arrow next" type="button" aria-label="Next photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="dots" aria-hidden="true"></div></div>
         <figcaption><div><h3>Purr-fect Heist</h3><div class="meta">12 × 24 in</div></div><span class="price">$600</span></figcaption></figure>
       <figure class="card" data-cat="icons" style="--frame:#E8A92E"><div class="frame" data-slides><img class="slide on" src="arkham-aether-1.jpg" alt="Arkham Aether: a painted caped hero leaping over a night city skyline, holding a sculpted yellow Arkham Aether spray can that pops off the canvas"><img class="slide" src="arkham-aether-2.jpg" alt="Angled view showing the 3D yellow spray can standing out from the canvas" loading="lazy"><span class="tag">Living Icons</span><button class="arrow prev" type="button" aria-label="Previous photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="arrow next" type="button" aria-label="Next photo"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="dots" aria-hidden="true"></div></div>
@@ -726,6 +742,47 @@ body.lb-open{overflow:hidden}
           <button class="btn alt" id="f4-copy" type="button">Copy design details</button>
           <button class="b-reset" id="f4-reset" type="button">Start over</button>
           <span id="f4-copied" aria-live="polite"></span>
+        </div>
+        <p class="b-note">This is a digital preview. Every piece is hand-painted by Sophia, so your finished piece will have its own texture and detail.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="subpage" id="mood-builder" hidden>
+  <div class="wrap">
+    <a class="back" href="#c-mood">← Back to Mood in Motion</a>
+    <div class="sub-head">
+      <div class="label">Mood in Motion · Custom</div>
+      <h2>Design your own Mood in Motion piece</h2>
+      <p>Start from one of Sophia's Mood in Motion pieces, then make it yours. Your piece updates as you go. When you love it, send it to Sophia and she'll get back to you with a rendering.</p>
+    </div>
+    <section class="b-group b-size"><h3><span>1</span> Choose your base piece</h3><div class="b-sizes" id="mm-bases" role="group" aria-label="Base piece"><button class="b-size-opt" type="button" data-base="ha" aria-pressed="true"><img src="builder/mood/thumb-ha.jpg" alt=""><span><strong>Happy Accident</strong><em>12 × 24 in · melting smiley can, background of your choice</em></span></button><button class="b-size-opt" type="button" data-base="cml" aria-pressed="false"><img src="builder/mood/thumb-cml.jpg" alt=""><span><strong>Color Me Loved</strong><em>18 × 24 in · four cans that spell a word</em></span></button></div></section>
+    <div class="builder">
+      <div class="b-preview">
+        <div class="b-frame mm-ha" id="mm-frame"><canvas id="mm-canvas" width="900" height="1800" aria-label="Preview of your Mood in Motion piece"></canvas></div>
+        <p class="b-summary" id="mm-summary" aria-live="polite"></p>
+      </div>
+      <div class="b-options">
+        <div class="mm-panel" id="mm-ha">
+          <section class="b-group"><h3><span>2</span> Background</h3><div class="b-bgs" id="mm-bgs" role="group" aria-label="Background"></div></section>
+          <section class="b-group"><h3><span>3</span> Can &amp; spray color</h3><div id="mm-ha-can"></div></section>
+          <section class="b-group"><h3><span>4</span> Smiley face color</h3><div id="mm-ha-smile"></div></section>
+        </div>
+        <div class="mm-panel" id="mm-cml" hidden>
+          <section class="b-group"><h3><span>2</span> Color for each can &amp; its spray</h3>
+            <p class="b-hint">Pick a can, then its color. You can also tap a can on the picture.</p>
+            <div class="f4-cans" id="mm-cans" role="group" aria-label="Which can"></div>
+            <div id="mm-cml-wheel" style="margin-top:16px"></div></section>
+          <section class="b-group"><h3><span>3</span> Your word</h3>
+            <p class="b-hint">One letter goes on each can.</p>
+            <div class="mm-words" id="mm-words" role="group" aria-label="Word across the cans"></div></section>
+        </div>
+        <div class="b-actions">
+          <a class="btn" id="mm-send" href="#">Email this design to Sophia</a>
+          <button class="btn alt" id="mm-copy" type="button">Copy design details</button>
+          <button class="b-reset" id="mm-reset" type="button">Start over</button>
+          <span id="mm-copied" aria-live="polite"></span>
         </div>
         <p class="b-note">This is a digital preview. Every piece is hand-painted by Sophia, so your finished piece will have its own texture and detail.</p>
       </div>
@@ -885,7 +942,7 @@ chips.forEach(c=>c.addEventListener('click',()=>{
   chips.forEach(x=>x.setAttribute('aria-pressed',x===c));
   const f=c.dataset.f;
   cards.forEach(k=>k.classList.toggle('hide',f!=='all'&&k.dataset.cat!==f));
-  document.querySelectorAll('.subhead,.cat-note,.cat-intro').forEach(h=>h.hidden=h.dataset.cat!==f);
+  document.querySelectorAll('.subhead,.cat-note,.cat-intro,.cat-cta').forEach(h=>h.hidden=h.dataset.cat!==f);
 }));
 // Tilt on hover
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -965,14 +1022,15 @@ document.querySelectorAll('.frame[data-slides]').forEach(fr=>{
 
 // Selections subpage: shown when the address ends in #selections
 (function(){
-  const sub=document.getElementById('selections'), colsPage=document.getElementById('all-collections'), buildPage=document.getElementById('can-builder'), fourPage=document.getElementById('four-builder');
+  const sub=document.getElementById('selections'), colsPage=document.getElementById('all-collections'), buildPage=document.getElementById('can-builder'), fourPage=document.getElementById('four-builder'), moodPage=document.getElementById('mood-builder');
   const main=[document.querySelector('.hero'),document.querySelector('.ticker'),document.getElementById('collections'),document.getElementById('about'),document.getElementById('contact')];
   function route(){
     const h=location.hash.slice(1);
-    const onSel=h==='selections', onCols=h==='all-collections', onBuild=h==='can-builder', onFour=h==='four-builder', on=onSel||onCols||onBuild||onFour;
-    sub.hidden=!onSel; colsPage.hidden=!onCols; buildPage.hidden=!onBuild; fourPage.hidden=!onFour; main.forEach(el=>el.hidden=on);
+    const onSel=h==='selections', onCols=h==='all-collections', onBuild=h==='can-builder', onFour=h==='four-builder', onMood=h==='mood-builder', on=onSel||onCols||onBuild||onFour||onMood;
+    sub.hidden=!onSel; colsPage.hidden=!onCols; buildPage.hidden=!onBuild; fourPage.hidden=!onFour; moodPage.hidden=!onMood; main.forEach(el=>el.hidden=on);
     if(onBuild&&window.startBuilder) window.startBuilder();
     if(onFour&&window.startFour) window.startFour();
+    if(onMood&&window.startMood) window.startMood();
     if(on){window.scrollTo(0,0)}
     else if(h.startsWith('c-')){const b=document.getElementById('f-'+h.slice(2)); if(b){b.click();} document.getElementById('collections').scrollIntoView()}
     else if(h==='top'){window.scrollTo(0,0)}
@@ -1085,14 +1143,16 @@ document.querySelectorAll('.frame[data-slides]').forEach(fr=>{
     const canLayer=tinted(can,color);
     if(d){const x=canLayer.getContext('2d');x.globalCompositeOperation='source-over';x.globalAlpha=1;if(dt)x.drawImage(shadeLayer(dt,D.tintMode==='light'?lighter(color):D.tintMode==='bright'?brighter(color):D.tintMode==='vivid'?vivid(color):darker(color)),CAN.x,CAN.y,CAN.w,CAN.h);x.drawImage(d,CAN.x,CAN.y,CAN.w,CAN.h);if(dt2)x.drawImage(shadeLayer(dt2,vivid(color)),CAN.x,CAN.y,CAN.w,CAN.h);x.globalCompositeOperation='multiply';x.globalAlpha=.45;x.drawImage(can,0,0,W,H);x.globalAlpha=1;x.globalCompositeOperation='destination-in';x.drawImage(can,0,0,W,H)}
     const out=off(),o=out.getContext('2d');o.drawImage(canLayer,0,0);o.drawImage(tinted(noz,color),0,0);return out}
-  window.__canKit={DESIGNS,NAMES,load,canOnly,shadeLayer,colorName,hexToRgb};
+  let bgsP=null;
+  function loadBgs(){return bgsP||(bgsP=Promise.all(['white-marble','brown-marble','black-marble','stone','metallic','graffiti','splatter'].map(n=>load('builder/bg-'+n+'.jpg'))).then(a=>{[MARBLE,BROWN,BLACKM,STONE,METAL,GRAF,SPLAT]=a}))}
+  window.__canKit={DESIGNS,NAMES,load,canOnly,shadeLayer,colorName,hexToRgb,BGS,loadBgs};
   function details(){const d=state.design>=0?DESIGNS[state.design]:null;return{bg:BGS[state.bg][0],color:`${colorName(state.hex)} (${state.hex.toUpperCase()})`,design:d?`${d.num} (${d.name}) design on a ${colorName(state.hex).toLowerCase()} can`:'Blank can'}}
   function summary(){const t=details();document.getElementById('b-summary').textContent=`${t.bg} · ${t.color} · ${t.design}`;const body=`Hi Sophia,\n\nI designed a single can piece on your website and would love a rendering!\n\nSize: 12x24\nBackground: ${t.bg}\nCan & spray color: ${t.color}\nCan design: ${t.design}\n\nMy name:\nMy phone number:\n\nThank you!`;document.getElementById('b-send').href='mailto:sophiaklepper@me.com?subject='+encodeURIComponent('Custom single can piece')+'&body='+encodeURIComponent(body)}
   function press(group,i){[...group.children].forEach((b,k)=>b.setAttribute('aria-pressed',k===i))}
   let built=false;
   window.startBuilder=async function(){
     if(built)return;built=true;
-    [MARBLE,BROWN,BLACKM,STONE,METAL,GRAF,SPLAT]=await Promise.all([load('builder/bg-white-marble.jpg'),load('builder/bg-brown-marble.jpg'),load('builder/bg-black-marble.jpg'),load('builder/bg-stone.jpg'),load('builder/bg-metallic.jpg'),load('builder/bg-graffiti.jpg'),load('builder/bg-splatter.jpg')]);
+    await loadBgs();
     const bgs=document.getElementById('b-bgs');
     BGS.forEach(([name,fn],i)=>{const b=document.createElement('button');b.type='button';b.className='b-bg';const c=document.createElement('canvas');c.width=64;c.height=134;fn(c.getContext('2d'),64,134);b.append(c,document.createTextNode(name));b.onclick=()=>{state.bg=i;press(bgs,i);render()};bgs.append(b)});
     const wheel=document.getElementById('b-wheel'),wx=wheel.getContext('2d'),knob=document.getElementById('b-knob'),shade=document.getElementById('b-shade'),hexIn=document.getElementById('b-hex');
@@ -1192,6 +1252,101 @@ document.querySelectorAll('.frame[data-slides]').forEach(fr=>{
     select(0);
   };
   if(location.hash==='#four-builder')window.startFour();
+})();
+// Mood in Motion builder
+(function(){
+  const canvas=document.getElementById('mm-canvas'); if(!canvas)return;
+  const ctx=canvas.getContext('2d'), K=()=>window.__canKit;
+  const CML={W:1200,H:1600,boxes:[[200,385,384,804],[414,445,582,854],[612,386,792,834],[815,425,999,854]],defaults:['#b3162b','#0f6683','#d0204f','#f5a419']};
+  const WORDS=['LOVE','HOPE','KIND','BOLD','FREE','LIVE'];
+  const HA_DEF={bg:4,can:'#f2d200',smile:'#141414'};
+  const st={base:'ha',ha:{...HA_DEF},cml:{hex:[...CML.defaults],word:'LOVE',sel:0}};
+  let L={}, started=false, token=0, wheels={};
+  function hsv(h,s,v){const f=n=>{const k=(n+h/60)%6;return v-v*s*Math.max(0,Math.min(k,4-k,1))};return[f(5),f(3),f(1)].map(c=>Math.round(c*255))}
+  function toHex(rgb){return'#'+rgb.map(c=>c.toString(16).padStart(2,'0')).join('')}
+  function rgb2hsv(r,g,b){r/=255;g/=255;b/=255;const mx=Math.max(r,g,b),mn=Math.min(r,g,b),d=mx-mn;let h=0;if(d){h=mx===r?((g-b)/d)%6:mx===g?(b-r)/d+2:(r-g)/d+4;h*=60;if(h<0)h+=360}return[h,mx?d/mx:0,mx]}
+  let uid=0;
+  function makeWheel(host,onChange){
+    const p='mmw'+(uid++);
+    host.innerHTML=`<div class="b-picker"><div class="b-wheel-wrap"><canvas width="520" height="520" aria-label="Color wheel. Drag to pick a color."></canvas><span class="b-knob" aria-hidden="true"></span></div><div class="b-pick-side"><div class="b-current"><i></i><div><strong></strong><span></span></div></div><label class="b-shade" for="${p}-s">Shade <span>dark to light</span></label><input type="range" class="mm-shade" id="${p}-s" min="8" max="100" value="60" aria-label="Shade, from dark to light"><label class="b-hexlab" for="${p}-h">Or type a color code</label><input type="text" class="mm-hex" id="${p}-h" maxlength="7" spellcheck="false" autocomplete="off"></div></div>`;
+    const wheel=host.querySelector('canvas'),wx=wheel.getContext('2d'),knob=host.querySelector('.b-knob'),shade=host.querySelector('.mm-shade'),hexIn=host.querySelector('.mm-hex'),sw=host.querySelector('.b-current i'),nm=host.querySelector('.b-current strong'),hx=host.querySelector('.b-current span');
+    const WS=wheel.width,R=WS/2;
+    const img=wx.createImageData(WS,WS),d=img.data;for(let y=0;y<WS;y++)for(let x=0;x<WS;x++){const dx=x-R,dy=y-R,r=Math.hypot(dx,dy)/R,i=(y*WS+x)*4;if(r>1){d[i+3]=0;continue}const h=(Math.atan2(dy,dx)*180/Math.PI+360)%360,[cr,cg,cb]=hsv(h,Math.min(1,r),1);d[i]=cr;d[i+1]=cg;d[i+2]=cb;d[i+3]=r>.995?Math.round((1-r)*200*255):255}wx.putImageData(img,0,0);
+    const pick={h:0,s:0,v:.6};let touched=false,raf=0,drag=false;
+    function ui(c){const a=pick.h*Math.PI/180;knob.style.left=(50+Math.cos(a)*pick.s*50)+'%';knob.style.top=(50+Math.sin(a)*pick.s*50)+'%';knob.style.setProperty('--k',toHex(hsv(pick.h,pick.s,1)));shade.style.setProperty('--hue',toHex(hsv(pick.h,pick.s,1)));sw.style.background=c;nm.textContent=K().colorName(c);hx.textContent=c.toUpperCase();if(document.activeElement!==hexIn)hexIn.value=c.toUpperCase()}
+    function emit(c){const v=c||toHex(hsv(pick.h,pick.s,pick.v));ui(v);onChange(v)}
+    function set(c){const[h,s2,v2]=rgb2hsv(...K().hexToRgb(c));pick.h=h;pick.s=s2;pick.v=v2;shade.value=Math.round(v2*100);touched=false;ui(c)}
+    function fromPointer(e){const r=wheel.getBoundingClientRect(),dx=e.clientX-(r.left+r.width/2),dy=e.clientY-(r.top+r.height/2);pick.h=(Math.atan2(dy,dx)*180/Math.PI+360)%360;pick.s=Math.min(1,Math.hypot(dx,dy)/(r.width/2));if(!touched||pick.v<.15){pick.v=.95;shade.value=95}cancelAnimationFrame(raf);raf=requestAnimationFrame(()=>emit())}
+    wheel.addEventListener('pointerdown',e=>{drag=true;wheel.setPointerCapture(e.pointerId);fromPointer(e)});
+    wheel.addEventListener('pointermove',e=>{if(drag)fromPointer(e)});
+    wheel.addEventListener('pointerup',()=>drag=false);wheel.addEventListener('pointercancel',()=>drag=false);
+    shade.addEventListener('input',()=>{touched=true;pick.v=shade.value/100;cancelAnimationFrame(raf);raf=requestAnimationFrame(()=>emit())});
+    hexIn.addEventListener('input',()=>{let v=hexIn.value.trim();if(!v.startsWith('#'))v='#'+v;if(/^#[0-9a-fA-F]{6}$/.test(v)){v=v.toLowerCase();set(v);emit(v)}});
+    return {set};
+  }
+  function press(group,i){[...group.children].forEach((b,k)=>b.setAttribute('aria-pressed',k===i))}
+  const FONT='"Sedgwick Ave Display","Sedgwick Ave","Bagel Fat One",sans-serif';
+  async function render(){
+    const my=++token; const sh=K().shadeLayer;
+    if(st.base==='ha'){
+      if(canvas.width!==900){canvas.width=900;canvas.height=1800}
+      const W=900,H=1800,a=st.ha;
+      ctx.clearRect(0,0,W,H);K().BGS[a.bg][1](ctx,W,H);
+      ctx.save();ctx.shadowColor='rgba(0,0,0,.45)';ctx.shadowBlur=22;ctx.shadowOffsetX=8;ctx.shadowOffsetY=12;ctx.drawImage(sh(L.y,a.can),0,0);ctx.restore();
+      ctx.drawImage(sh(L.s,a.smile),0,0);ctx.drawImage(L.hw,0,0);
+    }else{
+      try{await document.fonts.load('200px "Sedgwick Ave Display"')}catch(e){}
+      if(my!==token)return;
+      if(canvas.width!==CML.W){canvas.width=CML.W;canvas.height=CML.H}
+      const c=st.cml;ctx.clearRect(0,0,CML.W,CML.H);ctx.drawImage(L.base,0,0);
+      L.cans.forEach((img,i)=>ctx.drawImage(sh(img,c.hex[i]),0,0));
+      let size=1e9;c.word.split('').forEach((ch,i)=>{const[x0,y0,x1,y1]=CML.boxes[i];let s0=(y1-y0)*.62;ctx.font=`${s0}px ${FONT}`;const m=ctx.measureText(ch).width,mw=(x1-x0)*.74;if(m>mw)s0*=mw/m;size=Math.min(size,s0)});
+      c.word.split('').forEach((ch,i)=>{const[x0,y0,x1,y1]=CML.boxes[i],bh=y1-y0,cx=(x0+x1)/2,cy=y0+bh*.43;ctx.font=`${size}px ${FONT}`;
+        ctx.save();ctx.textAlign='center';ctx.textBaseline='middle';ctx.shadowColor='rgba(0,0,0,.3)';ctx.shadowBlur=6;ctx.shadowOffsetX=2;ctx.shadowOffsetY=3;ctx.fillStyle='#f7f3ea';ctx.fillText(ch,cx,cy);ctx.restore()});
+      const[x0,y0,x1,y1]=CML.boxes[c.sel];ctx.save();ctx.strokeStyle='#F8E68B';ctx.lineWidth=5;ctx.setLineDash([12,8]);ctx.strokeRect(x0-10,y0-10,x1-x0+20,y1-y0+20);ctx.restore();
+    }
+    summary();
+  }
+  function cn(h){return`${K().colorName(h)} (${h.toUpperCase()})`}
+  function details(){
+    if(st.base==='ha'){const a=st.ha;return{title:'Happy Accident · 12x24',lines:[`Base piece: Happy Accident (12x24)`,`Background: ${K().BGS[a.bg][0]}`,`Can & spray color: ${cn(a.can)}`,`Smiley face color: ${cn(a.smile)}`],short:`${K().BGS[a.bg][0]} · ${K().colorName(a.can)} can · ${K().colorName(a.smile)} smiley`}}
+    const c=st.cml;return{title:'Color Me Loved · 18x24',lines:[`Base piece: Color Me Loved (18x24)`,`Word: ${c.word}`,...c.word.split('').map((ch,i)=>`Can ${i+1} (letter ${ch}): ${cn(c.hex[i])}`)],short:`${c.word} · `+c.hex.map(h=>K().colorName(h)).join(', ')}
+  }
+  function summary(){
+    const t=details();document.getElementById('mm-summary').textContent=t.short;
+    const body=`Hi Sophia,\n\nI designed a Mood in Motion piece on your website and would love a rendering!\n\n${t.lines.join('\n')}\n\nMy name:\nMy phone number:\n\nThank you!`;
+    document.getElementById('mm-send').href='mailto:sophiaklepper@me.com?subject='+encodeURIComponent('Custom Mood in Motion piece – '+t.title)+'&body='+encodeURIComponent(body);
+    if(st.base==='cml')[...document.getElementById('mm-cans').children].forEach((b,i)=>{b.style.setProperty('--c',st.cml.hex[i]);b.querySelector('span').innerHTML=`Can ${i+1} · ${st.cml.word[i]}<br><small>${K().colorName(st.cml.hex[i])}</small>`});
+  }
+  function setBase(b){
+    st.base=b;press(document.getElementById('mm-bases'),b==='ha'?0:1);
+    document.getElementById('mm-ha').hidden=b!=='ha';document.getElementById('mm-cml').hidden=b!=='cml';
+    document.getElementById('mm-frame').className='b-frame '+(b==='ha'?'mm-ha':'mm-cml');
+    render();
+  }
+  function selectCan(i){st.cml.sel=i;press(document.getElementById('mm-cans'),i);wheels.cml.set(st.cml.hex[i]);render()}
+  window.startMood=async function(){
+    if(started)return;started=true;
+    const ld=K().load;
+    const[y,s,hw,base,...cans]=await Promise.all(['ha-yellow.png','ha-smile.png','ha-hw.png','cml-base.jpg','cml-can-1.png','cml-can-2.png','cml-can-3.png','cml-can-4.png'].map(f=>ld('builder/mood/'+f)));
+    L={y,s,hw,base,cans}; await K().loadBgs();
+    const bgs=document.getElementById('mm-bgs');
+    K().BGS.forEach(([name,fn],i)=>{const b=document.createElement('button');b.type='button';b.className='b-bg';const c=document.createElement('canvas');c.width=64;c.height=128;fn(c.getContext('2d'),64,128);b.append(c,document.createTextNode(name));b.onclick=()=>{st.ha.bg=i;press(bgs,i);render()};bgs.append(b)});
+    wheels.can=makeWheel(document.getElementById('mm-ha-can'),h=>{st.ha.can=h;render()});
+    wheels.smile=makeWheel(document.getElementById('mm-ha-smile'),h=>{st.ha.smile=h;render()});
+    wheels.cml=makeWheel(document.getElementById('mm-cml-wheel'),h=>{st.cml.hex[st.cml.sel]=h;render()});
+    const tabs=document.getElementById('mm-cans');
+    [0,1,2,3].forEach(i=>{const b=document.createElement('button');b.type='button';b.className='f4-can';b.innerHTML='<i></i><span></span>';b.onclick=()=>selectCan(i);tabs.append(b)});
+    const words=document.getElementById('mm-words');
+    WORDS.forEach((wd,i)=>{const b=document.createElement('button');b.type='button';b.className='mm-word';b.textContent=wd;b.onclick=()=>{st.cml.word=wd;press(words,i);render()};words.append(b)});
+    document.querySelectorAll('#mm-bases [data-base]').forEach(b=>b.onclick=()=>setBase(b.dataset.base));
+    canvas.addEventListener('click',e=>{if(st.base!=='cml')return;const r=canvas.getBoundingClientRect(),px=(e.clientX-r.left)*CML.W/r.width,py=(e.clientY-r.top)*CML.H/r.height;CML.boxes.forEach(([x0,y0,x1],i)=>{if(px>=x0-20&&px<=x1+20&&py>=y0-20)if(i===CML.boxes.findIndex(([a,,b])=>px>=a-20&&px<=b+20))selectCan(i)})});
+    function reset(){st.ha={...HA_DEF};st.cml={hex:[...CML.defaults],word:'LOVE',sel:0};press(bgs,st.ha.bg);wheels.can.set(st.ha.can);wheels.smile.set(st.ha.smile);press(words,0);selectCan(0);setBase(st.base)}
+    document.getElementById('mm-reset').onclick=reset;
+    document.getElementById('mm-copy').onclick=()=>{const t=details(),out=document.getElementById('mm-copied'),txt='Mood in Motion custom piece\n'+t.lines.join('\n');try{navigator.clipboard.writeText(txt).then(()=>out.textContent='Copied',()=>out.textContent='Copy blocked, use the email button')}catch(e){out.textContent='Copy blocked, use the email button'}setTimeout(()=>out.textContent='',2500)};
+    reset();
+  };
+  if(location.hash==='#mood-builder')window.startMood();
 })();
 </script>
 
