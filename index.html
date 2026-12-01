@@ -462,6 +462,22 @@ button.b-size-opt[aria-pressed="true"]{background:var(--hl);box-shadow:4px 4px 0
   .card .arrow.prev{left:3px}.card .arrow.next{right:3px}
   .card .dots{bottom:5px;gap:3px}.card .dots i{width:5px;height:5px;border-width:1px}
 }
+
+/* Older iPad/iPhone Safari (before iOS 15) ignores aspect-ratio: give boxes their height another way */
+@supports not (aspect-ratio:1/1){
+  .frame::after{content:"";display:block;padding-top:150%}
+  .select-card .frame::after{display:none}
+  .select-card .frame{min-height:0;height:0;padding-top:150%;padding-bottom:0}
+  .select-card .frame .sel-inner{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:80%}
+  .frame img,.frame video,.col-box img{top:0;left:0}
+  .portrait::before,.can-opt .pic::before{content:"";display:block;padding-top:150%}
+  .col-box::before{content:"";display:block;padding-top:75%}
+  .b-design .t::before{content:"";display:block;padding-top:230.7%}
+  .hero-video::before{content:"";display:block;padding-top:50%}
+  .b-wheel-wrap::before{content:"";display:block;padding-top:100%}
+  .hero-video,.portrait,.can-opt .pic,.b-design .t,.b-wheel-wrap{position:relative}
+  .hero-video video,.portrait img,.can-opt .pic img,.b-design .t img,.b-wheel-wrap canvas{position:absolute;top:0;left:0;width:100%;height:100%}
+}
 </style>
 
 <nav>
