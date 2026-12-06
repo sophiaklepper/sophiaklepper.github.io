@@ -1158,6 +1158,7 @@ document.querySelectorAll('.frame[data-slides]').forEach(fr=>{
   function shadeLayer(img,color){const c=document.createElement('canvas');c.width=img.width;c.height=img.height;const x=c.getContext('2d');x.drawImage(img,0,0);x.globalCompositeOperation='multiply';x.fillStyle=color;x.fillRect(0,0,c.width,c.height);x.globalCompositeOperation='destination-in';x.drawImage(img,0,0);return c}
   function rr(x,{x:a,y:b,w,h,r}){x.beginPath();x.moveTo(a+r,b);x.arcTo(a+w,b,a+w,b+h,r);x.arcTo(a+w,b+h,a,b+h,r);x.arcTo(a,b+h,a,b,r);x.arcTo(a,b,a+w,b,r);x.closePath()}
   let token=0;
+  window.__brender=()=>render();
   async function render(){
     const my=++token;
     const [spray,can,noz]=await Promise.all([load('builder/spray.png'),load('builder/can.png'),load('builder/nozzle.png')]);
@@ -1237,6 +1238,7 @@ document.querySelectorAll('.frame[data-slides]').forEach(fr=>{
   function load(src){return K().load(src)}
   function hit(px,py){for(let i=0;i<4;i++){const[x,y,w]=META.slots[i];const h=w*438/190+w*.35;if(px>=x-12&&px<=x+w+12&&py>=y-12&&py<=y+h+12)return i}return -1}
   async function canImg(i){const c=cans[i],key=c.hex+'|'+c.design;if(c.key!==key){c.layer=await K().canOnly(c.hex,c.design);c.key=key}return c.layer}
+  window.__f4render=()=>render();
   async function render(){
     const my=++token;
     const imgs=await Promise.all([0,1,2,3].map(canImg));
@@ -1244,7 +1246,7 @@ document.querySelectorAll('.frame[data-slides]').forEach(fr=>{
     ctx.clearRect(0,0,W,H);ctx.drawImage(base,0,0,W,H);
     layers.forEach((l,i)=>{if(l)ctx.drawImage(K().shadeLayer(l,cans[i].hex),0,0,W,H)});
     imgs.forEach((img,i)=>{const[x,y,w]=META.slots[i],s=w/190;ctx.save();ctx.shadowColor='rgba(0,0,0,.45)';ctx.shadowBlur=14;ctx.shadowOffsetX=6;ctx.shadowOffsetY=8;ctx.drawImage(img,x-222*s,y-145*s,613*s,1288*s);ctx.restore()});
-    const[x,y,w]=META.slots[sel],h=w*438/190+w*.36;ctx.save();ctx.strokeStyle='#F8E68B';ctx.lineWidth=4;ctx.setLineDash([10,7]);ctx.strokeRect(x-9,y-9,w+18,h+18);ctx.restore();
+    if(!window.__snap){const[x,y,w]=META.slots[sel],h=w*438/190+w*.36;ctx.save();ctx.strokeStyle='#F8E68B';ctx.lineWidth=4;ctx.setLineDash([10,7]);ctx.strokeRect(x-9,y-9,w+18,h+18);ctx.restore()}
     summary();
   }
   function label(i){const c=cans[i],d=c.design>=0?K().DESIGNS[c.design]:null,n=K().colorName(c.hex);return{pos:POS[i],color:`${n} (${c.hex.toUpperCase()})`,design:d?`${d.num} (${d.name})`:'Blank can'}}
@@ -1354,7 +1356,7 @@ document.querySelectorAll('.frame[data-slides]').forEach(fr=>{
       let size=1e9;c.word.split('').forEach((ch,i)=>{const[x0,y0,x1,y1]=CML.boxes[i];let s0=(y1-y0)*.62;ctx.font=`${s0}px ${FONT}`;const m=ctx.measureText(ch).width,mw=(x1-x0)*.74;if(m>mw)s0*=mw/m;size=Math.min(size,s0)});
       c.word.split('').forEach((ch,i)=>{const[x0,y0,x1,y1]=CML.boxes[i],bh=y1-y0,cx=(x0+x1)/2,cy=y0+bh*.43;ctx.font=`${size}px ${FONT}`;
         ctx.save();ctx.textAlign='center';ctx.textBaseline='middle';ctx.shadowColor='rgba(0,0,0,.3)';ctx.shadowBlur=6;ctx.shadowOffsetX=2;ctx.shadowOffsetY=3;ctx.fillStyle='#f7f3ea';ctx.fillText(ch,cx,cy);ctx.restore()});
-      const[x0,y0,x1,y1]=CML.boxes[c.sel];ctx.save();ctx.strokeStyle='#F8E68B';ctx.lineWidth=5;ctx.setLineDash([12,8]);ctx.strokeRect(x0-10,y0-10,x1-x0+20,y1-y0+20);ctx.restore();
+      if(!window.__snap){const[x0,y0,x1,y1]=CML.boxes[c.sel];ctx.save();ctx.strokeStyle='#F8E68B';ctx.lineWidth=5;ctx.setLineDash([12,8]);ctx.strokeRect(x0-10,y0-10,x1-x0+20,y1-y0+20);ctx.restore()}
     }
     summary();
   }
@@ -1376,6 +1378,7 @@ document.querySelectorAll('.frame[data-slides]').forEach(fr=>{
     render();
   }
   function selectCan(i){st.cml.sel=i;press(document.getElementById('mm-cans'),i);wheels.cml.set(st.cml.hex[i]);render()}
+  window.__mmrender=()=>render();
   window.startMood=async function(){
     if(started)return;started=true;
     const ld=K().load;
@@ -1398,6 +1401,35 @@ document.querySelectorAll('.frame[data-slides]').forEach(fr=>{
     reset();
   };
   if(location.hash==='#mood-builder')window.startMood();
+})();
+// Attach a picture of the design when a visitor emails it to Sophia
+(function(){
+  const SETS=[['b-send','b-canvas','__brender','b-copied','single-can'],['f4-send','f4-canvas','__f4render','f4-copied','four-can'],['mm-send','mm-canvas','__mmrender','mm-copied','mood-in-motion']];
+  const touch=()=>matchMedia('(pointer:coarse)').matches;
+  SETS.forEach(([btn,cv,rf,msgId,slug])=>{
+    const a=document.getElementById(btn); if(!a)return;
+    a.addEventListener('click',async e=>{
+      e.preventDefault();
+      const mailto=a.href, to=mailto.split('?')[0], addr=decodeURIComponent(to.replace(/^mailto:/,''));
+      const q=new URLSearchParams(mailto.split('?')[1]||''), subject=q.get('subject')||'', body=q.get('body')||'';
+      const canvas=document.getElementById(cv), msg=document.getElementById(msgId), name=`sophia-rae-${slug}-design.jpg`;
+      const say=t=>{if(msg){msg.textContent=t;clearTimeout(msg._t);msg._t=setTimeout(()=>msg.textContent='',9000)}};
+      let blob=null;
+      try{window.__snap=true;if(window[rf])await window[rf]();blob=await new Promise(r=>canvas.toBlob(r,'image/jpeg',.92))}catch(err){}
+      finally{window.__snap=false;if(window[rf])window[rf]()}
+      if(!blob){location.href=mailto;return}
+      const file=new File([blob],name,{type:'image/jpeg'});
+      if(touch()&&navigator.canShare&&navigator.canShare({files:[file]})){
+        try{await navigator.share({files:[file],title:subject,text:`Send to: ${addr}\nSubject: ${subject}\n\n${body}`});return}
+        catch(err){if(err&&err.name==='AbortError')return}
+      }
+      const url=URL.createObjectURL(blob),dl=document.createElement('a');dl.href=url;dl.download=name;document.body.appendChild(dl);dl.click();dl.remove();setTimeout(()=>URL.revokeObjectURL(url),5000);
+      const note=`(Picture of my design attached: ${name})`;
+      const b2=body.includes('\n\nMy name')?body.replace('\n\nMy name',`\n\n${note}\n\nMy name`):body+`\n\n${note}`;
+      say(`A picture of your design was saved to your Downloads as "${name}". Please attach it to the email before sending!`);
+      setTimeout(()=>{location.href=to+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(b2)},400);
+    });
+  });
 })();
 </script>
 
