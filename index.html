@@ -1402,32 +1402,42 @@ document.querySelectorAll('.frame[data-slides]').forEach(fr=>{
   };
   if(location.hash==='#mood-builder')window.startMood();
 })();
-// Attach a picture of the design when a visitor emails it to Sophia
+// Design picture: "Email this design to Sophia" and "Share my design" buttons
 (function(){
   const SETS=[['b-send','b-canvas','__brender','b-copied','single-can'],['f4-send','f4-canvas','__f4render','f4-copied','four-can'],['mm-send','mm-canvas','__mmrender','mm-copied','mood-in-motion']];
   const touch=()=>matchMedia('(pointer:coarse)').matches;
+  async function snap(cv,rf){let blob=null;try{window.__snap=true;if(window[rf])await window[rf]();blob=await new Promise(r=>document.getElementById(cv).toBlob(r,'image/jpeg',.92))}catch(e){}finally{window.__snap=false;if(window[rf])window[rf]()}return blob}
+  function save(blob,name){const url=URL.createObjectURL(blob),dl=document.createElement('a');dl.href=url;dl.download=name;document.body.appendChild(dl);dl.click();dl.remove();setTimeout(()=>URL.revokeObjectURL(url),5000)}
   SETS.forEach(([btn,cv,rf,msgId,slug])=>{
     const a=document.getElementById(btn); if(!a)return;
+    const msg=document.getElementById(msgId), name=`sophia-rae-${slug}-design.jpg`;
+    const say=t=>{if(msg){msg.textContent=t;clearTimeout(msg._t);msg._t=setTimeout(()=>msg.textContent='',9000)}};
+    const parts=()=>{const m=a.href,q=new URLSearchParams(m.split('?')[1]||'');return{to:m.split('?')[0],subject:q.get('subject')||'',body:q.get('body')||''}};
+    // 1) Email straight to Sophia
     a.addEventListener('click',async e=>{
+      const{to,subject,body}=parts();
+      if(touch())return; // phones: let the email open as-is
       e.preventDefault();
-      const mailto=a.href, to=mailto.split('?')[0], addr=decodeURIComponent(to.replace(/^mailto:/,''));
-      const q=new URLSearchParams(mailto.split('?')[1]||''), subject=q.get('subject')||'', body=q.get('body')||'';
-      const canvas=document.getElementById(cv), msg=document.getElementById(msgId), name=`sophia-rae-${slug}-design.jpg`;
-      const say=t=>{if(msg){msg.textContent=t;clearTimeout(msg._t);msg._t=setTimeout(()=>msg.textContent='',9000)}};
-      let blob=null;
-      try{window.__snap=true;if(window[rf])await window[rf]();blob=await new Promise(r=>canvas.toBlob(r,'image/jpeg',.92))}catch(err){}
-      finally{window.__snap=false;if(window[rf])window[rf]()}
-      if(!blob){location.href=mailto;return}
-      const file=new File([blob],name,{type:'image/jpeg'});
-      if(touch()&&navigator.canShare&&navigator.canShare({files:[file]})){
-        try{await navigator.share({files:[file],title:subject,text:`Send to: ${addr}\nSubject: ${subject}\n\n${body}`});return}
-        catch(err){if(err&&err.name==='AbortError')return}
-      }
-      const url=URL.createObjectURL(blob),dl=document.createElement('a');dl.href=url;dl.download=name;document.body.appendChild(dl);dl.click();dl.remove();setTimeout(()=>URL.revokeObjectURL(url),5000);
+      const blob=await snap(cv,rf);
+      if(!blob){location.href=a.href;return}
+      save(blob,name);
       const note=`(Picture of my design attached: ${name})`;
       const b2=body.includes('\n\nMy name')?body.replace('\n\nMy name',`\n\n${note}\n\nMy name`):body+`\n\n${note}`;
       say(`A picture of your design was saved to your Downloads as "${name}". Please attach it to the email before sending!`);
       setTimeout(()=>{location.href=to+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(b2)},400);
+    });
+    // 2) Share with anyone
+    const sh=document.createElement('button');sh.type='button';sh.className='btn alt';sh.textContent='Share my design';
+    a.insertAdjacentElement('afterend',sh);
+    sh.addEventListener('click',async()=>{
+      const blob=await snap(cv,rf); if(!blob){say('Sorry, the picture could not be made on this device.');return}
+      const file=new File([blob],name,{type:'image/jpeg'});
+      const details=parts().body.split('\n').filter(l=>l.includes(':')&&!/^My (name|phone)/.test(l)).join('\n');
+      const text=`Check out the custom piece I designed with Sophia Rae Designs!\n\n${details}\n\nDesign your own: ${location.origin}${location.pathname}#customize`;
+      if(navigator.canShare&&navigator.canShare({files:[file]})){
+        try{await navigator.share({files:[file],title:'My Sophia Rae Designs piece',text});return}catch(err){if(err&&err.name==='AbortError')return}
+      }
+      save(blob,name); say(`A picture of your design was saved to your Downloads as "${name}". Share it with anyone you like!`);
     });
   });
 })();
