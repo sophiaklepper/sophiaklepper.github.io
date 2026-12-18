@@ -221,6 +221,10 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;
 .lb{position:fixed;inset:0;z-index:1000;isolation:isolate;background:rgba(5,14,40,.92);display:grid;grid-template-rows:auto 1fr auto;
   padding:calc(env(safe-area-inset-top,0px) + 12px) max(16px,env(safe-area-inset-right,0px)) calc(env(safe-area-inset-bottom,0px) + 14px) max(16px,env(safe-area-inset-left,0px))}
 .lb[hidden]{display:none}
+.lb{grid-template-columns:minmax(0,1fr);width:100%;max-width:100vw;overflow:hidden}
+.lb>*{min-width:0;max-width:100%}
+.lb-stage{width:100%}
+.lb-title{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;line-height:1.25}
 .lb-top{display:flex;justify-content:space-between;align-items:center;gap:12px;color:#fff}
 .lb-title{font-family:var(--display);font-size:1.05rem;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .lb-stage{position:relative;display:grid;place-items:center;min-height:0;padding-block:12px}
